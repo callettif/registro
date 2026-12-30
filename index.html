@@ -18,6 +18,7 @@ h1{font:600 30px/1.2 Georgia,serif;margin:0 0 6px}h2{font:600 18px Georgia,serif
 .row{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
 .bar{height:6px;background:var(--ln);border-radius:3px;overflow:hidden;margin:6px 0 16px}.bar i{display:block;height:100%;background:var(--ac);transition:width .6s}
 .fb{border-left:3px solid var(--ok);padding:4px 0 4px 14px;margin:6px 0 20px;animation:in .25s}.fb.r{border-color:var(--er)}.fb p{color:var(--tx);margin:6px 0 0}.fb .n{color:var(--mu);font-size:14px}
+.hl{background:rgba(127,200,160,.18);color:var(--ok);border-radius:6px;padding:0 6px;font-weight:600}.mk{color:var(--er);border-bottom:2px solid var(--er)}.ya{color:var(--mu);font-size:14px;margin:-8px 0 14px}.ya b{color:var(--er);font-weight:500}
 .big{font:600 44px Georgia,serif;color:var(--ac)}
 @keyframes in{from{opacity:0;transform:translateY(6px)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -46,19 +47,27 @@ function ex(){const i=cur=Q[qi];if(!i)return fin();t0=Date.now();sel=[];let b=''
 if(i.tipo==='scelta'||i.tipo==='registro')b=(i.testo?`<div class="s">${esc(i.testo)}</div>`:'')+i.opzioni.map((o,k)=>`<button class="o" onclick="chk(cur.opzioni[${k}])">${esc(o)}</button>`).join('');
 else if(i.tipo==='completamento')b=`<div class="s">${esc(i.testo)}</div><input id="in" autocapitalize="off" autocorrect="off" spellcheck="false"><button class="b" onclick="chk($('#in').value)">Verifica</button>`;
 else if(i.tipo==='ricostruzione')b=`<div class="s" id="bd" style="min-height:3em"></div><div id="ch"></div><button class="b" onclick="chk(sel.map(k=>cur.opzioni[k]))">Verifica</button>`;
-else b=`<div class="s" id="tk">${i.testo.split(' ').map((w,k)=>`<button class="w" onclick="tg(${k},this)">${esc(w)}</button>`).join(' ')}</div><button class="b" onclick="chk(sel.map(k=>cur.testo.split(' ')[k]))">Verifica</button>`;
+else b=`<div class="s" id="tk">${i.testo.split(' ').map((w,k)=>`<button class="w" onclick="tg(${k},this)">${esc(w)}</button>`).join(' ')}</div><button class="b" onclick="cs()">Verifica</button>`;
 $('#app').innerHTML=`<div class="row"><p>${qi+1} / ${Q.length}</p><button class="w" style="font:inherit;color:var(--mu)" onclick="go('home')">Esci</button></div><div class="bar"><i style="width:${qi/Q.length*100}%"></i></div><p>${esc(i.consegna)}</p>${b}`;if(i.tipo==='ricostruzione')paint()}
 function tg(k,el){const x=sel.indexOf(k);x<0?sel.push(k):sel.splice(x,1);el.classList.toggle('on')}
+const WR=i=>/riscriv|corregg|scriv/i.test(i.consegna);
+function cs(){const i=cur;if(!sel.length)return;if(!WR(i))return chk(sel.map(k=>i.testo.split(' ')[k]));const tk=i.testo.split(' ');sel=[sel[sel.length-1]];$('#app').innerHTML=`<div class="row"><p>${qi+1} / ${Q.length}</p></div><div class="bar"><i style="width:${qi/Q.length*100}%"></i></div><p>${esc(i.consegna)}</p><div class="s">${tk.map((w,k)=>k===sel[0]?`<span class="mk">${esc(w)}</span>`:esc(w)).join(' ')}</div><p>Hai scelto «${esc(tk[sel[0]])}». Scrivi la forma corretta.</p><input id="in" autocapitalize="off" autocorrect="off" spellcheck="false"><button class="b" onclick="chk($('#in').value)">Verifica</button>`;$('#in').focus()}
 function paint(){$('#bd').innerHTML=sel.map((k,n)=>`<button class="w" onclick="sel.splice(${n},1);paint()">${esc(cur.opzioni[k])}</button>`).join(' ');$('#ch').innerHTML=cur.opzioni.map((o,k)=>sel.includes(k)?'':`<button class="o ch" onclick="sel.push(${k});paint()">${esc(o)}</button>`).join('')}
 function chk(a){const i=cur,C=i.corretta,A=i.accettate||[],ms=Date.now()-t0,j=x=>x.map(strip).join(' ');let ok;
 if(i.tipo==='completamento')ok=[...C,...A].map(strip).includes(strip(a));
 else if(i.tipo==='ricostruzione')ok=j(a)===j(C)||A.some(x=>Array.isArray(x)&&j(x)===j(a));
-else if(i.tipo==='caccia-errore')ok=j([...a].sort())===j([...C].sort());
+else if(i.tipo==='caccia-errore')ok=typeof a==='string'?[...C,...A].map(strip).includes(strip(a)):j([...a].sort())===j([...C].sort());
 else ok=C.includes(a)||A.includes(a);
 const r=S.it[i.id]||(S.it[i.id]={box:0,n:0,ok:0});r.n++;
 if(ok){r.ok++;sc++;if(ms<9000)r.box=Math.min(5,r.box+1)}else{r.box=0;S.err[i.id]=(S.err[i.id]||0)+1}
 r.due=Date.now()+(ok?INT[Math.max(0,r.box-1)]:.33)*DAY;S.xp+=ok?10:3;save();
-$('#app').insertAdjacentHTML('beforeend','');$('#app').innerHTML=`<div class="row"><p>${qi+1} / ${Q.length}</p></div><div class="bar"><i style="width:${(qi+1)/Q.length*100}%"></i></div><div class="fb ${ok?'':'r'}"><b>${ok?'Corretto.':'Forma standard: '+esc(i.tipo==='ricostruzione'||i.tipo==='caccia-errore'?(i.tipo==='ricostruzione'?C.join(' '):C.join(', ')):C[0])}</b><p>${esc(i.spiegazione)}</p>${i.nota_registro?`<p class="n">${esc(i.nota_registro)}</p>`:''}</div><button class="b" onclick="qi++;ex()">Continua</button>`}
+const ans=typeof a==='string'?a:a.join(' ');let fr;
+if(i.tipo==='ricostruzione')fr=`<div class="s"><span class="hl">${esc(C.join(' '))}</span></div>`;
+else if(i.tipo==='caccia-errore'){const tk=i.testo.split(' '),w=typeof a==='string',cs2=C.map(strip);fr=`<div class="s">${tk.map((x,k)=>(w?k===sel[0]:cs2.includes(strip(x)))?`<span class="mk">${esc(x)}</span>`:esc(x)).join(' ')}</div>`}
+else if(i.testo)fr=`<div class="s">${esc(i.testo).replace(/_{2,}/g,()=>`<span class="hl">${esc(C[0])}</span>`)}</div>`;
+else fr=`<div class="s"><span class="hl">${esc(C[0])}</span></div>`;
+const ya=ok?'':`<div class="ya">La tua risposta: <b>${esc(ans||'—')}</b></div>`;
+$('#app').innerHTML=`<div class="row"><p>${qi+1} / ${Q.length}</p></div><div class="bar"><i style="width:${(qi+1)/Q.length*100}%"></i></div>${fr}${ya}<div class="fb ${ok?'':'r'}"><b>${ok?'Corretto.':'Forma standard: '+esc(i.tipo==='ricostruzione'||i.tipo==='caccia-errore'?(i.tipo==='ricostruzione'?C.join(' '):C.join(', ')):C[0])}</b><p>${esc(i.spiegazione)}</p>${i.nota_registro?`<p class="n">${esc(i.nota_registro)}</p>`:''}</div><button class="b" onclick="qi++;ex()">Continua</button>`}
 function fin(){const d=day(new Date());if(!S.days.includes(d))S.days.push(d);save();V='home';$('#app').innerHTML=`<h1>Sessione chiusa.</h1><div class="big">${sc} / ${Q.length}</div><p>risposte corrette. Gli errori tornano in ripasso domani.</p><button class="b" onclick="go('home')">Torna a oggi</button>`;draw2()}
 function draw2(){$('#nav').innerHTML=[['home','Oggi'],['map','Mappa'],['reg','Registro'],['set','Impostazioni']].map(([k,t])=>`<button class="${k==='home'?'on':''}" onclick="go('${k}')">${t}</button>`).join('')}
 function map(){$('#app').innerHTML='<h1>Mappa</h1><p>Padronanza per competenza: conta la risposta corretta e rapida, ripetuta nel tempo.</p>'+NODES.map(n=>{const m=mast(n.id);return `<div class="row"><b>${esc(n.titolo)}</b><span style="color:var(--mu)">${m===null?'in arrivo':m+'%'}</span></div><div class="bar"><i style="width:${m||0}%"></i></div>`}).join('')}
