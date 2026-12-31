@@ -5,14 +5,21 @@
     "tipo": "scelta",
     "difficolta": 1,
     "registro": "neutro",
-    "consegna": "Seleziona la forma corretta.",
+    "consegna": "Seleziona la preposizione richiesta.",
     "testo": "Sto cercando ___ cambiare lavoro.",
-    "opzioni": ["di", "a", "da", "per"],
-    "corretta": ["di"],
+    "opzioni": [
+      "di",
+      "a",
+      "da",
+      "per"
+    ],
+    "corretta": [
+      "di"
+    ],
     "accettate": [],
-    "spiegazione": "Il verbo cercare, nel significato di tentare, regge la preposizione di davanti all'infinito.",
-    "errore_tipo": "reggenza_verbale_infinito",
-    "nota_registro": "Costruzione comune nel parlato e nello scritto."
+    "spiegazione": "Cercare, nel senso di tentare, regge di davanti all’infinito.",
+    "errore_tipo": "reggenza_verbale",
+    "nota_registro": "Costruzione standard."
   },
   {
     "id": "reggenze-002",
@@ -20,14 +27,21 @@
     "tipo": "scelta",
     "difficolta": 1,
     "registro": "professionale",
-    "consegna": "Seleziona la preposizione richiesta dal verbo.",
+    "consegna": "Seleziona la preposizione richiesta.",
     "testo": "Mi occupo ___ assistenza informatica.",
-    "opzioni": ["di", "a", "da", "con"],
-    "corretta": ["di"],
+    "opzioni": [
+      "di",
+      "a",
+      "da",
+      "con"
+    ],
+    "corretta": [
+      "di"
+    ],
     "accettate": [],
-    "spiegazione": "Il verbo pronominale occuparsi regge la preposizione di.",
-    "errore_tipo": "reggenza_verbale_nominale",
-    "nota_registro": "Espressione frequente nella presentazione delle proprie mansioni."
+    "spiegazione": "Occuparsi regge di.",
+    "errore_tipo": "reggenza_verbale",
+    "nota_registro": "Costruzione standard."
   },
   {
     "id": "reggenze-003",
@@ -35,14 +49,21 @@
     "tipo": "scelta",
     "difficolta": 1,
     "registro": "neutro",
-    "consegna": "Completa la frase scegliendo la preposizione corretta.",
+    "consegna": "Seleziona la preposizione richiesta.",
     "testo": "Non riesco ___ collegarmi alla rete.",
-    "opzioni": ["di", "per", "a", "da"],
-    "corretta": ["a"],
+    "opzioni": [
+      "di",
+      "per",
+      "a",
+      "da"
+    ],
+    "corretta": [
+      "a"
+    ],
     "accettate": [],
-    "spiegazione": "Il verbo riuscire regge la preposizione a davanti all'infinito.",
-    "errore_tipo": "reggenza_verbale_infinito",
-    "nota_registro": "Costruzione trasversale ai registri."
+    "spiegazione": "Riuscire regge a davanti all’infinito.",
+    "errore_tipo": "reggenza_verbale",
+    "nota_registro": "Costruzione standard."
   },
   {
     "id": "reggenze-004",
@@ -53,11 +74,13 @@
     "consegna": "Inserisci la preposizione mancante.",
     "testo": "Ho deciso ___ inviare la candidatura.",
     "opzioni": [],
-    "corretta": ["di"],
+    "corretta": [
+      "di"
+    ],
     "accettate": [],
-    "spiegazione": "Decidere regge di quando introduce un infinito riferito allo stesso soggetto.",
-    "errore_tipo": "reggenza_verbale_infinito",
-    "nota_registro": "Forma standard, adatta anche alla comunicazione professionale."
+    "spiegazione": "Decidere regge di davanti all’infinito riferito allo stesso soggetto.",
+    "errore_tipo": "reggenza_verbale",
+    "nota_registro": "Costruzione standard."
   },
   {
     "id": "reggenze-005",
@@ -65,14 +88,16 @@
     "tipo": "caccia-errore",
     "difficolta": 1,
     "registro": "neutro",
-    "consegna": "Correggi esclusivamente la preposizione errata e riscrivi la frase.",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta.",
     "testo": "Ho bisogno a riposare.",
     "opzioni": [],
-    "corretta": ["Ho bisogno di riposare."],
+    "corretta": [
+      "di"
+    ],
     "accettate": [],
-    "spiegazione": "La locuzione avere bisogno regge la preposizione di, anche davanti a un infinito.",
-    "errore_tipo": "reggenza_nominale",
-    "nota_registro": "L'uso di a costituisce un errore grammaticale nell'italiano standard."
+    "spiegazione": "Avere bisogno regge di davanti all’infinito.",
+    "errore_tipo": "reggenza_errata",
+    "nota_registro": "La preposizione originale non è corretta nell’italiano standard."
   },
   {
     "id": "reggenze-006",
@@ -80,14 +105,21 @@
     "tipo": "scelta",
     "difficolta": 2,
     "registro": "professionale",
-    "consegna": "Seleziona la forma corretta.",
+    "consegna": "Seleziona la preposizione richiesta.",
     "testo": "Vorrei partecipare ___ prossimo colloquio di gruppo.",
-    "opzioni": ["del", "al", "nel", "dal"],
-    "corretta": ["al"],
+    "opzioni": [
+      "del",
+      "al",
+      "nel",
+      "dal"
+    ],
+    "corretta": [
+      "al"
+    ],
     "accettate": [],
-    "spiegazione": "Partecipare, nel significato di prendere parte, regge la preposizione a.",
-    "errore_tipo": "reggenza_verbale_nominale",
-    "nota_registro": "Costruzione standard nella comunicazione lavorativa."
+    "spiegazione": "Partecipare, nel senso di prendere parte, regge a.",
+    "errore_tipo": "reggenza_verbale",
+    "nota_registro": "Costruzione standard."
   },
   {
     "id": "reggenze-007",
@@ -95,14 +127,21 @@
     "tipo": "scelta",
     "difficolta": 2,
     "registro": "neutro",
-    "consegna": "Individua la costruzione grammaticalmente corretta.",
+    "consegna": "Seleziona la preposizione richiesta.",
     "testo": "Non voglio rinunciare ___ questa opportunità.",
-    "opzioni": ["di", "da", "a", "su"],
-    "corretta": ["a"],
+    "opzioni": [
+      "di",
+      "da",
+      "a",
+      "su"
+    ],
+    "corretta": [
+      "a"
+    ],
     "accettate": [],
-    "spiegazione": "Rinunciare regge la preposizione a davanti all'elemento a cui si rinuncia.",
-    "errore_tipo": "reggenza_verbale_nominale",
-    "nota_registro": "Forma comune sia nel parlato sia nello scritto."
+    "spiegazione": "Rinunciare regge a.",
+    "errore_tipo": "reggenza_verbale",
+    "nota_registro": "Costruzione standard."
   },
   {
     "id": "reggenze-008",
@@ -110,14 +149,21 @@
     "tipo": "scelta",
     "difficolta": 2,
     "registro": "professionale",
-    "consegna": "Seleziona la preposizione corretta.",
+    "consegna": "Seleziona la preposizione richiesta.",
     "testo": "Il risultato dipende ___ qualità dei dati raccolti.",
-    "opzioni": ["alla", "della", "sulla", "dalla"],
-    "corretta": ["dalla"],
+    "opzioni": [
+      "alla",
+      "della",
+      "sulla",
+      "dalla"
+    ],
+    "corretta": [
+      "dalla"
+    ],
     "accettate": [],
-    "spiegazione": "Dipendere regge da quando introduce la condizione o il fattore determinante.",
-    "errore_tipo": "reggenza_verbale_nominale",
-    "nota_registro": "Espressione frequente nelle analisi e nelle relazioni professionali."
+    "spiegazione": "Dipendere regge da davanti al fattore determinante.",
+    "errore_tipo": "reggenza_verbale",
+    "nota_registro": "Costruzione standard."
   },
   {
     "id": "reggenze-009",
@@ -128,11 +174,13 @@
     "consegna": "Inserisci la preposizione mancante.",
     "testo": "Mi sono accorto ___ aver prenotato il volo sbagliato.",
     "opzioni": [],
-    "corretta": ["di"],
+    "corretta": [
+      "di"
+    ],
     "accettate": [],
-    "spiegazione": "Accorgersi regge di quando introduce un infinito semplice o composto.",
-    "errore_tipo": "reggenza_verbale_infinito",
-    "nota_registro": "Costruzione naturale nella conversazione quotidiana."
+    "spiegazione": "Accorgersi regge di anche davanti all’infinito composto.",
+    "errore_tipo": "reggenza_verbale",
+    "nota_registro": "Costruzione standard."
   },
   {
     "id": "reggenze-010",
@@ -143,11 +191,13 @@
     "consegna": "Inserisci la preposizione articolata mancante.",
     "testo": "Il nuovo responsabile si è abituato ___ procedure interne.",
     "opzioni": [],
-    "corretta": ["alle"],
+    "corretta": [
+      "alle"
+    ],
     "accettate": [],
-    "spiegazione": "Abituarsi regge a; davanti all'articolo le si forma la preposizione articolata alle.",
-    "errore_tipo": "reggenza_verbale_nominale",
-    "nota_registro": "Costruzione standard, indipendente dal grado di formalità."
+    "spiegazione": "Abituarsi regge a.",
+    "errore_tipo": "reggenza_verbale",
+    "nota_registro": "Costruzione standard."
   },
   {
     "id": "reggenze-011",
@@ -158,11 +208,13 @@
     "consegna": "Inserisci la preposizione mancante.",
     "testo": "Non vedo l'ora ___ partire per Istanbul.",
     "opzioni": [],
-    "corretta": ["di"],
+    "corretta": [
+      "di"
+    ],
     "accettate": [],
-    "spiegazione": "La locuzione non vedere l'ora regge di davanti all'infinito.",
-    "errore_tipo": "reggenza_locuzione_verbale",
-    "nota_registro": "Espressione idiomatica comune nel parlato e nello scritto informale."
+    "spiegazione": "Non vedere l’ora regge di davanti all’infinito.",
+    "errore_tipo": "reggenza_verbale",
+    "nota_registro": "Costruzione standard."
   },
   {
     "id": "reggenze-012",
@@ -170,14 +222,18 @@
     "tipo": "caccia-errore",
     "difficolta": 2,
     "registro": "professionale",
-    "consegna": "Correggi esclusivamente la preposizione errata e riscrivi la frase.",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta.",
     "testo": "Ho provveduto di aggiornare il documento.",
     "opzioni": [],
-    "corretta": ["Ho provveduto ad aggiornare il documento."],
-    "accettate": ["Ho provveduto a aggiornare il documento."],
-    "spiegazione": "Provvedere, nel significato di occuparsi dell'esecuzione di qualcosa, regge a davanti all'infinito.",
-    "errore_tipo": "reggenza_verbale_infinito",
-    "nota_registro": "Ad aggiornare è preferibile per ragioni eufoniche; a aggiornare non costituisce un errore di reggenza."
+    "corretta": [
+      "ad"
+    ],
+    "accettate": [
+      "a"
+    ],
+    "spiegazione": "Provvedere regge a davanti all’infinito.",
+    "errore_tipo": "reggenza_errata",
+    "nota_registro": "Ad è preferibile davanti ad aggiornare; a è comunque grammaticalmente valido."
   },
   {
     "id": "reggenze-013",
@@ -185,14 +241,16 @@
     "tipo": "caccia-errore",
     "difficolta": 2,
     "registro": "neutro",
-    "consegna": "Elimina la preposizione non richiesta dal verbo e riscrivi la frase.",
-    "testo": "Sto aspettando a una risposta.",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta.",
+    "testo": "Conto del tuo aiuto per risolvere il problema.",
     "opzioni": [],
-    "corretta": ["Sto aspettando una risposta."],
+    "corretta": [
+      "sul"
+    ],
     "accettate": [],
-    "spiegazione": "Aspettare è transitivo e introduce direttamente ciò che si aspetta.",
-    "errore_tipo": "preposizione_indebita_verbo_transitivo",
-    "nota_registro": "L'inserimento di a è un errore grammaticale nell'italiano standard."
+    "spiegazione": "Contare su qualcuno o qualcosa significa fare affidamento su di esso.",
+    "errore_tipo": "reggenza_errata",
+    "nota_registro": "La preposizione originale non è corretta nell’italiano standard."
   },
   {
     "id": "reggenze-014",
@@ -201,13 +259,23 @@
     "difficolta": 2,
     "registro": "professionale",
     "consegna": "Ricostruisci la frase iniziando con Il candidato.",
-    "testo": "Disponi i blocchi nell'ordine corretto.",
-    "opzioni": ["a lavorare", "Il candidato", "su turni.", "è disposto"],
-    "corretta": ["Il candidato", "è disposto", "a lavorare", "su turni."],
+    "testo": "Disponi i blocchi nell’ordine corretto.",
+    "opzioni": [
+      "a lavorare",
+      "Il candidato",
+      "su turni.",
+      "è disposto"
+    ],
+    "corretta": [
+      "Il candidato",
+      "è disposto",
+      "a lavorare",
+      "su turni."
+    ],
     "accettate": [],
-    "spiegazione": "L'aggettivo disposto regge a davanti all'infinito che specifica la disponibilità.",
-    "errore_tipo": "reggenza_aggettivale_infinito",
-    "nota_registro": "Costruzione frequente nei colloqui di selezione."
+    "spiegazione": "Disposto regge a davanti all’infinito.",
+    "errore_tipo": "reggenza_verbale",
+    "nota_registro": "Costruzione standard."
   },
   {
     "id": "reggenze-015",
@@ -216,13 +284,23 @@
     "difficolta": 2,
     "registro": "neutro",
     "consegna": "Ricostruisci la frase iniziando con Non intendo.",
-    "testo": "Disponi i blocchi nell'ordine corretto, rispettando la reggenza del verbo.",
-    "opzioni": ["il mio", "Non intendo", "abbonamento.", "rinnovare"],
-    "corretta": ["Non intendo", "rinnovare", "il mio", "abbonamento."],
+    "testo": "Disponi i blocchi nell’ordine corretto.",
+    "opzioni": [
+      "il mio",
+      "Non intendo",
+      "abbonamento.",
+      "rinnovare"
+    ],
+    "corretta": [
+      "Non intendo",
+      "rinnovare",
+      "il mio",
+      "abbonamento."
+    ],
     "accettate": [],
-    "spiegazione": "Intendere, nel significato di avere intenzione, introduce direttamente l'infinito senza preposizione.",
-    "errore_tipo": "reggenza_verbale_diretta",
-    "nota_registro": "Costruzione standard, utilizzabile anche per comunicare una decisione a un fornitore di servizi."
+    "spiegazione": "Intendere, nel senso di avere intenzione, introduce direttamente l’infinito.",
+    "errore_tipo": "reggenza_verbale",
+    "nota_registro": "Costruzione standard."
   },
   {
     "id": "reggenze-016",
@@ -230,14 +308,21 @@
     "tipo": "scelta",
     "difficolta": 3,
     "registro": "professionale",
-    "consegna": "Seleziona la preposizione richiesta dal verbo.",
+    "consegna": "Seleziona la preposizione richiesta.",
     "testo": "Il corso mira ___ sviluppare competenze digitali avanzate.",
-    "opzioni": ["di", "a", "da", "in"],
-    "corretta": ["a"],
+    "opzioni": [
+      "di",
+      "a",
+      "da",
+      "in"
+    ],
+    "corretta": [
+      "a"
+    ],
     "accettate": [],
-    "spiegazione": "Mirare, nel significato di avere come obiettivo, regge a davanti all'infinito.",
-    "errore_tipo": "reggenza_verbale_infinito",
-    "nota_registro": "Espressione tipica della comunicazione formativa e progettuale."
+    "spiegazione": "Mirare, nel senso di avere come obiettivo, regge a.",
+    "errore_tipo": "reggenza_verbale",
+    "nota_registro": "Costruzione standard."
   },
   {
     "id": "reggenze-017",
@@ -245,14 +330,21 @@
     "tipo": "scelta",
     "difficolta": 3,
     "registro": "professionale",
-    "consegna": "Seleziona la costruzione corretta.",
+    "consegna": "Seleziona la preposizione richiesta.",
     "testo": "La direzione ha autorizzato i dipendenti ___ lavorare da remoto.",
-    "opzioni": ["di", "da", "a", "in"],
-    "corretta": ["a"],
+    "opzioni": [
+      "di",
+      "da",
+      "a",
+      "in"
+    ],
+    "corretta": [
+      "a"
+    ],
     "accettate": [],
-    "spiegazione": "Autorizzare qualcuno a fare qualcosa richiede un complemento oggetto seguito da a e dall'infinito.",
-    "errore_tipo": "reggenza_verbale_doppia",
-    "nota_registro": "Costruzione comune nelle comunicazioni aziendali."
+    "spiegazione": "Autorizzare qualcuno a fare qualcosa richiede a davanti all’infinito.",
+    "errore_tipo": "reggenza_verbale",
+    "nota_registro": "Costruzione standard."
   },
   {
     "id": "reggenze-018",
@@ -260,14 +352,21 @@
     "tipo": "scelta",
     "difficolta": 3,
     "registro": "neutro",
-    "consegna": "Seleziona la preposizione corretta.",
+    "consegna": "Seleziona la preposizione richiesta.",
     "testo": "Il tecnico mi ha dissuaso ___ sostituire la scheda madre.",
-    "opzioni": ["a", "di", "per", "dal"],
-    "corretta": ["dal"],
+    "opzioni": [
+      "a",
+      "di",
+      "per",
+      "dal"
+    ],
+    "corretta": [
+      "dal"
+    ],
     "accettate": [],
-    "spiegazione": "Dissuadere qualcuno dal fare qualcosa richiede la preposizione da, normalmente articolata davanti all'infinito.",
-    "errore_tipo": "reggenza_verbale_doppia",
-    "nota_registro": "Dissuadere è leggermente più formale di convincere a non fare qualcosa."
+    "spiegazione": "Dissuadere qualcuno dal fare qualcosa regge da, normalmente articolata davanti all’infinito.",
+    "errore_tipo": "reggenza_verbale",
+    "nota_registro": "Costruzione standard."
   },
   {
     "id": "reggenze-019",
@@ -275,14 +374,16 @@
     "tipo": "completamento",
     "difficolta": 3,
     "registro": "professionale",
-    "consegna": "Inserisci le due preposizioni semplici mancanti, nell'ordine richiesto.",
-    "testo": "Ho chiesto ___ un collega ___ controllare il preventivo.",
+    "consegna": "Inserisci la preposizione mancante.",
+    "testo": "Ho chiesto a un collega ___ controllare il preventivo.",
     "opzioni": [],
-    "corretta": ["a", "di"],
+    "corretta": [
+      "di"
+    ],
     "accettate": [],
-    "spiegazione": "La costruzione chiedere a qualcuno di fare qualcosa distingue il destinatario della richiesta dall'azione richiesta.",
-    "errore_tipo": "reggenza_verbale_doppia",
-    "nota_registro": "Costruzione standard in ogni registro."
+    "spiegazione": "Chiedere a qualcuno di fare qualcosa distingue il destinatario dall’azione richiesta.",
+    "errore_tipo": "reggenza_verbale",
+    "nota_registro": "Costruzione standard."
   },
   {
     "id": "reggenze-020",
@@ -291,13 +392,15 @@
     "difficolta": 3,
     "registro": "professionale",
     "consegna": "Inserisci la preposizione articolata mancante.",
-    "testo": "L'azienda deve attenersi ___ disposizioni contrattuali.",
+    "testo": "L’azienda deve attenersi ___ disposizioni contrattuali.",
     "opzioni": [],
-    "corretta": ["alle"],
+    "corretta": [
+      "alle"
+    ],
     "accettate": [],
-    "spiegazione": "Attenersi regge a davanti alle norme o alle indicazioni da rispettare.",
-    "errore_tipo": "reggenza_verbale_nominale",
-    "nota_registro": "Verbo caratteristico del registro amministrativo e professionale."
+    "spiegazione": "Attenersi regge a davanti alle norme da rispettare.",
+    "errore_tipo": "reggenza_verbale",
+    "nota_registro": "Costruzione standard."
   },
   {
     "id": "reggenze-021",
@@ -308,11 +411,13 @@
     "consegna": "Inserisci la preposizione mancante.",
     "testo": "Non sono ancora in grado ___ valutare tutte le conseguenze.",
     "opzioni": [],
-    "corretta": ["di"],
+    "corretta": [
+      "di"
+    ],
     "accettate": [],
-    "spiegazione": "La locuzione essere in grado regge di davanti all'infinito.",
-    "errore_tipo": "reggenza_locuzione_aggettivale",
-    "nota_registro": "Espressione neutra, utilizzabile anche in contesti formali."
+    "spiegazione": "Essere in grado regge di davanti all’infinito.",
+    "errore_tipo": "reggenza_verbale",
+    "nota_registro": "Costruzione standard."
   },
   {
     "id": "reggenze-022",
@@ -320,14 +425,16 @@
     "tipo": "caccia-errore",
     "difficolta": 3,
     "registro": "professionale",
-    "consegna": "Correggi esclusivamente la preposizione errata e riscrivi la frase, mantenendo il significato di richiesta insistente finalizzata a ottenere una risposta scritta.",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta.",
     "testo": "Il responsabile ha insistito di ricevere una risposta scritta.",
     "opzioni": [],
-    "corretta": ["Il responsabile ha insistito per ricevere una risposta scritta."],
+    "corretta": [
+      "per"
+    ],
     "accettate": [],
-    "spiegazione": "Insistere regge per davanti all'infinito che esprime il risultato che si vuole ottenere. La costruzione insistere nel fare qualcosa indica invece la perseveranza in un'azione.",
-    "errore_tipo": "reggenza_verbale_infinito",
-    "nota_registro": "La distinzione tra per e nel è semantica, non dipende dal grado di formalità."
+    "spiegazione": "Insistere per fare qualcosa indica il risultato che si vuole ottenere.",
+    "errore_tipo": "reggenza_errata",
+    "nota_registro": "Per esprime la finalità della richiesta; nel indica invece perseveranza in un’azione."
   },
   {
     "id": "reggenze-023",
@@ -335,14 +442,16 @@
     "tipo": "caccia-errore",
     "difficolta": 3,
     "registro": "neutro",
-    "consegna": "Correggi esclusivamente la preposizione errata e riscrivi la frase.",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta.",
     "testo": "Mi sono dimenticato a salvare le modifiche.",
     "opzioni": [],
-    "corretta": ["Mi sono dimenticato di salvare le modifiche."],
+    "corretta": [
+      "di"
+    ],
     "accettate": [],
-    "spiegazione": "Dimenticarsi regge di quando introduce un'azione che non si è ricordato di compiere.",
-    "errore_tipo": "reggenza_verbale_infinito",
-    "nota_registro": "La costruzione con a non è una variante dell'italiano standard."
+    "spiegazione": "Dimenticarsi regge di davanti all’infinito.",
+    "errore_tipo": "reggenza_errata",
+    "nota_registro": "La preposizione originale non è corretta nell’italiano standard."
   },
   {
     "id": "reggenze-024",
@@ -351,13 +460,23 @@
     "difficolta": 3,
     "registro": "professionale",
     "consegna": "Ricostruisci la frase iniziando con Il contratto.",
-    "testo": "Disponi i blocchi nell'ordine corretto.",
-    "opzioni": ["a rispettare", "Il contratto", "le scadenze concordate.", "obbliga il fornitore"],
-    "corretta": ["Il contratto", "obbliga il fornitore", "a rispettare", "le scadenze concordate."],
+    "testo": "Disponi i blocchi nell’ordine corretto.",
+    "opzioni": [
+      "a rispettare",
+      "Il contratto",
+      "le scadenze concordate.",
+      "obbliga il fornitore"
+    ],
+    "corretta": [
+      "Il contratto",
+      "obbliga il fornitore",
+      "a rispettare",
+      "le scadenze concordate."
+    ],
     "accettate": [],
-    "spiegazione": "Obbligare qualcuno a fare qualcosa richiede a davanti all'infinito.",
-    "errore_tipo": "reggenza_verbale_doppia",
-    "nota_registro": "Costruzione frequente nel linguaggio contrattuale."
+    "spiegazione": "Obbligare qualcuno regge a davanti all’infinito.",
+    "errore_tipo": "reggenza_verbale",
+    "nota_registro": "Costruzione standard."
   },
   {
     "id": "reggenze-025",
@@ -366,13 +485,23 @@
     "difficolta": 3,
     "registro": "neutro",
     "consegna": "Ricostruisci la frase iniziando con Il problema.",
-    "testo": "Disponi i blocchi nell'ordine corretto.",
-    "opzioni": ["informazioni affidabili.", "nel reperire", "Il problema", "consiste"],
-    "corretta": ["Il problema", "consiste", "nel reperire", "informazioni affidabili."],
+    "testo": "Disponi i blocchi nell’ordine corretto.",
+    "opzioni": [
+      "informazioni affidabili.",
+      "nel reperire",
+      "Il problema",
+      "consiste"
+    ],
+    "corretta": [
+      "Il problema",
+      "consiste",
+      "nel reperire",
+      "informazioni affidabili."
+    ],
     "accettate": [],
-    "spiegazione": "Consistere regge in quando introduce l'elemento costitutivo di qualcosa, anche espresso mediante un infinito.",
-    "errore_tipo": "reggenza_verbale_infinito",
-    "nota_registro": "Costruzione comune nel linguaggio argomentativo."
+    "spiegazione": "Consistere regge in.",
+    "errore_tipo": "reggenza_verbale",
+    "nota_registro": "Costruzione standard."
   },
   {
     "id": "reggenze-026",
@@ -380,14 +509,21 @@
     "tipo": "registro",
     "difficolta": 3,
     "registro": "formale",
-    "consegna": "Seleziona la formulazione più adatta a una richiesta istituzionale scritta.",
+    "consegna": "Seleziona la formulazione più adatta al contesto.",
     "testo": "Devi chiedere a un ufficio di inviarti una copia di un documento.",
-    "opzioni": ["Ti chiedo di mandarmi una copia del documento.", "Vi prego di trasmettermi una copia del documento.", "Mi mandate una copia del documento?", "Vi prego a trasmettermi una copia del documento."],
-    "corretta": ["Vi prego di trasmettermi una copia del documento."],
+    "opzioni": [
+      "Ti chiedo di mandarmi una copia del documento.",
+      "Vi prego di trasmettermi una copia del documento.",
+      "Mi mandate una copia del documento?",
+      "Vi prego a trasmettermi una copia del documento."
+    ],
+    "corretta": [
+      "Vi prego di trasmettermi una copia del documento."
+    ],
     "accettate": [],
-    "spiegazione": "Pregare qualcuno di fare qualcosa richiede di davanti all'infinito. La seconda formulazione presenta un registro più adatto alla comunicazione istituzionale.",
+    "spiegazione": "Pregare qualcuno regge di davanti all’infinito.",
     "errore_tipo": "adeguatezza_registro_e_reggenza",
-    "nota_registro": "La prima e la terza formulazione sono grammaticalmente corrette ma meno formali; la quarta contiene un errore di reggenza."
+    "nota_registro": "La prima e la terza sono meno formali; la quarta presenta un errore di reggenza."
   },
   {
     "id": "reggenze-027",
@@ -395,14 +531,21 @@
     "tipo": "registro",
     "difficolta": 3,
     "registro": "professionale",
-    "consegna": "Seleziona la formulazione grammaticalmente corretta e adatta a una relazione tecnica formale, evitando espressioni colloquiali.",
-    "testo": "Devi comunicare che un aggiornamento informatico ha reso possibile la riduzione dei tempi di elaborazione.",
-    "opzioni": ["Grazie all'aggiornamento ci mettiamo molto meno.", "L'aggiornamento ha permesso a ridurre i tempi di elaborazione.", "L'aggiornamento ha consentito di ridurre i tempi di elaborazione.", "L'aggiornamento ha consentito a ridurre i tempi di elaborazione."],
-    "corretta": ["L'aggiornamento ha consentito di ridurre i tempi di elaborazione."],
+    "consegna": "Seleziona la formulazione più adatta al contesto.",
+    "testo": "In una relazione tecnica devi comunicare la riduzione dei tempi di elaborazione grazie a un aggiornamento.",
+    "opzioni": [
+      "Grazie all’aggiornamento ci mettiamo molto meno.",
+      "L’aggiornamento ha permesso a ridurre i tempi di elaborazione.",
+      "L’aggiornamento ha consentito di ridurre i tempi di elaborazione.",
+      "L’aggiornamento ha consentito a ridurre i tempi di elaborazione."
+    ],
+    "corretta": [
+      "L’aggiornamento ha consentito di ridurre i tempi di elaborazione."
+    ],
     "accettate": [],
-    "spiegazione": "Consentire e permettere, quando introducono direttamente un'azione resa possibile, reggono di davanti all'infinito. La terza formulazione descrive il risultato con un lessico tecnico appropriato.",
+    "spiegazione": "Consentire e permettere reggono di davanti all’infinito.",
     "errore_tipo": "adeguatezza_registro_e_reggenza",
-    "nota_registro": "La prima formulazione è grammaticalmente corretta ma colloquiale; la seconda e la quarta contengono errori di reggenza."
+    "nota_registro": "La prima è colloquiale; la seconda e la quarta contengono errori di reggenza."
   },
   {
     "id": "reggenze-028",
@@ -410,14 +553,21 @@
     "tipo": "scelta",
     "difficolta": 4,
     "registro": "formale",
-    "consegna": "Seleziona la preposizione richiesta dal verbo.",
+    "consegna": "Seleziona la preposizione richiesta.",
     "testo": "La valutazione non può prescindere ___ risultati delle verifiche.",
-    "opzioni": ["dai", "ai", "nei", "sui"],
-    "corretta": ["dai"],
+    "opzioni": [
+      "dai",
+      "ai",
+      "nei",
+      "sui"
+    ],
+    "corretta": [
+      "dai"
+    ],
     "accettate": [],
-    "spiegazione": "Prescindere regge da e significa non tenere conto di qualcosa o farne a meno.",
-    "errore_tipo": "reggenza_verbale_nominale",
-    "nota_registro": "Verbo frequente nel linguaggio tecnico e argomentativo."
+    "spiegazione": "Prescindere regge da.",
+    "errore_tipo": "reggenza_verbale",
+    "nota_registro": "Registro tecnico e argomentativo."
   },
   {
     "id": "reggenze-029",
@@ -425,14 +575,21 @@
     "tipo": "scelta",
     "difficolta": 4,
     "registro": "professionale",
-    "consegna": "Seleziona la preposizione richiesta dall'aggettivo.",
+    "consegna": "Seleziona la preposizione richiesta.",
     "testo": "La procedura adottata non è conforme ___ normativa vigente.",
-    "opzioni": ["della", "dalla", "alla", "sulla"],
-    "corretta": ["alla"],
+    "opzioni": [
+      "della",
+      "dalla",
+      "alla",
+      "sulla"
+    ],
+    "corretta": [
+      "alla"
+    ],
     "accettate": [],
-    "spiegazione": "L'aggettivo conforme regge a davanti al modello, alla norma o al criterio di riferimento.",
-    "errore_tipo": "reggenza_aggettivale_nominale",
-    "nota_registro": "Costruzione tipica del linguaggio amministrativo e giuridico."
+    "spiegazione": "Conforme regge a davanti alla norma di riferimento.",
+    "errore_tipo": "reggenza_aggettivale",
+    "nota_registro": "Registro amministrativo."
   },
   {
     "id": "reggenze-030",
@@ -440,14 +597,16 @@
     "tipo": "completamento",
     "difficolta": 4,
     "registro": "formale",
-    "consegna": "Inserisci la preposizione articolata richiesta dal verbo nella sua costruzione intransitiva.",
+    "consegna": "Inserisci la preposizione articolata richiesta dalla costruzione intransitiva.",
     "testo": "La nuova piattaforma supplisce ___ carenze del sistema precedente.",
     "opzioni": [],
-    "corretta": ["alle"],
+    "corretta": [
+      "alle"
+    ],
     "accettate": [],
-    "spiegazione": "Nella costruzione intransitiva, supplire regge a e significa compensare una mancanza o un'insufficienza. Il verbo ammette anche una costruzione transitiva.",
-    "errore_tipo": "reggenza_verbale_nominale",
-    "nota_registro": "La costruzione intransitiva è comune nel registro formale; l'uso transitivo non costituisce di per sé un errore grammaticale."
+    "spiegazione": "Nella costruzione intransitiva supplire regge a.",
+    "errore_tipo": "reggenza_verbale",
+    "nota_registro": "Il verbo ammette anche una costruzione transitiva."
   },
   {
     "id": "reggenze-031",
@@ -458,11 +617,13 @@
     "consegna": "Inserisci la preposizione articolata mancante.",
     "testo": "Il ritardo è imputabile ___ mancata consegna dei materiali.",
     "opzioni": [],
-    "corretta": ["alla"],
+    "corretta": [
+      "alla"
+    ],
     "accettate": [],
-    "spiegazione": "L'aggettivo imputabile regge a davanti alla causa o al soggetto cui si attribuisce una responsabilità.",
-    "errore_tipo": "reggenza_aggettivale_nominale",
-    "nota_registro": "Espressione tipica delle relazioni tecniche e amministrative."
+    "spiegazione": "Imputabile regge a davanti alla causa cui si attribuisce la responsabilità.",
+    "errore_tipo": "reggenza_verbale",
+    "nota_registro": "Costruzione standard."
   },
   {
     "id": "reggenze-032",
@@ -470,14 +631,16 @@
     "tipo": "caccia-errore",
     "difficolta": 4,
     "registro": "formale",
-    "consegna": "Correggi esclusivamente la preposizione errata e riscrivi la frase.",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta.",
     "testo": "La società ha ottemperato degli obblighi previsti dal contratto.",
     "opzioni": [],
-    "corretta": ["La società ha ottemperato agli obblighi previsti dal contratto."],
+    "corretta": [
+      "agli"
+    ],
     "accettate": [],
-    "spiegazione": "Ottemperare regge a davanti alla disposizione o all'obbligo cui si dà esecuzione.",
-    "errore_tipo": "reggenza_verbale_nominale",
-    "nota_registro": "Ottemperare appartiene prevalentemente al registro giuridico-amministrativo."
+    "spiegazione": "Ottemperare regge a davanti agli obblighi da rispettare.",
+    "errore_tipo": "reggenza_errata",
+    "nota_registro": "Ottemperare appartiene al registro giuridico-amministrativo."
   },
   {
     "id": "reggenze-033",
@@ -485,14 +648,18 @@
     "tipo": "caccia-errore",
     "difficolta": 4,
     "registro": "professionale",
-    "consegna": "Correggi esclusivamente la preposizione errata e riscrivi la frase.",
-    "testo": "L'azienda è intenzionata di ampliare la propria rete commerciale.",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta.",
+    "testo": "L’azienda è intenzionata di ampliare la propria rete commerciale.",
     "opzioni": [],
-    "corretta": ["L'azienda è intenzionata ad ampliare la propria rete commerciale."],
-    "accettate": ["L'azienda è intenzionata a ampliare la propria rete commerciale."],
-    "spiegazione": "Essere intenzionato regge a, diversamente dalla locuzione avere intenzione, che regge di.",
-    "errore_tipo": "confusione_reggenze_affini",
-    "nota_registro": "La forma ad è preferibile davanti ad ampliare, ma la d eufonica non è obbligatoria."
+    "corretta": [
+      "ad"
+    ],
+    "accettate": [
+      "a"
+    ],
+    "spiegazione": "Essere intenzionato regge a; avere intenzione regge di.",
+    "errore_tipo": "reggenza_errata",
+    "nota_registro": "Ad è preferibile per eufonia, ma a è grammaticalmente valido."
   },
   {
     "id": "reggenze-034",
@@ -501,13 +668,23 @@
     "difficolta": 4,
     "registro": "formale",
     "consegna": "Ricostruisci la frase iniziando con La proposta.",
-    "testo": "Disponi i blocchi nell'ordine corretto.",
-    "opzioni": ["suscettibile", "La proposta", "di ulteriori modifiche.", "è"],
-    "corretta": ["La proposta", "è", "suscettibile", "di ulteriori modifiche."],
+    "testo": "Disponi i blocchi nell’ordine corretto.",
+    "opzioni": [
+      "suscettibile",
+      "La proposta",
+      "di ulteriori modifiche.",
+      "è"
+    ],
+    "corretta": [
+      "La proposta",
+      "è",
+      "suscettibile",
+      "di ulteriori modifiche."
+    ],
     "accettate": [],
-    "spiegazione": "Suscettibile regge di quando indica la possibilità che qualcosa subisca una trasformazione.",
-    "errore_tipo": "reggenza_aggettivale_nominale",
-    "nota_registro": "Costruzione propria del linguaggio formale e tecnico."
+    "spiegazione": "Suscettibile regge di quando indica una possibile trasformazione.",
+    "errore_tipo": "reggenza_verbale",
+    "nota_registro": "Registro tecnico e formale."
   },
   {
     "id": "reggenze-035",
@@ -515,14 +692,21 @@
     "tipo": "registro",
     "difficolta": 4,
     "registro": "formale",
-    "consegna": "Seleziona la formulazione più adatta a una comunicazione amministrativa che impone il rispetto di una scadenza.",
-    "testo": "L'ufficio deve ricordare ai destinatari che sono obbligati a rispettare il termine stabilito.",
-    "opzioni": ["Dovete stare attenti a non superare la scadenza.", "Siete tenuti di rispettare il termine stabilito.", "Siete tenuti a rispettare il termine stabilito.", "Cercate di rispettare la scadenza."],
-    "corretta": ["Siete tenuti a rispettare il termine stabilito."],
+    "consegna": "Seleziona la formulazione più adatta al contesto.",
+    "testo": "In una comunicazione amministrativa devi ricordare ai destinatari un obbligo di rispettare una scadenza.",
+    "opzioni": [
+      "Dovete stare attenti a non superare la scadenza.",
+      "Siete tenuti di rispettare il termine stabilito.",
+      "Siete tenuti a rispettare il termine stabilito.",
+      "Cercate di rispettare la scadenza."
+    ],
+    "corretta": [
+      "Siete tenuti a rispettare il termine stabilito."
+    ],
     "accettate": [],
-    "spiegazione": "Essere tenuto regge a davanti all'infinito ed esprime un obbligo. La costruzione è particolarmente adatta alla comunicazione amministrativa.",
+    "spiegazione": "Essere tenuto regge a ed esprime un obbligo.",
     "errore_tipo": "adeguatezza_registro_e_reggenza",
-    "nota_registro": "La prima e la quarta formulazione sono grammaticali ma non esprimono l'obbligo con la stessa precisione; la seconda presenta una reggenza errata."
+    "nota_registro": "La prima e la quarta sono grammaticali ma meno precise; la seconda contiene un errore."
   },
   {
     "id": "reggenze-036",
@@ -530,14 +714,21 @@
     "tipo": "scelta",
     "difficolta": 5,
     "registro": "formale",
-    "consegna": "Seleziona la preposizione richiesta dall'aggettivo.",
+    "consegna": "Seleziona la preposizione richiesta.",
     "testo": "Le osservazioni presentate sono attinenti ___ contenuto della controversia.",
-    "opzioni": ["del", "al", "dal", "nel"],
-    "corretta": ["al"],
+    "opzioni": [
+      "del",
+      "al",
+      "dal",
+      "nel"
+    ],
+    "corretta": [
+      "al"
+    ],
     "accettate": [],
-    "spiegazione": "Attinente regge a davanti all'argomento con cui sussiste una relazione di pertinenza.",
-    "errore_tipo": "reggenza_aggettivale_nominale",
-    "nota_registro": "Aggettivo frequente nel linguaggio giuridico, amministrativo e accademico."
+    "spiegazione": "Attinente regge a davanti all’argomento pertinente.",
+    "errore_tipo": "reggenza_aggettivale",
+    "nota_registro": "Registro giuridico e accademico."
   },
   {
     "id": "reggenze-037",
@@ -545,14 +736,16 @@
     "tipo": "completamento",
     "difficolta": 5,
     "registro": "formale",
-    "consegna": "Inserisci le due preposizioni articolate mancanti, nell'ordine richiesto.",
-    "testo": "Il riconoscimento del beneficio è subordinato ___ verifica dei requisiti ed è indipendente ___ volontà del richiedente.",
+    "consegna": "Inserisci la preposizione articolata mancante.",
+    "testo": "Il riconoscimento del beneficio è subordinato alla verifica dei requisiti ed è indipendente ___ volontà del richiedente.",
     "opzioni": [],
-    "corretta": ["alla", "dalla"],
+    "corretta": [
+      "dalla"
+    ],
     "accettate": [],
-    "spiegazione": "Subordinato regge a quando introduce una condizione necessaria; indipendente regge da quando indica l'assenza di un rapporto di dipendenza.",
-    "errore_tipo": "reggenze_aggettivali_multiple",
-    "nota_registro": "Entrambe le costruzioni sono frequenti nella documentazione amministrativa."
+    "spiegazione": "Subordinato regge a; indipendente regge da.",
+    "errore_tipo": "reggenza_verbale",
+    "nota_registro": "Registro amministrativo."
   },
   {
     "id": "reggenze-038",
@@ -560,14 +753,16 @@
     "tipo": "caccia-errore",
     "difficolta": 5,
     "registro": "formale",
-    "consegna": "Correggi esclusivamente le due preposizioni errate e riscrivi la frase.",
-    "testo": "Il dirigente ha esortato il personale di attenersi delle nuove disposizioni.",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta.",
+    "testo": "Il dirigente ha esortato il personale ad attenersi delle nuove disposizioni.",
     "opzioni": [],
-    "corretta": ["Il dirigente ha esortato il personale ad attenersi alle nuove disposizioni."],
-    "accettate": ["Il dirigente ha esortato il personale a attenersi alle nuove disposizioni."],
-    "spiegazione": "Esortare qualcuno regge a davanti all'infinito; anche attenersi regge a davanti alle disposizioni da rispettare.",
-    "errore_tipo": "reggenze_verbali_concatenate",
-    "nota_registro": "La d eufonica è preferibile ma non obbligatoria; entrambe le reggenze con a sono invece necessarie."
+    "corretta": [
+      "alle"
+    ],
+    "accettate": [],
+    "spiegazione": "Esortare qualcuno regge a davanti all’infinito; attenersi regge a davanti alle disposizioni.",
+    "errore_tipo": "reggenza_errata",
+    "nota_registro": "Entrambe le reggenze sono necessarie nell’italiano standard."
   },
   {
     "id": "reggenze-039",
@@ -576,13 +771,25 @@
     "difficolta": 5,
     "registro": "formale",
     "consegna": "Ricostruisci la frase iniziando con Il fornitore.",
-    "testo": "Disponi i blocchi nell'ordine corretto, rispettando entrambe le reggenze.",
-    "opzioni": ["a far fronte", "Il fornitore", "alle spese", "si è impegnato", "di manutenzione straordinaria."],
-    "corretta": ["Il fornitore", "si è impegnato", "a far fronte", "alle spese", "di manutenzione straordinaria."],
+    "testo": "Disponi i blocchi nell’ordine corretto.",
+    "opzioni": [
+      "a far fronte",
+      "Il fornitore",
+      "alle spese",
+      "si è impegnato",
+      "di manutenzione straordinaria."
+    ],
+    "corretta": [
+      "Il fornitore",
+      "si è impegnato",
+      "a far fronte",
+      "alle spese",
+      "di manutenzione straordinaria."
+    ],
     "accettate": [],
-    "spiegazione": "Impegnarsi regge a davanti all'infinito; anche la locuzione far fronte regge a davanti all'elemento da affrontare.",
-    "errore_tipo": "reggenze_verbali_concatenate",
-    "nota_registro": "Costruzione caratteristica del linguaggio commerciale e contrattuale."
+    "spiegazione": "Impegnarsi regge a davanti all’infinito; far fronte regge a davanti all’elemento da affrontare.",
+    "errore_tipo": "reggenza_verbale",
+    "nota_registro": "Registro contrattuale."
   },
   {
     "id": "reggenze-040",
@@ -590,13 +797,20 @@
     "tipo": "registro",
     "difficolta": 5,
     "registro": "formale",
-    "consegna": "Seleziona la formulazione che esprime in modo più preciso, nel registro giuridico-amministrativo, l'esenzione da un obbligo.",
-    "testo": "Un soggetto non è più obbligato a presentare la documentazione integrativa.",
-    "opzioni": ["Il soggetto è esonerato dall'obbligo di presentare la documentazione integrativa.", "Il soggetto può evitare di presentare la documentazione integrativa.", "Il soggetto è esonerato all'obbligo di presentare la documentazione integrativa.", "Il soggetto non deve più presentare i documenti aggiuntivi."],
-    "corretta": ["Il soggetto è esonerato dall'obbligo di presentare la documentazione integrativa."],
+    "consegna": "Seleziona la formulazione più adatta al contesto.",
+    "testo": "In un atto amministrativo devi esprimere con precisione l’esenzione dall’obbligo di presentare documenti integrativi.",
+    "opzioni": [
+      "Il soggetto è esonerato dall’obbligo di presentare la documentazione integrativa.",
+      "Il soggetto può evitare di presentare la documentazione integrativa.",
+      "Il soggetto è esonerato all’obbligo di presentare la documentazione integrativa.",
+      "Il soggetto non deve più presentare i documenti aggiuntivi."
+    ],
+    "corretta": [
+      "Il soggetto è esonerato dall’obbligo di presentare la documentazione integrativa."
+    ],
     "accettate": [],
-    "spiegazione": "Esonerare qualcuno da un obbligo richiede da; il sostantivo obbligo regge di davanti all'infinito. La formulazione esplicita la natura giuridica dell'esenzione.",
-    "errore_tipo": "adeguatezza_registro_e_reggenze_concatenate",
-    "nota_registro": "La seconda e la quarta formulazione sono grammaticalmente corrette ma meno precise sul piano giuridico; la terza contiene un errore di reggenza."
+    "spiegazione": "Esonerare qualcuno regge da; obbligo regge di davanti all’infinito.",
+    "errore_tipo": "adeguatezza_registro_e_reggenza",
+    "nota_registro": "La seconda e la quarta sono meno precise sul piano giuridico; la terza contiene un errore."
   }
 ]
