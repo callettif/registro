@@ -7,12 +7,12 @@
     "registro": "neutro",
     "consegna": "Seleziona il participio passato corretto.",
     "testo": "Ho ___ il documento prima della riunione.",
-    "opzioni": ["legguto", "letto", "leggiuto", "letta"],
+    "opzioni": ["legguto", "letto", "leggiuto", "letti"],
     "corretta": ["letto"],
     "accettate": [],
-    "spiegazione": "Il participio passato di leggere è letto. Con l'ausiliare avere e l'oggetto posposto si usa normalmente la forma maschile singolare.",
+    "spiegazione": "Il participio passato di leggere è letto. Con l'ausiliare avere e un complemento oggetto posposto si usa normalmente la forma maschile singolare.",
     "errore_tipo": "formazione_participio_irregolare",
-    "nota_registro": "Forma corretta in tutti i registri."
+    "nota_registro": "Forma standard in tutti i registri."
   },
   {
     "id": "participio_002",
@@ -25,7 +25,7 @@
     "opzioni": ["arrivato", "arrivate", "arrivati", "arrivata"],
     "corretta": ["arrivate"],
     "accettate": [],
-    "spiegazione": "Con l'ausiliare essere il participio passato concorda in genere e numero con il soggetto.",
+    "spiegazione": "Con l'ausiliare essere, nei tempi composti di arrivare, il participio passato concorda in genere e numero con il soggetto.",
     "errore_tipo": "mancato_accordo_con_soggetto",
     "nota_registro": "L'accordo è obbligatorio anche nel parlato informale."
   },
@@ -50,12 +50,12 @@
     "tipo": "scelta",
     "difficolta": 1,
     "registro": "neutro",
-    "consegna": "Completa la frase scegliendo la forma corretta.",
+    "consegna": "Seleziona la forma corretta.",
     "testo": "La stampante si è ___ durante l'aggiornamento.",
     "opzioni": ["bloccato", "bloccati", "bloccate", "bloccata"],
     "corretta": ["bloccata"],
     "accettate": [],
-    "spiegazione": "Con il verbo pronominale bloccarsi il participio concorda con il soggetto femminile singolare.",
+    "spiegazione": "Con il verbo pronominale bloccarsi il participio concorda con il soggetto, in questo caso femminile singolare.",
     "errore_tipo": "accordo_participio_verbo_pronominale",
     "nota_registro": "La concordanza è obbligatoria in tutti i registri."
   },
@@ -70,7 +70,7 @@
     "opzioni": ["chiuduto", "chiuso", "chiudito", "chiudato"],
     "corretta": ["chiuso"],
     "accettate": [],
-    "spiegazione": "Il participio passato di chiudere è chiuso, non una forma costruita regolarmente sulla radice dell'infinito.",
+    "spiegazione": "Il participio passato di chiudere è chiuso e presenta una formazione irregolare.",
     "errore_tipo": "formazione_participio_irregolare",
     "nota_registro": "Forma standard anche nella conversazione quotidiana."
   },
@@ -85,9 +85,9 @@
     "opzioni": ["controllato", "controllata", "controllate", "controllati"],
     "corretta": ["controllate"],
     "accettate": [],
-    "spiegazione": "Con i pronomi oggetto diretto lo, la, li e le anteposti all'ausiliare avere, il participio concorda con il pronome.",
+    "spiegazione": "Con i pronomi atoni di terza persona lo, la, li e le in funzione di oggetto diretto, anteposti all'ausiliare avere, il participio concorda con il pronome.",
     "errore_tipo": "accordo_participio_pronome_diretto",
-    "nota_registro": "L'accordo appartiene alla grammatica dell'italiano standard."
+    "nota_registro": "L'accordo è richiesto nell'italiano standard."
   },
   {
     "id": "participio_007",
@@ -96,11 +96,11 @@
     "difficolta": 2,
     "registro": "professionale",
     "consegna": "Seleziona il participio passato corretto.",
-    "testo": "Il candidato ha ___ una proposta interessante.",
+    "testo": "Durante il colloquio, il candidato ha ___ una soluzione al problema.",
     "opzioni": ["proponuto", "proposto", "proponito", "propoto"],
     "corretta": ["proposto"],
     "accettate": [],
-    "spiegazione": "Il participio passato di proporre è proposto, come quello di porre è posto.",
+    "spiegazione": "Il participio passato di proporre è proposto, secondo il modello di porre, il cui participio è posto.",
     "errore_tipo": "formazione_participio_verbo_composto",
     "nota_registro": "Forma corretta sia nel parlato sia nello scritto."
   },
@@ -111,11 +111,11 @@
     "difficolta": 2,
     "registro": "neutro",
     "consegna": "Seleziona la forma corretta.",
-    "testo": "Le due coincidenze sono state ___.",
-    "opzioni": ["perso", "persi", "persa", "perse"],
-    "corretta": ["perse"],
+    "testo": "A causa del maltempo, le due escursioni sono state ___.",
+    "opzioni": ["annullato", "annullati", "annullata", "annullate"],
+    "corretta": ["annullate"],
     "accettate": [],
-    "spiegazione": "Nella costruzione passiva il participio passato concorda con il soggetto.",
+    "spiegazione": "Nella costruzione passiva il participio passato concorda con il soggetto, in questo caso le due escursioni.",
     "errore_tipo": "accordo_participio_passivo",
     "nota_registro": "La concordanza non dipende dal grado di formalità."
   },
@@ -145,7 +145,7 @@
     "opzioni": ["comprata", "comprate", "comprati", "comprato"],
     "corretta": ["comprati"],
     "accettate": [],
-    "spiegazione": "Il pronome diretto li richiede il participio passato al maschile plurale.",
+    "spiegazione": "Il pronome diretto li, riferito ai biglietti, richiede il participio passato al maschile plurale.",
     "errore_tipo": "accordo_participio_pronome_diretto",
     "nota_registro": "L'accordo è richiesto anche nella lingua parlata standard."
   },
@@ -160,7 +160,7 @@
     "opzioni": [],
     "corretta": ["scritto"],
     "accettate": [],
-    "spiegazione": "Il participio passato di scrivere è scritto.",
+    "spiegazione": "Il participio passato di scrivere è scritto. Il genere del soggetto non determina l'accordo del participio in questa costruzione con avere.",
     "errore_tipo": "formazione_participio_irregolare",
     "nota_registro": "Forma comune a tutti i registri."
   },
@@ -171,13 +171,13 @@
     "difficolta": 2,
     "registro": "neutro",
     "consegna": "Inserisci il participio passato del verbo indicato.",
-    "testo": "Le due applicazioni sono ___ (scomparire) dal menu.",
+    "testo": "Dopo l'aggiornamento, le due applicazioni sono ___ (sparire) dal menu.",
     "opzioni": [],
-    "corretta": ["scomparse"],
+    "corretta": ["sparite"],
     "accettate": [],
-    "spiegazione": "Il participio passato di scomparire è scomparso e concorda con il soggetto quando è accompagnato dall'ausiliare essere.",
-    "errore_tipo": "formazione_e_accordo_participio",
-    "nota_registro": "La forma è appropriata anche nella comunicazione tecnica."
+    "spiegazione": "Il participio passato di sparire è sparito. Con l'ausiliare essere concorda con il soggetto femminile plurale le due applicazioni.",
+    "errore_tipo": "accordo_participio_con_soggetto",
+    "nota_registro": "Sparire è naturale anche nella conversazione relativa a problemi informatici."
   },
   {
     "id": "participio_013",
@@ -190,7 +190,7 @@
     "opzioni": [],
     "corretta": ["tradotto"],
     "accettate": [],
-    "spiegazione": "Il participio passato di tradurre è tradotto.",
+    "spiegazione": "Il participio passato di tradurre è tradotto, secondo il modello di altri verbi terminanti in -durre.",
     "errore_tipo": "formazione_participio_verbo_composto",
     "nota_registro": "Forma standard in tutti i registri."
   },
@@ -200,7 +200,7 @@
     "tipo": "caccia-errore",
     "difficolta": 2,
     "registro": "professionale",
-    "consegna": "Riscrivi soltanto il participio passato errato.",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta",
     "testo": "Le richieste sono state ricevuto entro la scadenza.",
     "opzioni": [],
     "corretta": ["ricevute"],
@@ -215,14 +215,14 @@
     "tipo": "caccia-errore",
     "difficolta": 2,
     "registro": "colloquiale",
-    "consegna": "Riscrivi soltanto il participio passato errato.",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta",
     "testo": "Ho spegnuto il telefono durante il volo.",
     "opzioni": [],
     "corretta": ["spento"],
     "accettate": [],
     "spiegazione": "Il participio passato di spegnere è spento.",
     "errore_tipo": "regolarizzazione_participio_irregolare",
-    "nota_registro": "Spegnuto non appartiene all'italiano standard."
+    "nota_registro": "Spegnuto non è una forma ammessa nell'italiano standard."
   },
   {
     "id": "participio_016",
@@ -235,7 +235,7 @@
     "opzioni": ["comunicato", "comunicati", "comunicate", "comunicata"],
     "corretta": ["comunicate"],
     "accettate": [],
-    "spiegazione": "Nel pronome combinato gliele, le rappresenta l'oggetto diretto femminile plurale e determina l'accordo del participio.",
+    "spiegazione": "Nel pronome combinato gliele, l'elemento le rappresenta l'oggetto diretto femminile plurale e determina l'accordo del participio.",
     "errore_tipo": "accordo_participio_pronomi_combinati",
     "nota_registro": "L'accordo è richiesto nell'italiano standard."
   },
@@ -265,7 +265,7 @@
     "opzioni": [],
     "corretta": ["trasmesse"],
     "accettate": [],
-    "spiegazione": "Il participio passato di trasmettere è trasmesso e concorda con il pronome diretto femminile plurale le.",
+    "spiegazione": "Il participio passato di trasmettere è trasmesso. In questa frase assume la forma trasmesse per concordare con il pronome diretto femminile plurale le.",
     "errore_tipo": "formazione_e_accordo_participio",
     "nota_registro": "L'accordo è obbligatorio; trasmettere è frequente nella comunicazione professionale."
   },
@@ -276,11 +276,11 @@
     "difficolta": 3,
     "registro": "neutro",
     "consegna": "Inserisci il participio passato del verbo indicato.",
-    "testo": "Le due passeggere si sono ___ (accorgersi) troppo tardi dell'errore.",
+    "testo": "Le due passeggere si sono ___ (accorgersi) troppo tardi di aver preso il treno sbagliato.",
     "opzioni": [],
     "corretta": ["accorte"],
     "accettate": [],
-    "spiegazione": "Il participio passato di accorgersi è accorto e concorda con il soggetto femminile plurale.",
+    "spiegazione": "Il participio passato di accorgersi è accorto e concorda con il soggetto, in questo caso femminile plurale.",
     "errore_tipo": "formazione_e_accordo_verbo_pronominale",
     "nota_registro": "Forma corretta anche nel parlato informale."
   },
@@ -310,9 +310,9 @@
     "opzioni": [],
     "corretta": ["sostenuto"],
     "accettate": ["sostenute"],
-    "spiegazione": "Con il pronome relativo che in funzione di oggetto diretto, il participio può rimanere invariato oppure concordare con l'antecedente.",
+    "spiegazione": "Quando il pronome relativo che svolge la funzione di oggetto diretto, il participio passato con avere può rimanere invariato oppure concordare con l'antecedente del relativo.",
     "errore_tipo": "accordo_facoltativo_participio_relativo",
-    "nota_registro": "Entrambe le forme sono grammaticalmente corrette; quella invariata è molto comune nell'italiano contemporaneo."
+    "nota_registro": "Entrambe le forme sono grammaticalmente corrette; quella invariata è generalmente più comune nell'italiano contemporaneo."
   },
   {
     "id": "participio_022",
@@ -320,12 +320,12 @@
     "tipo": "caccia-errore",
     "difficolta": 3,
     "registro": "professionale",
-    "consegna": "Riscrivi soltanto il participio passato errato.",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta",
     "testo": "I documenti originali? Glieli abbiamo restituito ieri.",
     "opzioni": [],
     "corretta": ["restituiti"],
     "accettate": [],
-    "spiegazione": "Nel pronome combinato glieli, li rappresenta un oggetto diretto maschile plurale e richiede il participio restituiti.",
+    "spiegazione": "Nel pronome combinato glieli, l'elemento li rappresenta l'oggetto diretto maschile plurale e richiede il participio restituiti.",
     "errore_tipo": "accordo_participio_pronomi_combinati",
     "nota_registro": "La mancata concordanza è un errore nell'italiano standard."
   },
@@ -335,12 +335,12 @@
     "tipo": "caccia-errore",
     "difficolta": 3,
     "registro": "neutro",
-    "consegna": "Riscrivi soltanto il participio passato errato.",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta",
     "testo": "Le prenotazioni effettuato tramite l'app non sono rimborsabili.",
     "opzioni": [],
     "corretta": ["effettuate"],
     "accettate": [],
-    "spiegazione": "Il participio passato utilizzato con funzione attributiva concorda con il nome cui si riferisce.",
+    "spiegazione": "Il participio passato con funzione attributiva concorda in genere e numero con il nome cui si riferisce.",
     "errore_tipo": "accordo_participio_attributivo",
     "nota_registro": "L'accordo è obbligatorio anche nelle comunicazioni sintetiche."
   },
@@ -350,14 +350,14 @@
     "tipo": "caccia-errore",
     "difficolta": 3,
     "registro": "professionale",
-    "consegna": "Riscrivi soltanto il participio passato errato.",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta",
     "testo": "La commissione ha esprimuto un parere favorevole.",
     "opzioni": [],
     "corretta": ["espresso"],
     "accettate": [],
     "spiegazione": "Il participio passato di esprimere è espresso.",
     "errore_tipo": "regolarizzazione_participio_irregolare",
-    "nota_registro": "Esprimuto non è una variante colloquiale ammessa nello standard."
+    "nota_registro": "Esprimuto non è una forma ammessa nell'italiano standard."
   },
   {
     "id": "participio_025",
@@ -365,14 +365,14 @@
     "tipo": "ricostruzione",
     "difficolta": 3,
     "registro": "professionale",
-    "consegna": "Riordina i blocchi per ottenere una frase completa, rispettando la punteggiatura.",
-    "testo": "Ricostruisci una comunicazione relativa alla selezione del personale.",
-    "opzioni": ["contattate", "Le candidate selezionate", "entro venerdì.", "saranno"],
-    "corretta": ["Le candidate selezionate", "saranno", "contattate", "entro venerdì."],
+    "consegna": "Riordina tutti i blocchi rispettando maiuscole e punteggiatura.",
+    "testo": "Ricostruisci una comunicazione che indichi entro quando saranno contattate le candidate selezionate.",
+    "opzioni": ["contattate entro venerdì.", "Le candidate selezionate", "saranno"],
+    "corretta": ["Le candidate selezionate", "saranno", "contattate entro venerdì."],
     "accettate": [],
-    "spiegazione": "Nella costruzione passiva il participio contattate concorda con il soggetto le candidate selezionate.",
+    "spiegazione": "Nella costruzione passiva il participio contattate segue l'ausiliare essere e concorda con il soggetto le candidate selezionate.",
     "errore_tipo": "costruzione_passiva_e_accordo",
-    "nota_registro": "Struttura tipica delle comunicazioni professionali."
+    "nota_registro": "Struttura naturale nelle comunicazioni relative alla selezione del personale."
   },
   {
     "id": "participio_026",
@@ -380,12 +380,12 @@
     "tipo": "ricostruzione",
     "difficolta": 3,
     "registro": "colloquiale",
-    "consegna": "Riordina i blocchi rispettando maiuscole e punteggiatura.",
-    "testo": "Ricostruisci la risposta a una domanda sulle chiavi di casa.",
+    "consegna": "Riordina tutti i blocchi rispettando maiuscole e punteggiatura.",
+    "testo": "Ricostruisci la risposta alla domanda: Dove hai lasciato le chiavi di casa?",
     "opzioni": ["nel cassetto.", "Le ho", "lasciate"],
     "corretta": ["Le ho", "lasciate", "nel cassetto."],
     "accettate": [],
-    "spiegazione": "Il pronome diretto le precede l'ausiliare e richiede il participio femminile plurale lasciate.",
+    "spiegazione": "Il pronome diretto le precede l'ausiliare avere e richiede il participio femminile plurale lasciate.",
     "errore_tipo": "posizione_e_accordo_participio",
     "nota_registro": "Costruzione naturale nella conversazione quotidiana."
   },
@@ -395,14 +395,19 @@
     "tipo": "registro",
     "difficolta": 3,
     "registro": "formale",
-    "consegna": "Seleziona la formulazione più adatta a una comunicazione amministrativa formale.",
-    "testo": "Devi informare un cliente che la sua richiesta è stata ricevuta.",
-    "opzioni": ["La Sua richiesta è stata acquisita.", "Abbiamo ricevuto la tua richiesta.", "La Sua richiesta è stata acquisito.", "La Sua richiesta è stata acquisiti."],
-    "corretta": ["La Sua richiesta è stata acquisita."],
+    "consegna": "Seleziona la formulazione grammaticalmente corretta e coerente con il registro richiesto.",
+    "testo": "Scrivi a un cliente con cui non hai confidenza. Devi confermare la ricezione della sua richiesta mediante una costruzione passiva e utilizzando il Lei di cortesia.",
+    "opzioni": [
+      "La Sua richiesta è stata ricevuta.",
+      "La tua richiesta è stata ricevuta.",
+      "La Sua richiesta è stata ricevuto.",
+      "La Sua richiesta è stata ricevuti."
+    ],
+    "corretta": ["La Sua richiesta è stata ricevuta."],
     "accettate": [],
-    "spiegazione": "Il participio acquisita concorda con il soggetto femminile singolare. La prima formulazione è più coerente con il registro amministrativo formale.",
+    "spiegazione": "Il participio ricevuta concorda con il soggetto femminile singolare la richiesta. Il possessivo Sua è coerente con l'uso del Lei di cortesia.",
     "errore_tipo": "accordo_participio_e_adeguatezza_registro",
-    "nota_registro": "La seconda opzione è grammaticalmente corretta ma informale; la terza e la quarta contengono errori di concordanza."
+    "nota_registro": "La seconda opzione è grammaticale ma utilizza il tu; la terza e la quarta contengono errori di accordo. La maiuscola di cortesia è facoltativa."
   },
   {
     "id": "participio_028",
@@ -411,13 +416,13 @@
     "difficolta": 4,
     "registro": "professionale",
     "consegna": "Inserisci il participio passato del verbo indicato.",
-    "testo": "___ (concludere) le verifiche, il tecnico ha riattivato il sistema.",
+    "testo": "Una volta ___ (concludere) le verifiche, il tecnico ha riattivato il sistema.",
     "opzioni": [],
-    "corretta": ["Concluse"],
-    "accettate": ["concluse"],
-    "spiegazione": "Nella costruzione participiale assoluta il participio concorda con il proprio soggetto, le verifiche.",
+    "corretta": ["concluse"],
+    "accettate": [],
+    "spiegazione": "Nella subordinata implicita introdotta da una volta, il participio concorda con il proprio soggetto, le verifiche.",
     "errore_tipo": "accordo_participio_assoluto",
-    "nota_registro": "Costruzione sintetica frequente nelle relazioni tecniche e nello scritto formale."
+    "nota_registro": "Costruzione sintetica frequente nelle relazioni tecniche e nello scritto professionale."
   },
   {
     "id": "participio_029",
@@ -430,7 +435,7 @@
     "opzioni": [],
     "corretta": ["sottoposte"],
     "accettate": [],
-    "spiegazione": "Il participio passato di sottoporre è sottoposto e, quando modifica un nome, concorda con esso.",
+    "spiegazione": "Il participio passato di sottoporre è sottoposto. In funzione attributiva concorda con il nome condizioni e assume la forma sottoposte.",
     "errore_tipo": "formazione_e_accordo_participio_attributivo",
     "nota_registro": "Costruzione particolarmente comune nello scritto professionale."
   },
@@ -440,14 +445,14 @@
     "tipo": "caccia-errore",
     "difficolta": 4,
     "registro": "formale",
-    "consegna": "Riscrivi soltanto il participio passato errato.",
-    "testo": "Esaminato le candidature, la commissione ha definito il calendario dei colloqui.",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta",
+    "testo": "Una volta esaminato le candidature, la commissione ha definito il calendario dei colloqui.",
     "opzioni": [],
-    "corretta": ["Esaminate"],
-    "accettate": ["esaminate"],
-    "spiegazione": "Il participio della costruzione assoluta concorda con il proprio soggetto, le candidature, non con quello della proposizione principale.",
+    "corretta": ["esaminate"],
+    "accettate": [],
+    "spiegazione": "Nella costruzione participiale introdotta da una volta, il participio concorda con il proprio soggetto, le candidature, non con il soggetto della principale.",
     "errore_tipo": "accordo_participio_assoluto",
-    "nota_registro": "La costruzione è formale, ma la concordanza è una regola grammaticale."
+    "nota_registro": "La costruzione è frequente nello scritto formale, ma la concordanza è una regola grammaticale."
   },
   {
     "id": "participio_031",
@@ -455,12 +460,12 @@
     "tipo": "caccia-errore",
     "difficolta": 4,
     "registro": "professionale",
-    "consegna": "Riscrivi soltanto il participio passato errato.",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta",
     "testo": "Le due dipendenti sono state esonerato dal turno notturno.",
     "opzioni": [],
     "corretta": ["esonerate"],
     "accettate": [],
-    "spiegazione": "Nella costruzione passiva composta sia state sia esonerate concordano con il soggetto femminile plurale.",
+    "spiegazione": "Nella costruzione passiva composta sia state sia esonerate concordano con il soggetto femminile plurale le due dipendenti.",
     "errore_tipo": "accordo_participio_passivo_composto",
     "nota_registro": "La mancata concordanza non costituisce una variante di registro."
   },
@@ -470,16 +475,16 @@
     "tipo": "ricostruzione",
     "difficolta": 4,
     "registro": "professionale",
-    "consegna": "Riordina i blocchi rispettando maiuscole e punteggiatura.",
-    "testo": "Ricostruisci una frase che esprima la successione di due operazioni.",
+    "consegna": "Riordina tutti i blocchi rispettando maiuscole e punteggiatura.",
+    "testo": "Ricostruisci una frase che indichi che il responsabile ha autorizzato l'accesso dopo la verifica delle credenziali.",
     "opzioni": ["il responsabile", "ha autorizzato", "Verificate", "le credenziali,", "l'accesso."],
     "corretta": ["Verificate", "le credenziali,", "il responsabile", "ha autorizzato", "l'accesso."],
     "accettate": [
       ["Verificate", "le credenziali,", "ha autorizzato", "il responsabile", "l'accesso."]
     ],
-    "spiegazione": "La costruzione participiale assoluta verificate le credenziali esprime un'azione anteriore a quella della proposizione principale. Il participio concorda con le credenziali.",
+    "spiegazione": "La costruzione participiale assoluta verificate le credenziali esprime un'azione anteriore a quella della proposizione principale. Il participio concorda con il proprio soggetto, le credenziali.",
     "errore_tipo": "costruzione_participiale_assoluta",
-    "nota_registro": "La posizione del soggetto prima del predicato è preferibile in un resoconto neutro; la posposizione del soggetto è grammaticalmente ammessa ma stilisticamente marcata."
+    "nota_registro": "La posizione del soggetto prima del predicato è quella non marcata; la posposizione è grammaticalmente possibile, ma meno naturale in un resoconto neutro."
   },
   {
     "id": "participio_033",
@@ -487,14 +492,14 @@
     "tipo": "ricostruzione",
     "difficolta": 4,
     "registro": "professionale",
-    "consegna": "Riordina i blocchi rispettando maiuscole e punteggiatura.",
-    "testo": "Ricostruisci una frase relativa a un aggiornamento informatico.",
-    "opzioni": ["saranno eliminate", "Le anomalie", "durante il prossimo aggiornamento.", "riscontrate"],
-    "corretta": ["Le anomalie", "riscontrate", "saranno eliminate", "durante il prossimo aggiornamento."],
+    "consegna": "Riordina tutti i blocchi rispettando maiuscole e punteggiatura.",
+    "testo": "Ricostruisci una comunicazione tecnica in cui le anomalie già individuate saranno eliminate con il prossimo aggiornamento.",
+    "opzioni": ["saranno eliminate", "Le anomalie", "durante il prossimo aggiornamento.", "già riscontrate"],
+    "corretta": ["Le anomalie", "già riscontrate", "saranno eliminate", "durante il prossimo aggiornamento."],
     "accettate": [],
-    "spiegazione": "Riscontrate ha funzione attributiva, mentre eliminate appartiene alla costruzione passiva; entrambi concordano con anomalie.",
+    "spiegazione": "Il participio riscontrate ha funzione attributiva, mentre eliminate appartiene alla costruzione passiva. Entrambi concordano con il nome anomalie.",
     "errore_tipo": "accordo_multiplo_participio",
-    "nota_registro": "Costruzione frequente nelle comunicazioni tecniche."
+    "nota_registro": "Costruzione frequente nelle comunicazioni tecniche e informatiche."
   },
   {
     "id": "participio_034",
@@ -502,14 +507,19 @@
     "tipo": "registro",
     "difficolta": 4,
     "registro": "formale",
-    "consegna": "Seleziona la formulazione più sintetica e grammaticalmente corretta per un verbale.",
-    "testo": "La commissione ha esaminato le osservazioni e successivamente ha approvato il documento.",
-    "opzioni": ["Esaminate le osservazioni, la commissione ha approvato il documento.", "Esaminato le osservazioni, la commissione ha approvato il documento.", "Dopo che la commissione ha esaminato le osservazioni, ha approvato il documento.", "Esaminati le osservazioni, la commissione ha approvato il documento."],
+    "consegna": "Seleziona la formulazione grammaticalmente corretta che esprime l'anteriorità mediante una subordinata implicita al participio passato.",
+    "testo": "In un verbale devi indicare che la commissione ha approvato il documento dopo aver esaminato le osservazioni.",
+    "opzioni": [
+      "Esaminate le osservazioni, la commissione ha approvato il documento.",
+      "Esaminato le osservazioni, la commissione ha approvato il documento.",
+      "Dopo che la commissione ha esaminato le osservazioni, ha approvato il documento.",
+      "Esaminati le osservazioni, la commissione ha approvato il documento."
+    ],
     "corretta": ["Esaminate le osservazioni, la commissione ha approvato il documento."],
     "accettate": [],
-    "spiegazione": "La costruzione participiale assoluta permette di esprimere sinteticamente l'anteriorità. Il participio concorda con il soggetto le osservazioni.",
+    "spiegazione": "La costruzione participiale assoluta esaminate le osservazioni esprime sinteticamente l'anteriorità. Il participio concorda con il proprio soggetto, le osservazioni.",
     "errore_tipo": "participio_assoluto_e_sintesi_formale",
-    "nota_registro": "La terza opzione è grammaticalmente corretta e adatta anche a un verbale, ma meno sintetica; la seconda e la quarta sono grammaticalmente errate."
+    "nota_registro": "La terza opzione è grammaticale e adatta a un verbale, ma contiene una subordinata esplicita; la seconda e la quarta presentano errori di accordo."
   },
   {
     "id": "participio_035",
@@ -518,13 +528,18 @@
     "difficolta": 4,
     "registro": "formale",
     "consegna": "Seleziona la formulazione grammaticalmente corretta che utilizza una relativa implicita al participio passato.",
-    "testo": "Devi indicare quali domande saranno prese in considerazione in un bando.",
-    "opzioni": ["Saranno valutate le domande pervenute entro il termine previsto.", "Saranno valutate le domande che sono pervenute entro il termine previsto.", "Saranno valutate le domande pervenuto entro il termine previsto.", "Saranno valutate le domande pervenuti entro il termine previsto."],
-    "corretta": ["Saranno valutate le domande pervenute entro il termine previsto."],
+    "testo": "In un bando devi specificare che saranno valutate soltanto le domande arrivate entro la scadenza.",
+    "opzioni": [
+      "Saranno valutate soltanto le domande pervenute entro il termine previsto.",
+      "Saranno valutate soltanto le domande che sono pervenute entro il termine previsto.",
+      "Saranno valutate soltanto le domande pervenuto entro il termine previsto.",
+      "Saranno valutate soltanto le domande pervenuti entro il termine previsto."
+    ],
+    "corretta": ["Saranno valutate soltanto le domande pervenute entro il termine previsto."],
     "accettate": [],
-    "spiegazione": "Il participio pervenute costituisce una relativa implicita e concorda con il nome domande.",
+    "spiegazione": "Il participio pervenute introduce una relativa implicita equivalente a che sono pervenute e concorda con il nome domande.",
     "errore_tipo": "participio_attributivo_e_registro_formale",
-    "nota_registro": "La seconda opzione è grammaticalmente corretta ma contiene una relativa esplicita; la terza e la quarta presentano errori di accordo."
+    "nota_registro": "La seconda opzione è grammaticale e formalmente adeguata, ma contiene una relativa esplicita; la terza e la quarta presentano errori di accordo."
   },
   {
     "id": "participio_036",
@@ -537,7 +552,7 @@
     "opzioni": [],
     "corretta": ["concesse"],
     "accettate": [],
-    "spiegazione": "Il participio passato di concedere è concesso. Nella relativa passiva il participio concorda con il soggetto che, riferito alle autorizzazioni.",
+    "spiegazione": "Il participio passato di concedere è concesso. Nella relativa passiva concorda con il soggetto espresso dal pronome relativo che, riferito alle autorizzazioni.",
     "errore_tipo": "accordo_participio_relativa_passiva",
     "nota_registro": "La complessità sintattica non modifica l'obbligatorietà dell'accordo."
   },
@@ -547,14 +562,14 @@
     "tipo": "caccia-errore",
     "difficolta": 5,
     "registro": "professionale",
-    "consegna": "Riscrivi soltanto il participio passato errato.",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta",
     "testo": "Le modifiche che ritenevamo fossero già state introdotto non compaiono nell'ultima versione.",
     "opzioni": [],
     "corretta": ["introdotte"],
     "accettate": [],
-    "spiegazione": "Il participio introdotte appartiene alla costruzione passiva fossero state introdotte e concorda con il soggetto riferito alle modifiche.",
+    "spiegazione": "Il participio introdotte appartiene alla costruzione passiva fossero già state introdotte e concorda con il soggetto riferito alle modifiche.",
     "errore_tipo": "accordo_participio_subordinazione_complessa",
-    "nota_registro": "La distanza tra soggetto e participio non rende facoltativo l'accordo."
+    "nota_registro": "La distanza sintattica tra il nome di riferimento e il participio non rende facoltativo l'accordo."
   },
   {
     "id": "participio_038",
@@ -562,16 +577,16 @@
     "tipo": "ricostruzione",
     "difficolta": 5,
     "registro": "formale",
-    "consegna": "Riordina i blocchi rispettando maiuscole e punteggiatura.",
-    "testo": "Ricostruisci una frase che presenti una condizione preliminare alla pubblicazione di un documento.",
+    "consegna": "Riordina tutti i blocchi rispettando maiuscole e punteggiatura.",
+    "testo": "Ricostruisci una comunicazione che subordini la pubblicazione della versione definitiva all'acquisizione delle autorizzazioni necessarie.",
     "opzioni": ["la versione definitiva", "Acquisite", "sarà pubblicata", "tutte le autorizzazioni necessarie,", "sul portale."],
     "corretta": ["Acquisite", "tutte le autorizzazioni necessarie,", "la versione definitiva", "sarà pubblicata", "sul portale."],
     "accettate": [
       ["Acquisite", "tutte le autorizzazioni necessarie,", "sarà pubblicata", "la versione definitiva", "sul portale."]
     ],
-    "spiegazione": "Acquisite concorda con autorizzazioni nella costruzione participiale assoluta, mentre pubblicata concorda con versione nella proposizione principale.",
+    "spiegazione": "Acquisite concorda con autorizzazioni nella subordinata participiale assoluta, mentre pubblicata concorda con versione nella proposizione principale.",
     "errore_tipo": "accordo_participio_con_soggetti_distinti",
-    "nota_registro": "Entrambi gli ordini sono grammaticalmente corretti e compatibili con il registro amministrativo; la posizione del soggetto prima del predicato rappresenta l'ordine non marcato."
+    "nota_registro": "Entrambi gli ordini sono grammaticalmente corretti e compatibili con il registro amministrativo."
   },
   {
     "id": "participio_039",
@@ -579,14 +594,14 @@
     "tipo": "ricostruzione",
     "difficolta": 5,
     "registro": "professionale",
-    "consegna": "Riordina i blocchi rispettando maiuscole e punteggiatura, in modo da ottenere una frase con una subordinata participiale concessiva.",
-    "testo": "Il sistema ha accettato alcune fatture, ma queste devono ancora essere sottoposte a una verifica contabile.",
-    "opzioni": ["devono ancora essere", "Pur essendo state", "le fatture", "accettate dal sistema,", "sottoposte a verifica contabile."],
-    "corretta": ["Pur essendo state", "accettate dal sistema,", "le fatture", "devono ancora essere", "sottoposte a verifica contabile."],
+    "consegna": "Riordina tutti i blocchi rispettando maiuscole e punteggiatura, in modo da ottenere una frase con una subordinata concessiva implicita al participio passato.",
+    "testo": "Il sistema ha già accettato le fatture, ma queste devono ancora essere sottoposte a una verifica contabile.",
+    "opzioni": ["devono ancora essere", "Pur già accettate", "le fatture", "dal sistema,", "sottoposte a verifica contabile."],
+    "corretta": ["Pur già accettate", "dal sistema,", "le fatture", "devono ancora essere", "sottoposte a verifica contabile."],
     "accettate": [],
-    "spiegazione": "Nella concessiva implicita introdotta da pur, i participi state e accettate concordano con il soggetto le fatture. Anche sottoposte concorda con lo stesso soggetto nella costruzione passiva della principale.",
+    "spiegazione": "Il participio passato accettate, preceduto da pur, introduce una subordinata concessiva implicita. Sia accettate sia sottoposte concordano con il soggetto le fatture.",
     "errore_tipo": "accordo_participio_concessiva_implicita_e_passivo",
-    "nota_registro": "La concessiva implicita con pur essendo è particolarmente adatta alla comunicazione professionale scritta; una concessiva esplicita sarebbe ugualmente grammaticale."
+    "nota_registro": "La concessiva participiale è una costruzione sintetica tipica dello scritto formale; una concessiva esplicita sarebbe ugualmente grammaticale."
   },
   {
     "id": "participio_040",
@@ -594,13 +609,18 @@
     "tipo": "registro",
     "difficolta": 5,
     "registro": "formale",
-    "consegna": "Seleziona la formulazione grammaticalmente corretta che utilizza il participio passato in una costruzione concessiva implicita.",
-    "testo": "Le proposte sono state esaminate attentamente, ma non sono state approvate.",
-    "opzioni": ["Pur esaminate attentamente, le proposte non sono state approvate.", "Benché siano state esaminate attentamente, le proposte non sono state approvate.", "Pur esaminato attentamente, le proposte non sono state approvate.", "Pur esaminate attentamente, le proposte non sono state approvato."],
+    "consegna": "Seleziona la formulazione grammaticalmente corretta che utilizza una subordinata concessiva implicita al participio passato.",
+    "testo": "In una relazione devi esprimere il contrasto tra l'attento esame delle proposte e la loro mancata approvazione.",
+    "opzioni": [
+      "Pur esaminate attentamente, le proposte non sono state approvate.",
+      "Benché siano state esaminate attentamente, le proposte non sono state approvate.",
+      "Pur esaminato attentamente, le proposte non sono state approvate.",
+      "Pur esaminate attentamente, le proposte non sono state approvato."
+    ],
     "corretta": ["Pur esaminate attentamente, le proposte non sono state approvate."],
     "accettate": [],
-    "spiegazione": "Il participio passato preceduto da pur può introdurre una concessiva implicita. Esaminate e approvate concordano entrambi con il soggetto le proposte.",
+    "spiegazione": "Il participio passato preceduto da pur può introdurre una subordinata concessiva implicita. Esaminate e approvate concordano entrambi con il soggetto le proposte.",
     "errore_tipo": "participio_concessivo_e_accordo",
-    "nota_registro": "La seconda opzione è grammaticalmente corretta ma contiene una concessiva esplicita; la terza e la quarta presentano errori di concordanza."
+    "nota_registro": "La seconda opzione è grammaticale e formalmente adeguata, ma contiene una concessiva esplicita; la terza e la quarta presentano errori di accordo."
   }
 ]
