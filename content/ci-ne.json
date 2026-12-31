@@ -10,7 +10,7 @@
     "opzioni": ["ci", "ne", "la", "gli"],
     "corretta": ["ci"],
     "accettate": [],
-    "spiegazione": "La particella ci può sostituire un complemento di luogo introdotto dalla preposizione in.",
+    "spiegazione": "La particella ci sostituisce il complemento di luogo in palestra, indicando la destinazione del movimento.",
     "errore_tipo": "ci_locativo",
     "nota_registro": "Uso comune in tutti i registri."
   },
@@ -25,9 +25,9 @@
     "opzioni": ["Ci", "Ne", "Li", "Gli"],
     "corretta": ["Ne"],
     "accettate": [],
-    "spiegazione": "Ne sostituisce il nome dell'elemento di cui viene indicata la quantità.",
+    "spiegazione": "Il ne partitivo riprende il nome caffè, mentre il numerale due ne specifica la quantità.",
     "errore_tipo": "ne_partitivo",
-    "nota_registro": "Costruzione standard."
+    "nota_registro": "Costruzione standard nella lingua parlata e scritta."
   },
   {
     "id": "ci-ne-003",
@@ -36,13 +36,13 @@
     "difficolta": 1,
     "registro": "professionale",
     "consegna": "Scegli la particella che riprende l'argomento della conversazione.",
-    "testo": "Hai già parlato del nuovo progetto con il responsabile? Sì, ___ ho parlato ieri.",
+    "testo": "Hai già parlato del nuovo progetto? Sì, ___ ho parlato ieri con il responsabile.",
     "opzioni": ["ci", "ne", "lo", "gli"],
     "corretta": ["ne"],
     "accettate": [],
     "spiegazione": "Ne sostituisce il complemento introdotto da di nella costruzione parlare di qualcosa.",
     "errore_tipo": "ne_argomentale",
-    "nota_registro": "Adatto anche alla comunicazione professionale."
+    "nota_registro": "Uso standard, appropriato anche nella comunicazione professionale."
   },
   {
     "id": "ci-ne-004",
@@ -50,12 +50,12 @@
     "tipo": "scelta",
     "difficolta": 1,
     "registro": "neutro",
-    "consegna": "Completa la risposta sostituendo il luogo.",
+    "consegna": "Scegli la particella che riprende il luogo menzionato nella domanda.",
     "testo": "Sei mai stato a Lisbona? Sì, ___ sono stato l'anno scorso.",
     "opzioni": ["ne", "ci", "lo", "le"],
     "corretta": ["ci"],
     "accettate": [],
-    "spiegazione": "Ci riprende il complemento di luogo a Lisbona.",
+    "spiegazione": "Ci riprende il complemento di luogo a Lisbona, evitando di ripetere il nome della città.",
     "errore_tipo": "ci_locativo",
     "nota_registro": "Uso standard nella lingua parlata e scritta."
   },
@@ -65,12 +65,12 @@
     "tipo": "scelta",
     "difficolta": 1,
     "registro": "professionale",
-    "consegna": "Scegli la particella che sostituisce il complemento introdotto da a.",
+    "consegna": "Scegli la particella che riprende il complemento alla proposta commerciale.",
     "testo": "Hai pensato alla proposta commerciale? Sì, ___ ho pensato durante il fine settimana.",
     "opzioni": ["ne", "la", "ci", "le"],
     "corretta": ["ci"],
     "accettate": [],
-    "spiegazione": "Con pensare a qualcosa si utilizza ci per riprendere il complemento.",
+    "spiegazione": "Con pensare a qualcosa si può utilizzare ci per riprendere il complemento introdotto da a.",
     "errore_tipo": "ci_argomentale",
     "nota_registro": "Costruzione neutra, utilizzabile anche sul lavoro."
   },
@@ -82,12 +82,12 @@
     "registro": "professionale",
     "consegna": "Scegli la particella che riprende il nome documenti.",
     "testo": "Quanti documenti mancano ancora? ___ mancano tre.",
-    "opzioni": ["Ci", "Ne", "Li", "Le"],
+    "opzioni": ["Lo", "Ne", "Li", "Le"],
     "corretta": ["Ne"],
     "accettate": [],
     "spiegazione": "Ne riprende il nome documenti, mentre tre specifica la quantità dei documenti mancanti.",
     "errore_tipo": "ne_partitivo",
-    "nota_registro": "Adatto alla comunicazione operativa."
+    "nota_registro": "Costruzione standard, frequente nella comunicazione operativa."
   },
   {
     "id": "ci-ne-007",
@@ -95,14 +95,14 @@
     "tipo": "scelta",
     "difficolta": 2,
     "registro": "neutro",
-    "consegna": "Scegli la particella che sostituisce il complemento a risolvere il problema.",
+    "consegna": "Scegli la particella che riprende l'azione già menzionata.",
     "testo": "Ho provato a risolvere il problema di connessione, ma senza successo. ___ provi tu?",
-    "opzioni": ["Ne", "Lo", "Ci", "Gli"],
+    "opzioni": ["Ne", "Le", "Ci", "Gli"],
     "corretta": ["Ci"],
     "accettate": [],
     "spiegazione": "Ci riprende il complemento introdotto da a nella costruzione provare a fare qualcosa.",
     "errore_tipo": "ci_argomentale",
-    "nota_registro": "Naturale nella conversazione quotidiana."
+    "nota_registro": "Costruzione standard, naturale nella conversazione quotidiana."
   },
   {
     "id": "ci-ne-008",
@@ -115,7 +115,7 @@
     "opzioni": ["ci", "le", "ne", "lo"],
     "corretta": ["ne"],
     "accettate": [],
-    "spiegazione": "Ne riprende il complemento introdotto da di nella costruzione occuparsi di qualcosa. Il pronome mi assume la forma me davanti a ne.",
+    "spiegazione": "Ne riprende il complemento introdotto da di nella costruzione occuparsi di qualcosa. Davanti a ne, il pronome mi assume la forma me.",
     "errore_tipo": "combinazione_riflessivo_ne",
     "nota_registro": "Formula appropriata anche in ambito professionale."
   },
@@ -127,7 +127,7 @@
     "registro": "colloquiale",
     "consegna": "Scegli la particella che riprende il complemento a quella storia.",
     "testo": "Credi davvero a quella storia? No, non ___ credo.",
-    "opzioni": ["ne", "ci", "la", "gli"],
+    "opzioni": ["ne", "ci", "li", "gli"],
     "corretta": ["ci"],
     "accettate": [],
     "spiegazione": "Ci riprende il complemento introdotto da a nella costruzione credere a qualcosa.",
@@ -140,14 +140,14 @@
     "tipo": "scelta",
     "difficolta": 2,
     "registro": "professionale",
-    "consegna": "Scegli la forma che combina il verbo esserci con il ne partitivo.",
-    "testo": "Quante postazioni sono disponibili? ___ quattro.",
-    "opzioni": ["Ci sono", "Ce ne sono", "Ne ci sono", "Ce le sono"],
-    "corretta": ["Ce ne sono"],
+    "consegna": "Scegli la combinazione corretta delle particelle.",
+    "testo": "Quante postazioni sono ancora disponibili? ___ sono quattro.",
+    "opzioni": ["Ci ne", "Ce ne", "Ne ci", "Ne ce"],
+    "corretta": ["Ce ne"],
     "accettate": [],
-    "spiegazione": "Nella costruzione esserci, ci diventa ce davanti a ne. Ne riprende il nome postazioni.",
+    "spiegazione": "Nella costruzione esserci, ci assume la forma ce davanti a ne. Il ne partitivo riprende il nome postazioni.",
     "errore_tipo": "combinazione_ci_ne",
-    "nota_registro": "Anche Ci sono quattro può essere grammaticalmente possibile come risposta ellittica, ma non contiene il ne partitivo richiesto."
+    "nota_registro": "La sequenza ce ne è standard; le altre combinazioni non sono ammesse in questa costruzione."
   },
   {
     "id": "ci-ne-011",
@@ -157,12 +157,12 @@
     "registro": "professionale",
     "consegna": "Scegli il participio che concorda in genere e numero con il nome ripreso da ne.",
     "testo": "Quante candidature hai esaminato? Ne ho ___ cinque.",
-    "opzioni": ["esaminato", "esaminate", "esaminati", "esaminata"],
+    "opzioni": ["esaminata", "esaminate", "esaminati", "esaminando"],
     "corretta": ["esaminate"],
     "accettate": [],
     "spiegazione": "Il nome candidature è femminile plurale, quindi il participio concordato assume la forma esaminate.",
     "errore_tipo": "accordo_participio_ne",
-    "nota_registro": "Il participio invariabile è attestato nell'uso; la consegna richiede esplicitamente la forma concordata."
+    "nota_registro": "La consegna richiede esplicitamente l'accordo del participio, raccomandato nello scritto sorvegliato."
   },
   {
     "id": "ci-ne-012",
@@ -175,9 +175,9 @@
     "opzioni": ["le ne", "gliene", "gli ci", "ne le"],
     "corretta": ["gliene"],
     "accettate": [],
-    "spiegazione": "Gliene combina il pronome indiretto le con ne, che riprende l'argomento della conversazione.",
+    "spiegazione": "Gliene combina il pronome indiretto le, riferito alla direttrice, con ne, riferito all'argomento della conversazione.",
     "errore_tipo": "combinazione_indiretto_ne",
-    "nota_registro": "Forma standard anche nella comunicazione formale."
+    "nota_registro": "Gliene è la forma standard anche quando il destinatario è femminile."
   },
   {
     "id": "ci-ne-013",
@@ -192,7 +192,7 @@
     "accettate": [],
     "spiegazione": "Ne sostituisce il complemento retto dalla locuzione avere bisogno di.",
     "errore_tipo": "ne_argomentale",
-    "nota_registro": "Uso standard."
+    "nota_registro": "Uso standard in tutti i registri."
   },
   {
     "id": "ci-ne-014",
@@ -200,12 +200,12 @@
     "tipo": "completamento",
     "difficolta": 2,
     "registro": "professionale",
-    "consegna": "Inserisci la particella che riprende il complemento introdotto da su.",
+    "consegna": "Inserisci la particella pronominale atona che riprende il complemento introdotto da su.",
     "testo": "Puoi contare sul mio supporto. Grazie, ___ conto.",
     "opzioni": [],
     "corretta": ["ci"],
     "accettate": [],
-    "spiegazione": "Ci può riprendere il complemento retto da contare su.",
+    "spiegazione": "Ci può riprendere il complemento retto da contare su, nel significato di fare affidamento su qualcosa o qualcuno.",
     "errore_tipo": "ci_argomentale",
     "nota_registro": "Naturale anche nei rapporti professionali."
   },
@@ -215,12 +215,12 @@
     "tipo": "completamento",
     "difficolta": 2,
     "registro": "neutro",
-    "consegna": "Completa la frase con la particella che indica la provenienza.",
+    "consegna": "Inserisci la particella pronominale atona che indica la provenienza.",
     "testo": "Sono entrato in ufficio alle nove e ___ sono uscito alle undici.",
     "opzioni": [],
     "corretta": ["ne"],
     "accettate": [],
-    "spiegazione": "Ne può indicare il luogo dal quale si proviene o ci si allontana.",
+    "spiegazione": "Ne sostituisce il complemento dall'ufficio, indicando il luogo dal quale il soggetto è uscito.",
     "errore_tipo": "ne_provenienza",
     "nota_registro": "Costruzione standard, particolarmente frequente nello scritto."
   },
@@ -230,14 +230,14 @@
     "tipo": "completamento",
     "difficolta": 3,
     "registro": "professionale",
-    "consegna": "Inserisci due particelle, una per ciascuno spazio, combinando esserci con il ne partitivo.",
-    "testo": "Quanti preventivi sono ancora disponibili? ___ ___ sono soltanto due.",
+    "consegna": "Inserisci nello spazio entrambe le particelle, combinando esserci con il ne partitivo.",
+    "testo": "Quanti preventivi sono ancora disponibili? ___ sono soltanto due.",
     "opzioni": [],
-    "corretta": ["Ce", "ne"],
-    "accettate": [["ce", "ne"]],
-    "spiegazione": "La combinazione di ci esistenziale e ne partitivo produce la sequenza ce ne.",
+    "corretta": ["Ce ne"],
+    "accettate": ["ce ne"],
+    "spiegazione": "La combinazione di ci esistenziale e ne partitivo produce la sequenza ce ne, scritta in due parole separate.",
     "errore_tipo": "combinazione_ci_ne",
-    "nota_registro": "Costruzione standard."
+    "nota_registro": "Costruzione standard nella lingua parlata e scritta."
   },
   {
     "id": "ci-ne-017",
@@ -245,14 +245,14 @@
     "tipo": "completamento",
     "difficolta": 3,
     "registro": "professionale",
-    "consegna": "Completa con il pronome combinato che riprende sia il destinatario sia l'argomento.",
+    "consegna": "Inserisci il pronome combinato che riprende sia il destinatario sia l'argomento.",
     "testo": "Devo parlare del ritardo al cliente. ___ parlerò domani.",
     "opzioni": [],
     "corretta": ["Gliene"],
-    "accettate": [["gliene"]],
-    "spiegazione": "Gliene combina gli, riferito al cliente, e ne, riferito al ritardo.",
+    "accettate": ["gliene"],
+    "spiegazione": "Gliene combina gli, riferito al cliente, e ne, riferito al ritardo. I due pronomi formano un'unica parola.",
     "errore_tipo": "combinazione_indiretto_ne",
-    "nota_registro": "Adatto alla comunicazione professionale."
+    "nota_registro": "Uso standard, adatto anche alla comunicazione professionale."
   },
   {
     "id": "ci-ne-018",
@@ -265,9 +265,9 @@
     "opzioni": [],
     "corretta": ["ne"],
     "accettate": [],
-    "spiegazione": "Ne riprende il complemento introdotto da di nella costruzione accorgersi di qualcosa. Davanti a ne, ti diventa te.",
+    "spiegazione": "Ne riprende il complemento introdotto da di nella costruzione accorgersi di qualcosa. Davanti a ne, ti assume la forma te.",
     "errore_tipo": "combinazione_riflessivo_ne",
-    "nota_registro": "Uso standard."
+    "nota_registro": "Uso standard in tutti i registri."
   },
   {
     "id": "ci-ne-019",
@@ -275,14 +275,14 @@
     "tipo": "completamento",
     "difficolta": 3,
     "registro": "neutro",
-    "consegna": "Completa con le due particelle del verbo andarsene, una per ciascuno spazio.",
-    "testo": "La riunione è finita. Possiamo andare via: ___ ___ andiamo?",
+    "consegna": "Inserisci nello spazio entrambe le particelle del verbo andarsene.",
+    "testo": "La riunione è finita. Possiamo andare via: ___ andiamo?",
     "opzioni": [],
-    "corretta": ["ce", "ne"],
-    "accettate": [["Ce", "ne"]],
-    "spiegazione": "Alla prima persona plurale del presente, andarsene assume la forma ce ne andiamo.",
+    "corretta": ["ce ne"],
+    "accettate": ["Ce ne"],
+    "spiegazione": "Alla prima persona plurale del presente, il verbo pronominale andarsene assume la forma ce ne andiamo.",
     "errore_tipo": "verbo_pronominale_andarsene",
-    "nota_registro": "Naturale nella lingua parlata e compatibile con lo standard."
+    "nota_registro": "Espressione standard, particolarmente frequente nella lingua parlata."
   },
   {
     "id": "ci-ne-020",
@@ -290,14 +290,14 @@
     "tipo": "completamento",
     "difficolta": 4,
     "registro": "professionale",
-    "consegna": "Completa il participio applicando l'accordo con il nome ripreso da ne.",
-    "testo": "Delle dodici richieste ricevute, ne abbiamo ___ soltanto quattro. (approvare)",
+    "consegna": "Completa con il participio passato di approvare, applicando l'accordo con il nome ripreso da ne.",
+    "testo": "Delle dodici richieste ricevute, ne abbiamo ___ soltanto quattro.",
     "opzioni": [],
     "corretta": ["approvate"],
     "accettate": [],
     "spiegazione": "Il participio approvate concorda con il nome femminile plurale richieste, ripreso da ne partitivo.",
     "errore_tipo": "accordo_participio_ne",
-    "nota_registro": "La consegna richiede esplicitamente la forma concordata, raccomandata nello scritto sorvegliato."
+    "nota_registro": "L'uso del participio invariabile è attestato, ma la consegna richiede esplicitamente la forma concordata."
   },
   {
     "id": "ci-ne-021",
@@ -305,14 +305,14 @@
     "tipo": "completamento",
     "difficolta": 4,
     "registro": "professionale",
-    "consegna": "Completa con un'unica parola, unendo il verbo all'infinito e la particella ne.",
-    "testo": "Prima di firmare il contratto, preferirei ___ con il consulente. (discutere del contratto)",
+    "consegna": "Completa con l'infinito di discutere, unendo al verbo la particella ne.",
+    "testo": "Prima di firmare il contratto, preferirei ___ con il consulente.",
     "opzioni": [],
     "corretta": ["discuterne"],
     "accettate": [],
     "spiegazione": "Quando ne si unisce all'infinito, la vocale finale dell'infinito cade: discutere diventa discuterne.",
     "errore_tipo": "posizione_ne_infinito",
-    "nota_registro": "Costruzione appropriata anche in contesti formali."
+    "nota_registro": "Costruzione standard, appropriata anche in contesti formali."
   },
   {
     "id": "ci-ne-022",
@@ -320,14 +320,14 @@
     "tipo": "completamento",
     "difficolta": 5,
     "registro": "formale",
-    "consegna": "Sostituisci il complemento tra parentesi con una particella pronominale atona.",
-    "testo": "La società ha modificato unilateralmente le condizioni contrattuali; ___ consegue la necessità di una nuova valutazione. (da questo fatto)",
+    "consegna": "Inserisci la particella pronominale atona che equivale a da questo fatto.",
+    "testo": "La società ha modificato unilateralmente le condizioni contrattuali; ___ consegue la necessità di una nuova valutazione.",
     "opzioni": [],
     "corretta": ["ne"],
     "accettate": [],
-    "spiegazione": "Ne riprende un fatto precedente presentato come origine o causa di una conseguenza.",
+    "spiegazione": "Ne riprende un'intera proposizione precedente, presentandone il contenuto come origine di una conseguenza.",
     "errore_tipo": "ne_proposizionale",
-    "nota_registro": "La costruzione ne consegue è caratteristica della prosa argomentativa e professionale."
+    "nota_registro": "La costruzione ne consegue è particolarmente frequente nella prosa argomentativa e professionale."
   },
   {
     "id": "ci-ne-023",
@@ -335,14 +335,14 @@
     "tipo": "caccia-errore",
     "difficolta": 2,
     "registro": "neutro",
-    "consegna": "Sostituisci esclusivamente la particella errata.",
-    "testo": "Conosci quel ristorante? Ne vado spesso.",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta",
+    "testo": "Conosco quel ristorante perché ne vado spesso.",
     "opzioni": [],
-    "corretta": ["Ci"],
-    "accettate": ["ci"],
-    "spiegazione": "Con andare in un luogo si utilizza ci, mentre ne può indicare la provenienza da un luogo.",
+    "corretta": ["ci"],
+    "accettate": [],
+    "spiegazione": "Ci indica il luogo verso cui ci si dirige, mentre ne può indicare il luogo di provenienza.",
     "errore_tipo": "scambio_ci_ne_locativo",
-    "nota_registro": "Si tratta di un errore grammaticale, non di una variante di registro."
+    "nota_registro": "La sostituzione è necessaria per esprimere correttamente la destinazione del movimento."
   },
   {
     "id": "ci-ne-024",
@@ -350,14 +350,14 @@
     "tipo": "caccia-errore",
     "difficolta": 3,
     "registro": "professionale",
-    "consegna": "Sostituisci esclusivamente la particella errata nella seconda frase.",
-    "testo": "Il cliente ha chiesto informazioni sul ritardo. Ci parlerò con lui durante la prossima riunione.",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta",
+    "testo": "Il ritardo preoccupa il cliente e ci discuteremo con lui durante la prossima riunione.",
     "opzioni": [],
-    "corretta": ["Ne"],
-    "accettate": ["ne"],
-    "spiegazione": "Per riprendere l'argomento introdotto da di nella costruzione parlare di qualcosa si utilizza ne.",
+    "corretta": ["ne"],
+    "accettate": [],
+    "spiegazione": "Ne riprende il complemento introdotto da di nella costruzione discutere di qualcosa, in questo caso del ritardo.",
     "errore_tipo": "scambio_ci_ne_argomentale",
-    "nota_registro": "Nel significato richiesto, ci non può sostituire il complemento di argomento."
+    "nota_registro": "Nel significato espresso dalla frase, ci non può sostituire il complemento di argomento."
   },
   {
     "id": "ci-ne-025",
@@ -365,14 +365,14 @@
     "tipo": "caccia-errore",
     "difficolta": 3,
     "registro": "neutro",
-    "consegna": "Correggi esclusivamente la sequenza di due particelle.",
-    "testo": "Quante batterie sono rimaste? Ci ne sono ancora quattro.",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta",
+    "testo": "Non dobbiamo acquistare altre batterie perché ci ne sono ancora quattro.",
     "opzioni": [],
-    "corretta": ["Ce ne"],
-    "accettate": ["ce ne"],
-    "spiegazione": "Ci assume obbligatoriamente la forma ce davanti a ne.",
+    "corretta": ["ce"],
+    "accettate": [],
+    "spiegazione": "Quando precede ne in una combinazione pronominale, ci assume obbligatoriamente la forma ce.",
     "errore_tipo": "allomorfia_ci_ce",
-    "nota_registro": "Ci ne non è una variante ammessa nell'italiano standard."
+    "nota_registro": "La sequenza ci ne non è ammessa nell'italiano standard."
   },
   {
     "id": "ci-ne-026",
@@ -380,14 +380,14 @@
     "tipo": "caccia-errore",
     "difficolta": 3,
     "registro": "professionale",
-    "consegna": "Correggi esclusivamente la combinazione dei pronomi.",
-    "testo": "Il cliente vuole informazioni sulla consegna. Gli ne parlerò appena possibile.",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta",
+    "testo": "Il cliente vuole informazioni sulla consegna e gliene parlerai appena avrà tempo, mentre io tene parlerò adesso.",
     "opzioni": [],
-    "corretta": ["Gliene"],
-    "accettate": ["gliene"],
-    "spiegazione": "I pronomi gli e ne si combinano nella forma unica gliene.",
+    "corretta": ["te ne"],
+    "accettate": [],
+    "spiegazione": "A differenza di gliene, la combinazione del pronome ti con ne si scrive in due parole separate: te ne.",
     "errore_tipo": "combinazione_indiretto_ne",
-    "nota_registro": "La forma separata gli ne non appartiene all'italiano standard contemporaneo."
+    "nota_registro": "La grafia unita tene non è ammessa nell'italiano standard."
   },
   {
     "id": "ci-ne-027",
@@ -395,14 +395,14 @@
     "tipo": "caccia-errore",
     "difficolta": 3,
     "registro": "neutro",
-    "consegna": "Correggi esclusivamente la combinazione dei pronomi.",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta",
     "testo": "Non mi ne sono accorto fino a ieri.",
     "opzioni": [],
-    "corretta": ["me ne"],
+    "corretta": ["me"],
     "accettate": [],
     "spiegazione": "Davanti a ne, il pronome atono mi assume la forma me.",
     "errore_tipo": "allomorfia_riflessivo_ne",
-    "nota_registro": "La forma mi ne costituisce un errore nell'italiano standard."
+    "nota_registro": "La sequenza mi ne costituisce un errore grammaticale nell'italiano standard."
   },
   {
     "id": "ci-ne-028",
@@ -410,14 +410,14 @@
     "tipo": "caccia-errore",
     "difficolta": 4,
     "registro": "professionale",
-    "consegna": "Correggi esclusivamente il participio, rispettando il genere e il numero del nome ripreso da ne.",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta",
     "testo": "Delle offerte ricevute, ne abbiamo selezionati due.",
     "opzioni": [],
     "corretta": ["selezionate"],
-    "accettate": [],
-    "spiegazione": "Il participio concordato deve essere femminile plurale perché ne riprende il nome offerte.",
+    "accettate": ["selezionato"],
+    "spiegazione": "Il participio concordato deve essere femminile plurale perché ne riprende il nome offerte. È attestato anche l'uso del participio invariabile selezionato.",
     "errore_tipo": "accordo_participio_ne",
-    "nota_registro": "Il maschile plurale selezionati è incompatibile con il referente femminile; la consegna richiede la forma concordata."
+    "nota_registro": "La forma concordata è preferibile nello scritto sorvegliato; il maschile plurale selezionati è incompatibile con il referente femminile."
   },
   {
     "id": "ci-ne-029",
@@ -425,14 +425,14 @@
     "tipo": "caccia-errore",
     "difficolta": 4,
     "registro": "neutro",
-    "consegna": "Sostituisci la sequenza ne ci con la sola particella necessaria a riprendere il complemento da questa situazione.",
-    "testo": "Se il programma continua a bloccarsi, non ne ci usciamo più.",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta",
+    "testo": "Abbiamo un problema con il programma e non ci usciremo senza l'aiuto di un tecnico.",
     "opzioni": [],
     "corretta": ["ne"],
     "accettate": [],
-    "spiegazione": "Ne riprende il complemento introdotto da da nella costruzione uscire da una situazione. Non occorre aggiungere ci.",
-    "errore_tipo": "sovrapposizione_ci_ne",
-    "nota_registro": "La costruzione non ne usciamo più è standard e comune nella conversazione."
+    "spiegazione": "Nell'espressione uscire da un problema, ne riprende il complemento introdotto da da, indicando il superamento di una situazione difficile.",
+    "errore_tipo": "scambio_ci_ne_provenienza_figurata",
+    "nota_registro": "La costruzione uscirne è standard e non è limitata al registro colloquiale."
   },
   {
     "id": "ci-ne-030",
@@ -440,14 +440,14 @@
     "tipo": "caccia-errore",
     "difficolta": 5,
     "registro": "formale",
-    "consegna": "Correggi esclusivamente la particella che deve riprendere il fatto precedente.",
-    "testo": "Le risorse disponibili sono insufficienti. Ci deriva la necessità di rivedere il piano finanziario.",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta",
+    "testo": "Le risorse disponibili sono insufficienti; ci deriva la necessità di rivedere il piano finanziario.",
     "opzioni": [],
-    "corretta": ["Ne"],
-    "accettate": ["ne"],
-    "spiegazione": "Ne riprende la causa introdotta implicitamente da da nella costruzione derivare da qualcosa.",
+    "corretta": ["ne"],
+    "accettate": [],
+    "spiegazione": "Ne riprende il contenuto della proposizione precedente come causa della conseguenza espressa dal verbo derivare.",
     "errore_tipo": "ne_proposizionale",
-    "nota_registro": "La costruzione ne deriva è appropriata nella prosa formale."
+    "nota_registro": "La costruzione ne deriva è appropriata nella prosa formale e argomentativa."
   },
   {
     "id": "ci-ne-031",
@@ -462,7 +462,7 @@
     "accettate": [],
     "spiegazione": "La sequenza me ne precede il verbo coniugato nella costruzione occuparsi di qualcosa.",
     "errore_tipo": "ordine_riflessivo_ne",
-    "nota_registro": "Risposta naturale anche in un contesto lavorativo."
+    "nota_registro": "Risposta standard, naturale anche in un contesto lavorativo."
   },
   {
     "id": "ci-ne-032",
@@ -477,7 +477,7 @@
     "accettate": [],
     "spiegazione": "Con il verbo servile dovere, ci può precedere il verbo coniugato oppure unirsi all'infinito.",
     "errore_tipo": "posizione_ci_verbo_servile",
-    "nota_registro": "Anche Devo pensarci ancora è standard, ma la consegna richiede la collocazione della particella prima del verbo servile."
+    "nota_registro": "Anche Devo pensarci ancora è standard, ma richiede blocchi diversi e non rispetta la collocazione richiesta dalla consegna."
   },
   {
     "id": "ci-ne-033",
@@ -490,9 +490,9 @@
     "opzioni": ["parlare", "ne", "puoi", "Me", "domani?"],
     "corretta": ["Me", "ne", "puoi", "parlare", "domani?"],
     "accettate": [],
-    "spiegazione": "Davanti a ne, mi assume la forma me; la sequenza me ne può precedere il verbo servile.",
+    "spiegazione": "Davanti a ne, mi assume la forma me; la sequenza me ne può precedere il verbo servile potere.",
     "errore_tipo": "ordine_indiretto_ne",
-    "nota_registro": "Anche Puoi parlarmene domani? è standard, ma non rispetta la collocazione richiesta dalla consegna."
+    "nota_registro": "Anche Puoi parlarmene domani? è standard, ma richiede blocchi diversi e non rispetta la collocazione richiesta dalla consegna."
   },
   {
     "id": "ci-ne-034",
@@ -505,7 +505,7 @@
     "opzioni": ["fatta.", "l'ho", "Non", "ce"],
     "corretta": ["Non", "ce", "l'ho", "fatta."],
     "accettate": [],
-    "spiegazione": "Il verbo pronominale farcela richiede la sequenza ce la, con elisione di la davanti all'ausiliare ho.",
+    "spiegazione": "Il verbo pronominale farcela richiede la sequenza ce la, con elisione di la davanti all'ausiliare ho. Il participio assume la forma femminile fatta.",
     "errore_tipo": "verbo_pronominale_farcela",
     "nota_registro": "Espressione idiomatica standard, frequente nella lingua parlata."
   },
@@ -515,14 +515,16 @@
     "tipo": "ricostruzione",
     "difficolta": 5,
     "registro": "professionale",
-    "consegna": "Riordina tutti i blocchi senza modificarli per esprimere un'ipotesi relativa al passato.",
+    "consegna": "Riordina tutti i blocchi senza modificarli.",
     "testo": "Comunica che, in circostanze diverse, avresti parlato volentieri della questione al responsabile.",
-    "opzioni": ["parlato.", "avrei", "Gliene", "volentieri"],
-    "corretta": ["Gliene", "avrei", "volentieri", "parlato."],
-    "accettate": [],
-    "spiegazione": "Il pronome combinato gliene precede l'ausiliare del condizionale passato. L'avverbio volentieri può collocarsi tra l'ausiliare e il participio.",
+    "opzioni": ["parlato", "avrei", "Gliene", "volentieri", "ieri."],
+    "corretta": ["Gliene", "avrei", "parlato", "volentieri", "ieri."],
+    "accettate": [
+      ["Gliene", "avrei", "volentieri", "parlato", "ieri."]
+    ],
+    "spiegazione": "Il pronome combinato gliene precede l'ausiliare del condizionale passato. L'avverbio volentieri può collocarsi prima o dopo il participio.",
     "errore_tipo": "posizione_ne_tempo_composto",
-    "nota_registro": "Anche la collocazione dell'avverbio dopo il participio è standard, ma non è realizzabile senza modificare la punteggiatura dei blocchi."
+    "nota_registro": "Entrambe le disposizioni dell'avverbio sono grammaticalmente corrette e compatibili con il registro professionale."
   },
   {
     "id": "ci-ne-036",
@@ -535,7 +537,7 @@
     "opzioni": ["rivedere", "la necessità", "Ne", "le condizioni.", "consegue", "di"],
     "corretta": ["Ne", "consegue", "la necessità", "di", "rivedere", "le condizioni."],
     "accettate": [],
-    "spiegazione": "Ne riprende la premessa da cui deriva la conclusione espressa dal verbo conseguire.",
+    "spiegazione": "Ne riprende la premessa da cui deriva la conclusione espressa dal verbo conseguire. La costruzione presenta il soggetto la necessità dopo il verbo.",
     "errore_tipo": "ne_proposizionale",
     "nota_registro": "Costruzione tipica della comunicazione argomentativa formale."
   },
@@ -545,14 +547,19 @@
     "tipo": "registro",
     "difficolta": 3,
     "registro": "formale",
-    "consegna": "Scegli la formulazione più adatta a un'email istituzionale, esprimendo esplicitamente l'assunzione personale della responsabilità.",
-    "testo": "Vuoi comunicare che ti occuperai personalmente di una richiesta appena ricevuta.",
-    "opzioni": ["Ci penso io.", "Me ne occuperò personalmente.", "Ci metto mano io.", "Ci guardo io."],
+    "consegna": "Scegli la formulazione più adatta a un'email istituzionale, comunicando che assumerai personalmente la gestione della richiesta.",
+    "testo": "Un utente ha inviato una richiesta all'ufficio di cui sei responsabile. Vuoi rassicurarlo sulla gestione della pratica.",
+    "opzioni": [
+      "Ci penso io, non si preoccupi.",
+      "Me ne occuperò personalmente.",
+      "Ci metterò mano appena posso.",
+      "Ci darò un'occhiata."
+    ],
     "corretta": ["Me ne occuperò personalmente."],
     "accettate": [],
-    "spiegazione": "La costruzione occuparsi di qualcosa, con ne, permette di esprimere in modo esplicito l'assunzione di una responsabilità.",
+    "spiegazione": "La costruzione occuparsi di qualcosa, con ne, esprime in modo preciso l'assunzione della responsabilità relativa alla richiesta.",
     "errore_tipo": "adeguatezza_registro_ne",
-    "nota_registro": "Le altre formulazioni sono prevalentemente colloquiali e non costituiscono necessariamente errori grammaticali."
+    "nota_registro": "Le alternative sono grammaticalmente corrette, ma presentano un tono più colloquiale oppure esprimono un impegno meno preciso."
   },
   {
     "id": "ci-ne-038",
@@ -560,14 +567,19 @@
     "tipo": "registro",
     "difficolta": 4,
     "registro": "formale",
-    "consegna": "Scegli la formulazione più adatta a una relazione tecnica, presentando il cambiamento come conseguenza necessaria.",
-    "testo": "Devi indicare una conseguenza logica dei risultati precedentemente illustrati.",
-    "opzioni": ["Da lì viene fuori che bisogna cambiare metodo.", "Ne consegue la necessità di modificare il metodo.", "Ci tocca cambiare metodo.", "A questo punto ci conviene cambiare metodo."],
+    "consegna": "Scegli la formulazione più adatta a una relazione tecnica, presentando il cambiamento come conseguenza necessaria dei risultati.",
+    "testo": "I risultati di una verifica dimostrano che il metodo utilizzato non soddisfa i requisiti previsti.",
+    "opzioni": [
+      "Da lì viene fuori che bisogna cambiare metodo.",
+      "Ne consegue la necessità di modificare il metodo.",
+      "Ci tocca cambiare metodo.",
+      "A questo punto ci conviene cambiare metodo."
+    ],
     "corretta": ["Ne consegue la necessità di modificare il metodo."],
     "accettate": [],
-    "spiegazione": "Ne consegue collega formalmente una conclusione alle premesse già esposte.",
+    "spiegazione": "Ne consegue collega formalmente una conclusione alle premesse già esposte, presentando la modifica come necessaria.",
     "errore_tipo": "adeguatezza_registro_ne_proposizionale",
-    "nota_registro": "Le altre formulazioni sono grammaticalmente possibili, ma differiscono per registro o per il grado di necessità espresso."
+    "nota_registro": "Le alternative sono grammaticalmente possibili, ma differiscono per registro oppure esprimono convenienza anziché necessità."
   },
   {
     "id": "ci-ne-039",
@@ -575,14 +587,19 @@
     "tipo": "registro",
     "difficolta": 4,
     "registro": "professionale",
-    "consegna": "Scegli la formulazione più adatta a un colloquio di lavoro formale.",
-    "testo": "Vuoi spiegare che hai acquisito esperienza in un determinato settore e conosci le sue difficoltà.",
-    "opzioni": ["Ci ho lavorato e so com'è.", "Ho maturato esperienza nel settore e ne conosco le principali criticità.", "Ci sono stato dentro per anni e so come gira.", "Ne so un bel po', ormai."],
+    "consegna": "Scegli la formulazione più adatta a un colloquio di lavoro formale, valorizzando l'esperienza professionale e la conoscenza delle criticità del settore.",
+    "testo": "Il selezionatore ti chiede di descrivere la tua esperienza nel settore della logistica.",
+    "opzioni": [
+      "Ci ho lavorato e so com'è.",
+      "Ho maturato esperienza nel settore e ne conosco le principali criticità.",
+      "Ci sono stato dentro per anni e so come gira.",
+      "Ne so un bel po', ormai."
+    ],
     "corretta": ["Ho maturato esperienza nel settore e ne conosco le principali criticità."],
     "accettate": [],
-    "spiegazione": "Ne riprende il complemento di specificazione del settore, evitando una ripetizione lessicale.",
+    "spiegazione": "Ne riprende il complemento di specificazione del settore, evitando una ripetizione lessicale e mantenendo esplicito il riferimento alle criticità.",
     "errore_tipo": "adeguatezza_registro_ne_specificazione",
-    "nota_registro": "Le alternative sono colloquiali o meno precise, non necessariamente agrammaticali."
+    "nota_registro": "Le alternative sono grammaticalmente corrette, ma risultano più colloquiali o meno informative in un colloquio formale."
   },
   {
     "id": "ci-ne-040",
@@ -590,13 +607,18 @@
     "tipo": "registro",
     "difficolta": 5,
     "registro": "formale",
-    "consegna": "Scegli la formulazione più adatta a un verbale aziendale, indicando la presa d'atto senza implicare approvazione.",
-    "testo": "Devi registrare che il responsabile ha preso conoscenza delle osservazioni presentate.",
-    "opzioni": ["Il responsabile ci ha dato un'occhiata.", "Il responsabile ne ha preso atto.", "Il responsabile ci ha riflettuto sopra.", "Il responsabile ne ha sentito parlare."],
+    "consegna": "Scegli la formulazione più adatta a un verbale aziendale, indicando la presa d'atto senza implicare approvazione o valutazione.",
+    "testo": "Durante una riunione sono state presentate alcune osservazioni. Devi verbalizzare che il responsabile ne ha formalmente preso conoscenza.",
+    "opzioni": [
+      "Il responsabile ci ha dato un'occhiata.",
+      "Il responsabile ne ha preso atto.",
+      "Il responsabile ne ha valutato la fondatezza.",
+      "Il responsabile ne ha sentito parlare."
+    ],
     "corretta": ["Il responsabile ne ha preso atto."],
     "accettate": [],
-    "spiegazione": "Ne sostituisce il complemento introdotto da di nella locuzione prendere atto di qualcosa. Prendere atto non implica necessariamente approvare.",
+    "spiegazione": "Ne sostituisce il complemento introdotto da di nella locuzione prendere atto di qualcosa. Prendere atto significa riconoscere un fatto o acquisirne conoscenza, senza implicarne necessariamente l'approvazione.",
     "errore_tipo": "adeguatezza_registro_ne_locuzione",
-    "nota_registro": "Prendere atto è una formula istituzionale; le alternative differiscono per registro, precisione o significato."
+    "nota_registro": "Prendere atto è una formula istituzionale; le alternative differiscono per registro o significato e non esprimono la stessa operazione comunicativa."
   }
 ]
