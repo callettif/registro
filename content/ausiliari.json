@@ -1,624 +1,624 @@
-[\
-&#x20; {\
-&#x20;   "id": "aus-001",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "scelta",\
-&#x20;   "difficolta": 1,\
-&#x20;   "registro": "professionale",\
-&#x20;   "consegna": "Seleziona l'ausiliare corretto.",\
-&#x20;   "testo": "Il responsabile \_\_\_ confermato la riunione di domani.",\
-&#x20;   "opzioni": ["ha", "è", "si è"],\
-&#x20;   "corretta": ["ha"],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Il verbo transitivo confermare richiede l'ausiliare avere nei tempi composti della forma attiva.",\
-&#x20;   "errore_tipo": "ausiliare_verbo_transitivo",\
-&#x20;   "nota_registro": ""\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-002",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "scelta",\
-&#x20;   "difficolta": 1,\
-&#x20;   "registro": "neutro",\
-&#x20;   "consegna": "Seleziona l'ausiliare corretto.",\
-&#x20;   "testo": "I miei bagagli \_\_\_ arrivati con il volo successivo.",\
-&#x20;   "opzioni": ["sono", "hanno", "si hanno"],\
-&#x20;   "corretta": ["sono"],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Il verbo arrivare richiede l'ausiliare essere. Il participio concorda con il soggetto.",\
-&#x20;   "errore_tipo": "ausiliare_verbo_intransitivo",\
-&#x20;   "nota_registro": ""\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-003",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "scelta",\
-&#x20;   "difficolta": 1,\
-&#x20;   "registro": "quotidiano",\
-&#x20;   "consegna": "Seleziona l'ausiliare corretto.",\
-&#x20;   "testo": "Stanotte \_\_\_ dormito soltanto quattro ore.",\
-&#x20;   "opzioni": ["ho", "sono", "mi sono"],\
-&#x20;   "corretta": ["ho"],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Dormire è un verbo intransitivo che richiede l'ausiliare avere.",\
-&#x20;   "errore_tipo": "ausiliare_intransitivo_con_avere",\
-&#x20;   "nota_registro": ""\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-004",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "scelta",\
-&#x20;   "difficolta": 1,\
-&#x20;   "registro": "professionale",\
-&#x20;   "consegna": "Seleziona l'ausiliare corretto.",\
-&#x20;   "testo": "La candidata si \_\_\_ presentata con dieci minuti di anticipo.",\
-&#x20;   "opzioni": ["è", "ha", "aveva"],\
-&#x20;   "corretta": ["è"],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "I verbi riflessivi e pronominali richiedono l'ausiliare essere.",\
-&#x20;   "errore_tipo": "ausiliare_verbo_pronominale",\
-&#x20;   "nota_registro": ""\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-005",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "scelta",\
-&#x20;   "difficolta": 1,\
-&#x20;   "registro": "neutro",\
-&#x20;   "consegna": "Seleziona l'ausiliare corretto.",\
-&#x20;   "testo": "Il mio telefono \_\_\_ smesso di funzionare.",\
-&#x20;   "opzioni": ["ha", "è", "si è"],\
-&#x20;   "corretta": ["ha"],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Il verbo smettere forma i tempi composti con l'ausiliare avere.",\
-&#x20;   "errore_tipo": "ausiliare_intransitivo_con_avere",\
-&#x20;   "nota_registro": ""\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-006",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "scelta",\
-&#x20;   "difficolta": 2,\
-&#x20;   "registro": "professionale",\
-&#x20;   "consegna": "Seleziona l'ausiliare corretto.",\
-&#x20;   "testo": "I costi di produzione \_\_\_ aumentati del dieci per cento.",\
-&#x20;   "opzioni": ["sono", "hanno", "si hanno"],\
-&#x20;   "corretta": ["sono"],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Aumentare, quando indica una variazione del soggetto ed è usato intransitivamente, richiede essere.",\
-&#x20;   "errore_tipo": "alternanza_transitivo_intransitivo",\
-&#x20;   "nota_registro": ""\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-007",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "scelta",\
-&#x20;   "difficolta": 2,\
-&#x20;   "registro": "professionale",\
-&#x20;   "consegna": "Seleziona l'ausiliare corretto.",\
-&#x20;   "testo": "L'azienda \_\_\_ aumentato i prezzi dei servizi.",\
-&#x20;   "opzioni": ["ha", "è", "si è"],\
-&#x20;   "corretta": ["ha"],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Aumentare è qui transitivo perché regge il complemento oggetto i prezzi. Nella forma attiva richiede avere.",\
-&#x20;   "errore_tipo": "alternanza_transitivo_intransitivo",\
-&#x20;   "nota_registro": ""\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-008",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "scelta",\
-&#x20;   "difficolta": 2,\
-&#x20;   "registro": "quotidiano",\
-&#x20;   "consegna": "Seleziona l'ausiliare corretto.",\
-&#x20;   "testo": "Durante il viaggio \_\_\_ camminato per quasi sei ore.",\
-&#x20;   "opzioni": ["abbiamo", "siamo", "ci siamo"],\
-&#x20;   "corretta": ["abbiamo"],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Camminare richiede avere, anche se esprime un movimento. Non tutti i verbi di movimento selezionano essere.",\
-&#x20;   "errore_tipo": "generalizzazione_verbi_movimento",\
-&#x20;   "nota_registro": ""\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-009",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "scelta",\
-&#x20;   "difficolta": 2,\
-&#x20;   "registro": "professionale",\
-&#x20;   "consegna": "Seleziona l'ausiliare corretto.",\
-&#x20;   "testo": "La videoconferenza \_\_\_ durata più del previsto.",\
-&#x20;   "opzioni": ["è", "ha", "si è"],\
-&#x20;   "corretta": ["è"],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Durare forma i tempi composti con essere. Il participio concorda con il soggetto.",\
-&#x20;   "errore_tipo": "ausiliare_verbo_intransitivo",\
-&#x20;   "nota_registro": ""\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-010",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "scelta",\
-&#x20;   "difficolta": 2,\
-&#x20;   "registro": "neutro",\
-&#x20;   "consegna": "Seleziona l'ausiliare corretto.",\
-&#x20;   "testo": "Che cosa \_\_\_ successo al sistema di pagamento?",\
-&#x20;   "opzioni": ["è", "ha", "si è"],\
-&#x20;   "corretta": ["è"],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Succedere, nel significato di accadere, richiede l'ausiliare essere.",\
-&#x20;   "errore_tipo": "ausiliare_verbo_intransitivo",\
-&#x20;   "nota_registro": ""\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-011",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "scelta",\
-&#x20;   "difficolta": 2,\
-&#x20;   "registro": "quotidiano",\
-&#x20;   "consegna": "Seleziona l'ausiliare corretto.",\
-&#x20;   "testo": "Questa mattina mi \_\_\_ dimenticato di ricaricare il telefono.",\
-&#x20;   "opzioni": ["sono", "ho", "avevo"],\
-&#x20;   "corretta": ["sono"],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "La forma pronominale dimenticarsi richiede essere, mentre dimenticare richiede avere.",\
-&#x20;   "errore_tipo": "alternanza_pronominale_non_pronominale",\
-&#x20;   "nota_registro": "Ho dimenticato di ricaricare il telefono è una costruzione alternativa corretta, ma non contiene il pronome mi."\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-012",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "scelta",\
-&#x20;   "difficolta": 2,\
-&#x20;   "registro": "professionale",\
-&#x20;   "consegna": "Seleziona l'ausiliare corretto.",\
-&#x20;   "testo": "Le condizioni contrattuali \_\_\_ rimaste invariate.",\
-&#x20;   "opzioni": ["sono", "hanno", "si sono"],\
-&#x20;   "corretta": ["sono"],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Rimanere richiede essere nei tempi composti.",\
-&#x20;   "errore_tipo": "ausiliare_verbo_intransitivo",\
-&#x20;   "nota_registro": ""\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-013",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "completamento",\
-&#x20;   "difficolta": 2,\
-&#x20;   "registro": "professionale",\
-&#x20;   "consegna": "Completa con l'ausiliare del passato prossimo.",\
-&#x20;   "testo": "La società \_\_\_ investito in una nuova piattaforma digitale.",\
-&#x20;   "opzioni": [],\
-&#x20;   "corretta": ["ha"],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Investire richiede l'ausiliare avere anche nella costruzione investire in qualcosa.",\
-&#x20;   "errore_tipo": "ausiliare_verbo_con_reggenza",\
-&#x20;   "nota_registro": ""\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-014",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "completamento",\
-&#x20;   "difficolta": 2,\
-&#x20;   "registro": "neutro",\
-&#x20;   "consegna": "Completa con l'ausiliare del passato prossimo.",\
-&#x20;   "testo": "Le temperature \_\_\_ scese rapidamente durante la notte.",\
-&#x20;   "opzioni": [],\
-&#x20;   "corretta": ["sono"],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Scendere, quando è usato intransitivamente per indicare una diminuzione, richiede essere.",\
-&#x20;   "errore_tipo": "alternanza_transitivo_intransitivo",\
-&#x20;   "nota_registro": ""\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-015",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "completamento",\
-&#x20;   "difficolta": 2,\
-&#x20;   "registro": "professionale",\
-&#x20;   "consegna": "Completa con l'ausiliare del passato prossimo.",\
-&#x20;   "testo": "I due fornitori \_\_\_ collaborato per diversi anni.",\
-&#x20;   "opzioni": [],\
-&#x20;   "corretta": ["hanno"],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Collaborare è un verbo intransitivo che seleziona l'ausiliare avere.",\
-&#x20;   "errore_tipo": "ausiliare_intransitivo_con_avere",\
-&#x20;   "nota_registro": ""\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-016",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "completamento",\
-&#x20;   "difficolta": 3,\
-&#x20;   "registro": "professionale",\
-&#x20;   "consegna": "Completa con l'ausiliare del trapassato prossimo.",\
-&#x20;   "testo": "Quando abbiamo aperto il documento, il cliente lo \_\_\_ già firmato.",\
-&#x20;   "opzioni": [],\
-&#x20;   "corretta": ["aveva"],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Firmare richiede avere. Il trapassato prossimo si forma con l'imperfetto dell'ausiliare e il participio passato.",\
-&#x20;   "errore_tipo": "ausiliare_trapassato",\
-&#x20;   "nota_registro": ""\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-017",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "completamento",\
-&#x20;   "difficolta": 3,\
-&#x20;   "registro": "neutro",\
-&#x20;   "consegna": "Completa con l'ausiliare del trapassato prossimo.",\
-&#x20;   "testo": "Quando siamo arrivati in aeroporto, il volo \_\_\_ già partito.",\
-&#x20;   "opzioni": [],\
-&#x20;   "corretta": ["era"],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Partire richiede essere. Nel trapassato prossimo l'ausiliare è coniugato all'imperfetto.",\
-&#x20;   "errore_tipo": "ausiliare_trapassato",\
-&#x20;   "nota_registro": ""\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-018",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "completamento",\
-&#x20;   "difficolta": 3,\
-&#x20;   "registro": "professionale",\
-&#x20;   "consegna": "Completa con l'ausiliare del futuro anteriore.",\
-&#x20;   "testo": "Entro venerdì i tecnici \_\_\_ completato l'installazione.",\
-&#x20;   "opzioni": [],\
-&#x20;   "corretta": ["avranno"],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Completare è transitivo e richiede avere nella forma attiva. Il futuro anteriore utilizza il futuro semplice dell'ausiliare.",\
-&#x20;   "errore_tipo": "ausiliare_futuro_anteriore",\
-&#x20;   "nota_registro": ""\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-019",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "completamento",\
-&#x20;   "difficolta": 3,\
-&#x20;   "registro": "professionale",\
-&#x20;   "consegna": "Completa con l'ausiliare del congiuntivo passato.",\
-&#x20;   "testo": "Dubito che i documenti \_\_\_ arrivati all'indirizzo corretto.",\
-&#x20;   "opzioni": [],\
-&#x20;   "corretta": ["siano"],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Arrivare richiede essere anche al congiuntivo passato. L'ausiliare deve concordare con il soggetto plurale.",\
-&#x20;   "errore_tipo": "ausiliare_congiuntivo_passato",\
-&#x20;   "nota_registro": ""\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-020",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "completamento",\
-&#x20;   "difficolta": 3,\
-&#x20;   "registro": "neutro",\
-&#x20;   "consegna": "Completa con l'ausiliare del condizionale passato.",\
-&#x20;   "testo": "Con una connessione più stabile, il programma \_\_\_ funzionato meglio.",\
-&#x20;   "opzioni": [],\
-&#x20;   "corretta": ["avrebbe"],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Funzionare richiede avere. Il condizionale passato si forma con il condizionale presente dell'ausiliare e il participio passato.",\
-&#x20;   "errore_tipo": "ausiliare_condizionale_passato",\
-&#x20;   "nota_registro": ""\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-021",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "completamento",\
-&#x20;   "difficolta": 3,\
-&#x20;   "registro": "quotidiano",\
-&#x20;   "consegna": "Completa con l'ausiliare del passato prossimo.",\
-&#x20;   "testo": "Per evitare il traffico, noi ci \_\_\_ dovuti alzare alle cinque.",\
-&#x20;   "opzioni": [],\
-&#x20;   "corretta": ["siamo"],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Con un verbo servile seguito da un infinito riflessivo, il pronome anteposto al servile richiede essere.",\
-&#x20;   "errore_tipo": "ausiliare_servile_riflessivo",\
-&#x20;   "nota_registro": "Abbiamo dovuto alzarci è un'altra costruzione corretta, con il pronome unito all'infinito."\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-022",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "completamento",\
-&#x20;   "difficolta": 3,\
-&#x20;   "registro": "professionale",\
-&#x20;   "consegna": "Completa con l'ausiliare del passato prossimo.",\
-&#x20;   "testo": "Per accedere alla piattaforma \_\_\_ dovuto registrarci nuovamente.",\
-&#x20;   "opzioni": [],\
-&#x20;   "corretta": ["abbiamo"],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Con il pronome riflessivo unito all'infinito retto da un verbo servile, si usa l'ausiliare avere.",\
-&#x20;   "errore_tipo": "ausiliare_servile_riflessivo",\
-&#x20;   "nota_registro": "Ci siamo dovuti registrare è una costruzione alternativa grammaticalmente corretta."\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-023",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "caccia-errore",\
-&#x20;   "difficolta": 3,\
-&#x20;   "registro": "professionale",\
-&#x20;   "consegna": "Sostituisci soltanto l'ausiliare errato, mantenendo il passato prossimo.",\
-&#x20;   "testo": "La direzione è fatto intervenire un consulente esterno per risolvere la controversia.",\
-&#x20;   "opzioni": [],\
-&#x20;   "corretta": ["ha"],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Nella costruzione causativa attiva fare seguito da un infinito, l'ausiliare è avere, indipendentemente dall'ausiliare normalmente richiesto dall'infinito.",\
-&#x20;   "errore_tipo": "ausiliare_costruzione_causativa",\
-&#x20;   "nota_registro": ""\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-024",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "caccia-errore",\
-&#x20;   "difficolta": 3,\
-&#x20;   "registro": "neutro",\
-&#x20;   "consegna": "Sostituisci soltanto l'ausiliare errato.",\
-&#x20;   "testo": "Il prezzo del biglietto ha diminuito sensibilmente.",\
-&#x20;   "opzioni": [],\
-&#x20;   "corretta": ["è"],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Diminuire, usato intransitivamente per indicare una variazione del soggetto, richiede essere.",\
-&#x20;   "errore_tipo": "alternanza_transitivo_intransitivo",\
-&#x20;   "nota_registro": ""\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-025",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "caccia-errore",\
-&#x20;   "difficolta": 3,\
-&#x20;   "registro": "professionale",\
-&#x20;   "consegna": "Sostituisci soltanto l'ausiliare errato.",\
-&#x20;   "testo": "La commissione è esaminato tutte le candidature.",\
-&#x20;   "opzioni": [],\
-&#x20;   "corretta": ["ha"],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Esaminare è transitivo e nella forma attiva richiede avere.",\
-&#x20;   "errore_tipo": "ausiliare_verbo_transitivo",\
-&#x20;   "nota_registro": ""\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-026",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "caccia-errore",\
-&#x20;   "difficolta": 3,\
-&#x20;   "registro": "quotidiano",\
-&#x20;   "consegna": "Sostituisci soltanto l'ausiliare errato.",\
-&#x20;   "testo": "Mi ho accorto dell'errore soltanto dopo aver pagato.",\
-&#x20;   "opzioni": [],\
-&#x20;   "corretta": ["sono"],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Accorgersi è un verbo pronominale e richiede essere nei tempi composti.",\
-&#x20;   "errore_tipo": "ausiliare_verbo_pronominale",\
-&#x20;   "nota_registro": ""\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-027",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "caccia-errore",\
-&#x20;   "difficolta": 3,\
-&#x20;   "registro": "professionale",\
-&#x20;   "consegna": "Sostituisci soltanto l'ausiliare errato.",\
-&#x20;   "testo": "Il sistema di sicurezza non è reagito in tempo.",\
-&#x20;   "opzioni": [],\
-&#x20;   "corretta": ["ha"],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Reagire è un verbo intransitivo che richiede avere.",\
-&#x20;   "errore_tipo": "ausiliare_intransitivo_con_avere",\
-&#x20;   "nota_registro": ""\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-028",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "caccia-errore",\
-&#x20;   "difficolta": 4,\
-&#x20;   "registro": "professionale",\
-&#x20;   "consegna": "Sostituisci soltanto l'ausiliare errato, mantenendo il condizionale passato.",\
-&#x20;   "testo": "Senza quell'interruzione, i server avrebbero rimasti operativi.",\
-&#x20;   "opzioni": [],\
-&#x20;   "corretta": ["sarebbero"],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Rimanere seleziona essere anche al condizionale passato. Il participio rimasti concorda con il soggetto.",\
-&#x20;   "errore_tipo": "ausiliare_condizionale_passato",\
-&#x20;   "nota_registro": ""\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-029",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "caccia-errore",\
-&#x20;   "difficolta": 4,\
-&#x20;   "registro": "professionale",\
-&#x20;   "consegna": "Sostituisci soltanto l'ausiliare errato, mantenendo il congiuntivo trapassato.",\
-&#x20;   "testo": "Temevo che la responsabile avesse intervenuta senza consultare il gruppo.",\
-&#x20;   "opzioni": [],\
-&#x20;   "corretta": ["fosse"],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Intervenire richiede essere. Il congiuntivo trapassato utilizza il congiuntivo imperfetto dell'ausiliare.",\
-&#x20;   "errore_tipo": "ausiliare_congiuntivo_trapassato",\
-&#x20;   "nota_registro": ""\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-030",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "caccia-errore",\
-&#x20;   "difficolta": 4,\
-&#x20;   "registro": "neutro",\
-&#x20;   "consegna": "Sostituisci soltanto l'ausiliare errato.",\
-&#x20;   "testo": "Non ci abbiamo potuti collegare alla rete dell'albergo.",\
-&#x20;   "opzioni": [],\
-&#x20;   "corretta": ["siamo"],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Quando il pronome riflessivo precede il verbo servile, l'ausiliare richiesto è essere.",\
-&#x20;   "errore_tipo": "ausiliare_servile_riflessivo",\
-&#x20;   "nota_registro": "Non abbiamo potuto collegarci è una costruzione alternativa corretta."\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-031",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "ricostruzione",\
-&#x20;   "difficolta": 4,\
-&#x20;   "registro": "professionale",\
-&#x20;   "consegna": "Ordina i blocchi collocando la subordinata causale dopo la proposizione principale.",\
-&#x20;   "testo": "Ricostruisci una frase contenente una costruzione causativa al trapassato prossimo.",\
-&#x20;   "opzioni": ["intervenire un tecnico esterno,", "aveva", "Il responsabile", "non era", "perché il sistema", "ripartito.", "fatto"],\
-&#x20;   "corretta": ["Il responsabile", "aveva", "fatto", "intervenire un tecnico esterno,", "perché il sistema", "non era", "ripartito."],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "La costruzione causativa attiva fare intervenire richiede avere, mentre ripartire, usato intransitivamente in questo contesto, richiede essere.",\
-&#x20;   "errore_tipo": "contrasto_ausiliare_causativo_intransitivo",\
-&#x20;   "nota_registro": ""\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-032",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "ricostruzione",\
-&#x20;   "difficolta": 4,\
-&#x20;   "registro": "professionale",\
-&#x20;   "consegna": "Ordina i blocchi mantenendo la subordinata temporale all'inizio e il soggetto della principale immediatamente dopo.",\
-&#x20;   "testo": "Ricostruisci una frase contenente un trapassato prossimo.",\
-&#x20;   "opzioni": ["era", "Quando abbiamo chiamato,", "già", "uscita dall'ufficio.", "la responsabile"],\
-&#x20;   "corretta": ["Quando abbiamo chiamato,", "la responsabile", "era", "già", "uscita dall'ufficio."],\
-&#x20;   "accettate": [\
-&#x20;     ["Quando abbiamo chiamato,", "la responsabile", "già", "era", "uscita dall'ufficio."]\
-&#x20;   ],\
-&#x20;   "spiegazione": "Uscire richiede essere. Nel trapassato prossimo l'avverbio già può precedere l'ausiliare oppure collocarsi tra l'ausiliare e il participio.",\
-&#x20;   "errore_tipo": "costruzione_trapassato",\
-&#x20;   "nota_registro": "La collocazione di già tra ausiliare e participio è generalmente più neutra."\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-033",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "ricostruzione",\
-&#x20;   "difficolta": 4,\
-&#x20;   "registro": "neutro",\
-&#x20;   "consegna": "Ordina i blocchi mantenendo il pronome riflessivo davanti al verbo servile.",\
-&#x20;   "testo": "Ricostruisci una frase al passato prossimo.",\
-&#x20;   "opzioni": ["dovuti", "prima della partenza.", "ci", "Noi", "siamo", "organizzare"],\
-&#x20;   "corretta": ["Noi", "ci", "siamo", "dovuti", "organizzare", "prima della partenza."],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Il pronome riflessivo anteposto al verbo servile determina l'impiego di essere. Il participio concorda con il soggetto.",\
-&#x20;   "errore_tipo": "ausiliare_servile_riflessivo",\
-&#x20;   "nota_registro": ""\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-034",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "ricostruzione",\
-&#x20;   "difficolta": 4,\
-&#x20;   "registro": "professionale",\
-&#x20;   "consegna": "Ordina i blocchi mantenendo la subordinata concessiva all'inizio e costruendo la principale in forma passiva.",\
-&#x20;   "testo": "Ricostruisci una comunicazione amministrativa contenente un congiuntivo trapassato e un condizionale passato passivo.",\
-&#x20;   "opzioni": ["sarebbero", "fosse stata", "i documenti", "entro la scadenza,", "verificati soltanto la settimana successiva.", "Benché la richiesta", "stati", "presentata"],\
-&#x20;   "corretta": ["Benché la richiesta", "fosse stata", "presentata", "entro la scadenza,", "i documenti", "sarebbero", "stati", "verificati soltanto la settimana successiva."],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Nei tempi composti della forma passiva si utilizza l'ausiliare essere con il participio stato, seguito dal participio del verbo lessicale. Entrambi i participi concordano con il rispettivo soggetto.",\
-&#x20;   "errore_tipo": "ausiliare_passivo_tempi_composti",\
-&#x20;   "nota_registro": "La costruzione è adatta a una ricostruzione formale di eventi amministrativi passati."\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-035",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "ricostruzione",\
-&#x20;   "difficolta": 4,\
-&#x20;   "registro": "professionale",\
-&#x20;   "consegna": "Ordina i blocchi mantenendo il pronome riflessivo unito all'infinito.",\
-&#x20;   "testo": "Ricostruisci una frase al passato prossimo con un verbo servile.",\
-&#x20;   "opzioni": ["dovuto", "nuovamente.", "I candidati", "identificarsi", "hanno"],\
-&#x20;   "corretta": ["I candidati", "hanno", "dovuto", "identificarsi", "nuovamente."],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Quando il pronome riflessivo è unito all'infinito retto dal servile, si impiega avere.",\
-&#x20;   "errore_tipo": "ausiliare_servile_riflessivo",\
-&#x20;   "nota_registro": ""\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-036",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "ricostruzione",\
-&#x20;   "difficolta": 5,\
-&#x20;   "registro": "formale",\
-&#x20;   "consegna": "Ordina i blocchi mantenendo la proposizione ipotetica all'inizio.",\
-&#x20;   "testo": "Ricostruisci un periodo ipotetico con una forma passiva al condizionale passato.",\
-&#x20;   "opzioni": ["sarebbe", "Se il guasto fosse stato segnalato prima,", "ripristinato", "il servizio", "stato", "in giornata."],\
-&#x20;   "corretta": ["Se il guasto fosse stato segnalato prima,", "il servizio", "sarebbe", "stato", "ripristinato", "in giornata."],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Il condizionale passato della forma passiva si costruisce con sarebbe stato e il participio del verbo lessicale.",\
-&#x20;   "errore_tipo": "ausiliare_passivo_condizionale",\
-&#x20;   "nota_registro": ""\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-037",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "registro",\
-&#x20;   "difficolta": 5,\
-&#x20;   "registro": "professionale",\
-&#x20;   "consegna": "Seleziona la formulazione grammaticalmente corretta che esprime la necessità del rinvio attraverso una costruzione pronominale, mantenendo un registro formale.",\
-&#x20;   "testo": "Email aziendale relativa al rinvio di un incontro per circostanze indipendenti dalla volontà degli organizzatori.",\
-&#x20;   "opzioni": [\
-&#x20;     "Ci abbiamo visti costretti a rinviare l'incontro per circostanze indipendenti dalla nostra volontà.",\
-&#x20;     "Abbiamo dovuto rinviare l'incontro per circostanze indipendenti dalla nostra volontà.",\
-&#x20;     "Ci siamo visti costretti a rinviare l'incontro per circostanze indipendenti dalla nostra volontà.",\
-&#x20;     "Ci siamo visto costretti a rinviare l'incontro per circostanze indipendenti dalla nostra volontà."\
-&#x20;   ],\
-&#x20;   "corretta": ["Ci siamo visti costretti a rinviare l'incontro per circostanze indipendenti dalla nostra volontà."],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "La costruzione pronominale vedersi costretti richiede essere e l'accordo del participio con il soggetto. La costruzione con abbiamo dovuto è corretta, ma non è pronominale.",\
-&#x20;   "errore_tipo": "ausiliare_pronominale_accordo_participio",\
-&#x20;   "nota_registro": "Entrambe le costruzioni grammaticalmente corrette sono compatibili con il registro formale, ma vedersi costretti mette maggiormente in evidenza il carattere involontario della decisione."\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-038",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "registro",\
-&#x20;   "difficolta": 5,\
-&#x20;   "registro": "formale",\
-&#x20;   "consegna": "Seleziona la formulazione conforme all'italiano standard che utilizza il si passivante e mantiene il passato prossimo.",\
-&#x20;   "testo": "Avviso amministrativo relativo all'esame delle richieste pervenute.",\
-&#x20;   "opzioni": [\
-&#x20;     "Si è esaminato tutte le richieste pervenute entro il termine previsto.",\
-&#x20;     "Si sono esaminate tutte le richieste pervenute entro il termine previsto.",\
-&#x20;     "Sono state esaminate tutte le richieste pervenute entro il termine previsto.",\
-&#x20;     "Si hanno esaminate tutte le richieste pervenute entro il termine previsto."\
-&#x20;   ],\
-&#x20;   "corretta": ["Si sono esaminate tutte le richieste pervenute entro il termine previsto."],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Nel si passivante il verbo concorda con il soggetto grammaticale e nei tempi composti richiede essere. Sono state esaminate è una forma passiva corretta, ma non contiene il si passivante.",\
-&#x20;   "errore_tipo": "ausiliare_si_passivante_accordo",\
-&#x20;   "nota_registro": "La costruzione invariabile si è esaminato con un oggetto plurale è attestata in usi regionali e colloquiali, ma non è la formulazione standard richiesta in questo contesto."\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-039",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "registro",\
-&#x20;   "difficolta": 5,\
-&#x20;   "registro": "professionale",\
-&#x20;   "consegna": "Seleziona la formulazione grammaticalmente corretta e adatta a un colloquio formale, mantenendo il pronome riflessivo unito all'infinito.",\
-&#x20;   "testo": "Descrizione della capacità di adattarsi autonomamente a contesti professionali differenti.",\
-&#x20;   "opzioni": [\
-&#x20;     "Nel corso della mia esperienza professionale, sono dovuto adattarmi a procedure operative differenti.",\
-&#x20;     "Nel corso della mia esperienza professionale, mi sono dovuto adattare a procedure operative differenti.",\
-&#x20;     "Nel corso della mia esperienza professionale, ho dovuto adattarmi a procedure operative differenti.",\
-&#x20;     "Nel corso della mia esperienza professionale, ho dovuto adattare a procedure operative differenti."\
-&#x20;   ],\
-&#x20;   "corretta": ["Nel corso della mia esperienza professionale, ho dovuto adattarmi a procedure operative differenti."],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Con il pronome riflessivo unito all'infinito retto da un verbo servile si utilizza avere. La costruzione mi sono dovuto adattare è altrettanto corretta, ma presenta il pronome in una posizione diversa da quella richiesta.",\
-&#x20;   "errore_tipo": "ausiliare_servile_posizione_pronome",\
-&#x20;   "nota_registro": "Le due costruzioni grammaticalmente corrette sono equivalenti sul piano del registro e possono essere utilizzate in un colloquio formale."\
-&#x20; },\
-&#x20; {\
-&#x20;   "id": "aus-040",\
-&#x20;   "nodo": "ausiliari",\
-&#x20;   "tipo": "registro",\
-&#x20;   "difficolta": 5,\
-&#x20;   "registro": "formale",\
-&#x20;   "consegna": "Seleziona la formulazione grammaticalmente corretta che utilizza il si impersonale al condizionale passato, senza introdurre un soggetto personale.",\
-&#x20;   "testo": "Relazione tecnica che descrive un intervento necessario qualora si fosse verificata una determinata condizione.",\
-&#x20;   "opzioni": [\
-&#x20;     "In caso di mancato ripristino automatico, si avrebbe dovuto procedere alla riconfigurazione manuale del sistema.",\
-&#x20;     "In caso di mancato ripristino automatico, avremmo dovuto procedere alla riconfigurazione manuale del sistema.",\
-&#x20;     "In caso di mancato ripristino automatico, si sarebbe dovuti procedere alla riconfigurazione manuale del sistema.",\
-&#x20;     "In caso di mancato ripristino automatico, si sarebbe dovuto procedere alla riconfigurazione manuale del sistema."\
-&#x20;   ],\
-&#x20;   "corretta": ["In caso di mancato ripristino automatico, si sarebbe dovuto procedere alla riconfigurazione manuale del sistema."],\
-&#x20;   "accettate": [],\
-&#x20;   "spiegazione": "Il si impersonale richiede essere nei tempi composti e, in questa costruzione con procedere, il participio rimane al maschile singolare. La forma avremmo dovuto è grammaticalmente corretta, ma introduce un soggetto personale sottinteso.",\
-&#x20;   "errore_tipo": "ausiliare_si_impersonale_servile_condizionale",\
-&#x20;   "nota_registro": "La costruzione impersonale è particolarmente adatta alle relazioni tecniche incentrate sulle procedure anziché sulle persone incaricate di eseguirle."\
-&#x20; }\
+[
+  {
+    "id": "aus-001",
+    "nodo": "ausiliari",
+    "tipo": "scelta",
+    "difficolta": 1,
+    "registro": "professionale",
+    "consegna": "Seleziona l'ausiliare corretto per formare il passato prossimo.",
+    "testo": "Il responsabile ___ confermato la riunione di domani.",
+    "opzioni": ["ha", "è", "si è"],
+    "corretta": ["ha"],
+    "accettate": [],
+    "spiegazione": "Il verbo transitivo confermare richiede l'ausiliare avere nei tempi composti della forma attiva.",
+    "errore_tipo": "ausiliare_verbo_transitivo",
+    "nota_registro": ""
+  },
+  {
+    "id": "aus-002",
+    "nodo": "ausiliari",
+    "tipo": "scelta",
+    "difficolta": 1,
+    "registro": "neutro",
+    "consegna": "Seleziona l'ausiliare corretto per formare il passato prossimo.",
+    "testo": "I miei bagagli ___ arrivati con il volo successivo.",
+    "opzioni": ["hanno", "sono", "si hanno"],
+    "corretta": ["sono"],
+    "accettate": [],
+    "spiegazione": "Il verbo arrivare richiede l'ausiliare essere. Il participio passato concorda con il soggetto.",
+    "errore_tipo": "ausiliare_verbo_intransitivo",
+    "nota_registro": ""
+  },
+  {
+    "id": "aus-003",
+    "nodo": "ausiliari",
+    "tipo": "scelta",
+    "difficolta": 1,
+    "registro": "quotidiano",
+    "consegna": "Seleziona l'ausiliare corretto per formare il passato prossimo.",
+    "testo": "Stanotte ___ dormito soltanto quattro ore.",
+    "opzioni": ["sono", "mi sono", "ho"],
+    "corretta": ["ho"],
+    "accettate": [],
+    "spiegazione": "Dormire è un verbo intransitivo che richiede l'ausiliare avere.",
+    "errore_tipo": "ausiliare_intransitivo_con_avere",
+    "nota_registro": ""
+  },
+  {
+    "id": "aus-004",
+    "nodo": "ausiliari",
+    "tipo": "scelta",
+    "difficolta": 1,
+    "registro": "professionale",
+    "consegna": "Seleziona l'ausiliare corretto per formare il passato prossimo.",
+    "testo": "La candidata si ___ presentata con dieci minuti di anticipo.",
+    "opzioni": ["ha", "è", "aveva"],
+    "corretta": ["è"],
+    "accettate": [],
+    "spiegazione": "La forma pronominale presentarsi richiede l'ausiliare essere nei tempi composti.",
+    "errore_tipo": "ausiliare_verbo_pronominale",
+    "nota_registro": ""
+  },
+  {
+    "id": "aus-005",
+    "nodo": "ausiliari",
+    "tipo": "scelta",
+    "difficolta": 1,
+    "registro": "neutro",
+    "consegna": "Seleziona l'ausiliare corretto per formare il passato prossimo.",
+    "testo": "Il mio telefono ___ smesso di funzionare.",
+    "opzioni": ["ha", "è", "si è"],
+    "corretta": ["ha"],
+    "accettate": [],
+    "spiegazione": "Nella costruzione smettere di fare qualcosa, il verbo smettere richiede l'ausiliare avere.",
+    "errore_tipo": "ausiliare_intransitivo_con_avere",
+    "nota_registro": ""
+  },
+  {
+    "id": "aus-006",
+    "nodo": "ausiliari",
+    "tipo": "scelta",
+    "difficolta": 2,
+    "registro": "professionale",
+    "consegna": "Seleziona l'ausiliare corretto per formare il passato prossimo.",
+    "testo": "I costi di produzione ___ aumentati del dieci per cento.",
+    "opzioni": ["hanno", "si hanno", "sono"],
+    "corretta": ["sono"],
+    "accettate": [],
+    "spiegazione": "Aumentare, quando è usato intransitivamente per indicare una variazione del soggetto, richiede essere.",
+    "errore_tipo": "alternanza_transitivo_intransitivo",
+    "nota_registro": ""
+  },
+  {
+    "id": "aus-007",
+    "nodo": "ausiliari",
+    "tipo": "scelta",
+    "difficolta": 2,
+    "registro": "professionale",
+    "consegna": "Seleziona l'ausiliare corretto per formare il passato prossimo.",
+    "testo": "L'azienda ___ aumentato i prezzi dei servizi.",
+    "opzioni": ["è", "ha", "si è"],
+    "corretta": ["ha"],
+    "accettate": [],
+    "spiegazione": "Aumentare è qui transitivo perché regge il complemento oggetto i prezzi. Nella forma attiva richiede avere.",
+    "errore_tipo": "alternanza_transitivo_intransitivo",
+    "nota_registro": ""
+  },
+  {
+    "id": "aus-008",
+    "nodo": "ausiliari",
+    "tipo": "scelta",
+    "difficolta": 2,
+    "registro": "quotidiano",
+    "consegna": "Seleziona l'ausiliare corretto per formare il passato prossimo.",
+    "testo": "Durante il viaggio ___ camminato per quasi sei ore.",
+    "opzioni": ["abbiamo", "siamo", "ci siamo"],
+    "corretta": ["abbiamo"],
+    "accettate": [],
+    "spiegazione": "Camminare richiede avere, anche se esprime un movimento. Non tutti i verbi di movimento selezionano essere.",
+    "errore_tipo": "generalizzazione_verbi_movimento",
+    "nota_registro": ""
+  },
+  {
+    "id": "aus-009",
+    "nodo": "ausiliari",
+    "tipo": "scelta",
+    "difficolta": 2,
+    "registro": "professionale",
+    "consegna": "Seleziona l'ausiliare corretto per formare il passato prossimo.",
+    "testo": "La videoconferenza ___ durata più del previsto.",
+    "opzioni": ["ha", "si è", "è"],
+    "corretta": ["è"],
+    "accettate": [],
+    "spiegazione": "Nell'italiano contemporaneo, durare si costruisce normalmente con essere. Il participio durata concorda con il soggetto femminile singolare.",
+    "errore_tipo": "ausiliare_verbo_intransitivo",
+    "nota_registro": ""
+  },
+  {
+    "id": "aus-010",
+    "nodo": "ausiliari",
+    "tipo": "scelta",
+    "difficolta": 2,
+    "registro": "neutro",
+    "consegna": "Seleziona l'ausiliare corretto per formare il passato prossimo.",
+    "testo": "Che cosa ___ successo al sistema di pagamento?",
+    "opzioni": ["ha", "è", "si è"],
+    "corretta": ["è"],
+    "accettate": [],
+    "spiegazione": "Succedere, nel significato di accadere, richiede l'ausiliare essere.",
+    "errore_tipo": "ausiliare_verbo_intransitivo",
+    "nota_registro": ""
+  },
+  {
+    "id": "aus-011",
+    "nodo": "ausiliari",
+    "tipo": "scelta",
+    "difficolta": 2,
+    "registro": "quotidiano",
+    "consegna": "Seleziona l'ausiliare corretto per formare il passato prossimo.",
+    "testo": "Questa mattina mi ___ dimenticato di ricaricare il telefono.",
+    "opzioni": ["sono", "ho", "avevo"],
+    "corretta": ["sono"],
+    "accettate": [],
+    "spiegazione": "La forma pronominale dimenticarsi richiede essere, mentre la forma non pronominale dimenticare richiede avere.",
+    "errore_tipo": "alternanza_pronominale_non_pronominale",
+    "nota_registro": "Ho dimenticato di ricaricare il telefono è una costruzione alternativa corretta, ma richiede una struttura diversa da quella proposta."
+  },
+  {
+    "id": "aus-012",
+    "nodo": "ausiliari",
+    "tipo": "scelta",
+    "difficolta": 2,
+    "registro": "professionale",
+    "consegna": "Seleziona l'ausiliare corretto per formare il passato prossimo.",
+    "testo": "Le condizioni contrattuali ___ rimaste invariate.",
+    "opzioni": ["hanno", "si sono", "sono"],
+    "corretta": ["sono"],
+    "accettate": [],
+    "spiegazione": "Rimanere richiede essere nei tempi composti. Il participio concorda con il soggetto.",
+    "errore_tipo": "ausiliare_verbo_intransitivo",
+    "nota_registro": ""
+  },
+  {
+    "id": "aus-013",
+    "nodo": "ausiliari",
+    "tipo": "completamento",
+    "difficolta": 2,
+    "registro": "professionale",
+    "consegna": "Completa con l'ausiliare del passato prossimo.",
+    "testo": "La società ___ investito in una nuova piattaforma digitale.",
+    "opzioni": [],
+    "corretta": ["ha"],
+    "accettate": [],
+    "spiegazione": "Investire richiede l'ausiliare avere anche nella costruzione investire in qualcosa.",
+    "errore_tipo": "ausiliare_verbo_con_reggenza",
+    "nota_registro": ""
+  },
+  {
+    "id": "aus-014",
+    "nodo": "ausiliari",
+    "tipo": "completamento",
+    "difficolta": 2,
+    "registro": "neutro",
+    "consegna": "Completa con l'ausiliare del passato prossimo.",
+    "testo": "Le temperature ___ scese rapidamente durante la notte.",
+    "opzioni": [],
+    "corretta": ["sono"],
+    "accettate": [],
+    "spiegazione": "Scendere, quando è usato intransitivamente per indicare una diminuzione, richiede essere.",
+    "errore_tipo": "alternanza_transitivo_intransitivo",
+    "nota_registro": ""
+  },
+  {
+    "id": "aus-015",
+    "nodo": "ausiliari",
+    "tipo": "completamento",
+    "difficolta": 2,
+    "registro": "professionale",
+    "consegna": "Completa con l'ausiliare del passato prossimo.",
+    "testo": "I due fornitori ___ collaborato per diversi anni.",
+    "opzioni": [],
+    "corretta": ["hanno"],
+    "accettate": [],
+    "spiegazione": "Collaborare è un verbo intransitivo che seleziona l'ausiliare avere.",
+    "errore_tipo": "ausiliare_intransitivo_con_avere",
+    "nota_registro": ""
+  },
+  {
+    "id": "aus-016",
+    "nodo": "ausiliari",
+    "tipo": "completamento",
+    "difficolta": 3,
+    "registro": "professionale",
+    "consegna": "Completa con l'ausiliare del trapassato prossimo.",
+    "testo": "Quando abbiamo aperto il documento, il cliente lo ___ già firmato.",
+    "opzioni": [],
+    "corretta": ["aveva"],
+    "accettate": [],
+    "spiegazione": "Firmare richiede avere nella forma attiva. Il trapassato prossimo si forma con l'imperfetto dell'ausiliare e il participio passato.",
+    "errore_tipo": "ausiliare_trapassato",
+    "nota_registro": ""
+  },
+  {
+    "id": "aus-017",
+    "nodo": "ausiliari",
+    "tipo": "completamento",
+    "difficolta": 3,
+    "registro": "neutro",
+    "consegna": "Completa con l'ausiliare del trapassato prossimo.",
+    "testo": "Quando siamo arrivati in aeroporto, il volo ___ già partito.",
+    "opzioni": [],
+    "corretta": ["era"],
+    "accettate": [],
+    "spiegazione": "Partire richiede essere. Nel trapassato prossimo l'ausiliare è coniugato all'imperfetto.",
+    "errore_tipo": "ausiliare_trapassato",
+    "nota_registro": ""
+  },
+  {
+    "id": "aus-018",
+    "nodo": "ausiliari",
+    "tipo": "completamento",
+    "difficolta": 3,
+    "registro": "professionale",
+    "consegna": "Completa con l'ausiliare del futuro anteriore.",
+    "testo": "Entro venerdì i tecnici ___ completato l'installazione.",
+    "opzioni": [],
+    "corretta": ["avranno"],
+    "accettate": [],
+    "spiegazione": "Completare è transitivo e richiede avere nella forma attiva. Il futuro anteriore utilizza il futuro semplice dell'ausiliare.",
+    "errore_tipo": "ausiliare_futuro_anteriore",
+    "nota_registro": ""
+  },
+  {
+    "id": "aus-019",
+    "nodo": "ausiliari",
+    "tipo": "completamento",
+    "difficolta": 3,
+    "registro": "professionale",
+    "consegna": "Completa con l'ausiliare del congiuntivo passato.",
+    "testo": "Dubito che i documenti ___ arrivati all'indirizzo corretto.",
+    "opzioni": [],
+    "corretta": ["siano"],
+    "accettate": [],
+    "spiegazione": "Arrivare richiede essere anche al congiuntivo passato. L'ausiliare va coniugato alla terza persona plurale.",
+    "errore_tipo": "ausiliare_congiuntivo_passato",
+    "nota_registro": ""
+  },
+  {
+    "id": "aus-020",
+    "nodo": "ausiliari",
+    "tipo": "completamento",
+    "difficolta": 3,
+    "registro": "neutro",
+    "consegna": "Completa con l'ausiliare del condizionale passato.",
+    "testo": "Con una connessione più stabile, il programma ___ funzionato meglio.",
+    "opzioni": [],
+    "corretta": ["avrebbe"],
+    "accettate": [],
+    "spiegazione": "Funzionare richiede avere. Il condizionale passato si forma con il condizionale presente dell'ausiliare e il participio passato.",
+    "errore_tipo": "ausiliare_condizionale_passato",
+    "nota_registro": ""
+  },
+  {
+    "id": "aus-021",
+    "nodo": "ausiliari",
+    "tipo": "completamento",
+    "difficolta": 3,
+    "registro": "quotidiano",
+    "consegna": "Completa con l'ausiliare del passato prossimo.",
+    "testo": "Per evitare il traffico, noi ci ___ dovuti alzare alle cinque.",
+    "opzioni": [],
+    "corretta": ["siamo"],
+    "accettate": [],
+    "spiegazione": "Nella costruzione con un verbo servile e un infinito riflessivo, il pronome riflessivo anteposto al servile richiede essere nell'italiano standard.",
+    "errore_tipo": "ausiliare_servile_riflessivo",
+    "nota_registro": "Abbiamo dovuto alzarci è una costruzione alternativa corretta, con il pronome unito all'infinito."
+  },
+  {
+    "id": "aus-022",
+    "nodo": "ausiliari",
+    "tipo": "completamento",
+    "difficolta": 3,
+    "registro": "professionale",
+    "consegna": "Completa con l'ausiliare del passato prossimo.",
+    "testo": "Per accedere alla piattaforma ___ dovuto registrarci nuovamente.",
+    "opzioni": [],
+    "corretta": ["abbiamo"],
+    "accettate": [],
+    "spiegazione": "Nell'italiano standard, quando il pronome riflessivo è unito all'infinito retto da un verbo servile, si usa avere.",
+    "errore_tipo": "ausiliare_servile_riflessivo",
+    "nota_registro": "Ci siamo dovuti registrare è una costruzione alternativa corretta, con il pronome anteposto al servile."
+  },
+  {
+    "id": "aus-023",
+    "nodo": "ausiliari",
+    "tipo": "caccia-errore",
+    "difficolta": 3,
+    "registro": "professionale",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta",
+    "testo": "La direzione è fatto intervenire un consulente esterno per risolvere la controversia.",
+    "opzioni": [],
+    "corretta": ["ha"],
+    "accettate": [],
+    "spiegazione": "Nella costruzione causativa non pronominale fare seguito da un infinito, l'ausiliare è avere, indipendentemente dall'ausiliare richiesto dall'infinito.",
+    "errore_tipo": "ausiliare_costruzione_causativa",
+    "nota_registro": ""
+  },
+  {
+    "id": "aus-024",
+    "nodo": "ausiliari",
+    "tipo": "caccia-errore",
+    "difficolta": 3,
+    "registro": "neutro",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta",
+    "testo": "Dopo l'ultimo aggiornamento, le prestazioni del computer hanno peggiorate sensibilmente.",
+    "opzioni": [],
+    "corretta": ["sono"],
+    "accettate": [],
+    "spiegazione": "Peggiorare, quando indica un cambiamento delle condizioni del soggetto ed è usato intransitivamente, si costruisce con essere. Il participio peggiorate concorda con il soggetto femminile plurale.",
+    "errore_tipo": "alternanza_transitivo_intransitivo",
+    "nota_registro": ""
+  },
+  {
+    "id": "aus-025",
+    "nodo": "ausiliari",
+    "tipo": "caccia-errore",
+    "difficolta": 3,
+    "registro": "professionale",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta",
+    "testo": "La commissione è esaminato tutte le candidature.",
+    "opzioni": [],
+    "corretta": ["ha"],
+    "accettate": [],
+    "spiegazione": "Esaminare è transitivo e nella forma attiva richiede avere. Il complemento oggetto è tutte le candidature.",
+    "errore_tipo": "ausiliare_verbo_transitivo",
+    "nota_registro": ""
+  },
+  {
+    "id": "aus-026",
+    "nodo": "ausiliari",
+    "tipo": "caccia-errore",
+    "difficolta": 3,
+    "registro": "quotidiano",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta",
+    "testo": "Mi ho accorto dell'errore soltanto dopo aver pagato.",
+    "opzioni": [],
+    "corretta": ["sono"],
+    "accettate": [],
+    "spiegazione": "Accorgersi è un verbo pronominale e richiede essere nei tempi composti.",
+    "errore_tipo": "ausiliare_verbo_pronominale",
+    "nota_registro": ""
+  },
+  {
+    "id": "aus-027",
+    "nodo": "ausiliari",
+    "tipo": "caccia-errore",
+    "difficolta": 3,
+    "registro": "professionale",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta",
+    "testo": "Il sistema di sicurezza non è reagito in tempo.",
+    "opzioni": [],
+    "corretta": ["ha"],
+    "accettate": [],
+    "spiegazione": "Reagire è un verbo intransitivo che richiede avere.",
+    "errore_tipo": "ausiliare_intransitivo_con_avere",
+    "nota_registro": ""
+  },
+  {
+    "id": "aus-028",
+    "nodo": "ausiliari",
+    "tipo": "caccia-errore",
+    "difficolta": 4,
+    "registro": "professionale",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta",
+    "testo": "Se non si fosse verificata quell'interruzione, i server avrebbero rimasti operativi.",
+    "opzioni": [],
+    "corretta": ["sarebbero"],
+    "accettate": [],
+    "spiegazione": "Rimanere seleziona essere anche al condizionale passato. Il participio rimasti concorda con il soggetto plurale.",
+    "errore_tipo": "ausiliare_condizionale_passato",
+    "nota_registro": ""
+  },
+  {
+    "id": "aus-029",
+    "nodo": "ausiliari",
+    "tipo": "caccia-errore",
+    "difficolta": 4,
+    "registro": "professionale",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta",
+    "testo": "Temevo che la responsabile avesse intervenuta senza consultare il gruppo.",
+    "opzioni": [],
+    "corretta": ["fosse"],
+    "accettate": [],
+    "spiegazione": "Intervenire richiede essere. Il congiuntivo trapassato utilizza il congiuntivo imperfetto dell'ausiliare.",
+    "errore_tipo": "ausiliare_congiuntivo_trapassato",
+    "nota_registro": ""
+  },
+  {
+    "id": "aus-030",
+    "nodo": "ausiliari",
+    "tipo": "caccia-errore",
+    "difficolta": 4,
+    "registro": "neutro",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta",
+    "testo": "Non ci abbiamo potuti collegare alla rete dell'albergo.",
+    "opzioni": [],
+    "corretta": ["siamo"],
+    "accettate": [],
+    "spiegazione": "Nell'italiano standard, quando il pronome riflessivo precede il verbo servile, si utilizza essere. Il participio potuti concorda con il soggetto.",
+    "errore_tipo": "ausiliare_servile_riflessivo",
+    "nota_registro": "Non abbiamo potuto collegarci è una costruzione alternativa corretta, ma richiede lo spostamento del pronome e la modifica del participio."
+  },
+  {
+    "id": "aus-031",
+    "nodo": "ausiliari",
+    "tipo": "ricostruzione",
+    "difficolta": 4,
+    "registro": "professionale",
+    "consegna": "Ordina i blocchi iniziando con il soggetto della principale e collocando la subordinata causale alla fine.",
+    "testo": "Ricostruisci una frase contenente due trapassati prossimi, uno dei quali appartiene a una costruzione causativa.",
+    "opzioni": ["perché il sistema", "fatto intervenire", "Il responsabile", "non era", "un tecnico esterno,", "ripartito.", "aveva"],
+    "corretta": ["Il responsabile", "aveva", "fatto intervenire", "un tecnico esterno,", "perché il sistema", "non era", "ripartito."],
+    "accettate": [],
+    "spiegazione": "La costruzione causativa non pronominale fare intervenire richiede avere, mentre ripartire, usato intransitivamente in questo contesto, richiede essere.",
+    "errore_tipo": "contrasto_ausiliare_causativo_intransitivo",
+    "nota_registro": ""
+  },
+  {
+    "id": "aus-032",
+    "nodo": "ausiliari",
+    "tipo": "ricostruzione",
+    "difficolta": 4,
+    "registro": "professionale",
+    "consegna": "Ordina i blocchi mantenendo la subordinata temporale all'inizio e il soggetto della principale immediatamente dopo.",
+    "testo": "Ricostruisci una frase contenente un trapassato prossimo.",
+    "opzioni": ["era", "Quando abbiamo chiamato,", "già", "uscita dall'ufficio.", "la responsabile"],
+    "corretta": ["Quando abbiamo chiamato,", "la responsabile", "era", "già", "uscita dall'ufficio."],
+    "accettate": [
+      ["Quando abbiamo chiamato,", "la responsabile", "già", "era", "uscita dall'ufficio."]
+    ],
+    "spiegazione": "Uscire richiede essere. Nel trapassato prossimo l'avverbio già può precedere l'ausiliare oppure collocarsi tra l'ausiliare e il participio.",
+    "errore_tipo": "costruzione_trapassato",
+    "nota_registro": "La collocazione di già tra ausiliare e participio è generalmente più neutra."
+  },
+  {
+    "id": "aus-033",
+    "nodo": "ausiliari",
+    "tipo": "ricostruzione",
+    "difficolta": 4,
+    "registro": "neutro",
+    "consegna": "Ordina i blocchi iniziando con il soggetto e mantenendo il pronome riflessivo davanti al verbo servile.",
+    "testo": "Ricostruisci una frase al condizionale passato che esprime una necessità non prevista.",
+    "opzioni": ["dovuti", "diversamente.", "ci", "Noi", "saremmo", "organizzare"],
+    "corretta": ["Noi", "ci", "saremmo", "dovuti", "organizzare", "diversamente."],
+    "accettate": [],
+    "spiegazione": "Con il pronome riflessivo anteposto al verbo servile, nell'italiano standard si utilizza essere anche al condizionale passato. Il participio dovuti concorda con il soggetto.",
+    "errore_tipo": "ausiliare_servile_riflessivo",
+    "nota_registro": ""
+  },
+  {
+    "id": "aus-034",
+    "nodo": "ausiliari",
+    "tipo": "ricostruzione",
+    "difficolta": 4,
+    "registro": "professionale",
+    "consegna": "Ordina i blocchi mantenendo la subordinata concessiva all'inizio e collocando il soggetto della principale immediatamente dopo.",
+    "testo": "Ricostruisci una frase con un congiuntivo trapassato passivo e un trapassato prossimo attivo.",
+    "opzioni": ["aveva", "fosse stata", "l'ufficio", "presentata entro la scadenza,", "esaminato i documenti.", "Benché la richiesta", "non", "ancora"],
+    "corretta": ["Benché la richiesta", "fosse stata", "presentata entro la scadenza,", "l'ufficio", "non", "aveva", "ancora", "esaminato i documenti."],
+    "accettate": [],
+    "spiegazione": "Il congiuntivo trapassato passivo richiede fosse stata seguito dal participio del verbo lessicale. Il trapassato prossimo attivo di esaminare richiede invece avere.",
+    "errore_tipo": "contrasto_ausiliare_passivo_attivo",
+    "nota_registro": ""
+  },
+  {
+    "id": "aus-035",
+    "nodo": "ausiliari",
+    "tipo": "ricostruzione",
+    "difficolta": 4,
+    "registro": "professionale",
+    "consegna": "Ordina i blocchi iniziando con la subordinata causale e collocando il soggetto della principale immediatamente dopo.",
+    "testo": "Ricostruisci una frase con un verbo servile seguito da un infinito riflessivo.",
+    "opzioni": ["dovuto", "nuovamente.", "i candidati", "identificarsi", "Poiché il sistema si era bloccato,", "hanno"],
+    "corretta": ["Poiché il sistema si era bloccato,", "i candidati", "hanno", "dovuto", "identificarsi", "nuovamente."],
+    "accettate": [],
+    "spiegazione": "Quando il pronome riflessivo è unito all'infinito retto dal servile, nell'italiano standard si impiega avere. La forma pronominale bloccarsi richiede invece essere.",
+    "errore_tipo": "ausiliare_servile_riflessivo",
+    "nota_registro": ""
+  },
+  {
+    "id": "aus-036",
+    "nodo": "ausiliari",
+    "tipo": "ricostruzione",
+    "difficolta": 5,
+    "registro": "formale",
+    "consegna": "Ordina i blocchi mantenendo la subordinata ipotetica all'inizio e collocando il soggetto della principale immediatamente dopo.",
+    "testo": "Ricostruisci un periodo ipotetico con due forme passive riferite al passato.",
+    "opzioni": ["sarebbe", "Se il guasto", "ripristinato in giornata.", "il servizio", "stato", "fosse stato", "segnalato prima,"],
+    "corretta": ["Se il guasto", "fosse stato", "segnalato prima,", "il servizio", "sarebbe", "stato", "ripristinato in giornata."],
+    "accettate": [],
+    "spiegazione": "Il congiuntivo trapassato passivo si costruisce con fosse stato seguito dal participio del verbo lessicale. Il condizionale passato passivo richiede sarebbe stato seguito dal participio.",
+    "errore_tipo": "ausiliare_passivo_condizionale",
+    "nota_registro": ""
+  },
+  {
+    "id": "aus-037",
+    "nodo": "ausiliari",
+    "tipo": "registro",
+    "difficolta": 5,
+    "registro": "professionale",
+    "consegna": "Seleziona la formulazione conforme all'italiano standard scritto e adatta a un'email formale, mantenendo la costruzione pronominale vedersi costretti.",
+    "testo": "Un gruppo di organizzatori comunica il rinvio di un incontro dovuto a circostanze indipendenti dalla propria volontà.",
+    "opzioni": [
+      "Ci abbiamo visti costretti a rinviare l'incontro per circostanze indipendenti dalla nostra volontà.",
+      "Abbiamo dovuto rinviare l'incontro per circostanze indipendenti dalla nostra volontà.",
+      "Ci siamo visti costretti a rinviare l'incontro per circostanze indipendenti dalla nostra volontà.",
+      "Ci siamo visto costretti a rinviare l'incontro per circostanze indipendenti dalla nostra volontà."
+    ],
+    "corretta": ["Ci siamo visti costretti a rinviare l'incontro per circostanze indipendenti dalla nostra volontà."],
+    "accettate": [],
+    "spiegazione": "Nella costruzione pronominale vedersi costretti si utilizza essere e il participio concorda con il soggetto. La formulazione abbiamo dovuto è corretta, ma non mantiene la costruzione richiesta.",
+    "errore_tipo": "ausiliare_pronominale_accordo_participio",
+    "nota_registro": "Entrambe le costruzioni grammaticalmente corrette sono compatibili con il registro formale; vedersi costretti mette maggiormente in evidenza il carattere involontario della decisione."
+  },
+  {
+    "id": "aus-038",
+    "nodo": "ausiliari",
+    "tipo": "registro",
+    "difficolta": 5,
+    "registro": "formale",
+    "consegna": "Seleziona la formulazione conforme all'italiano standard scritto che utilizza il si passivante al trapassato prossimo.",
+    "testo": "Un verbale amministrativo precisa che l'esame delle richieste era già terminato prima dell'inizio della riunione.",
+    "opzioni": [
+      "Prima dell'inizio della riunione, si erano esaminate tutte le richieste pervenute.",
+      "Prima dell'inizio della riunione, si aveva esaminato tutte le richieste pervenute.",
+      "Prima dell'inizio della riunione, erano state esaminate tutte le richieste pervenute.",
+      "Prima dell'inizio della riunione, si erano esaminato tutte le richieste pervenute."
+    ],
+    "corretta": ["Prima dell'inizio della riunione, si erano esaminate tutte le richieste pervenute."],
+    "accettate": [],
+    "spiegazione": "Nel si passivante l'ausiliare è essere e sia l'ausiliare sia il participio concordano con il soggetto grammaticale. Erano state esaminate è una forma passiva corretta, ma non contiene il si passivante.",
+    "errore_tipo": "ausiliare_si_passivante_accordo",
+    "nota_registro": "Il si passivante e la forma passiva con essere sono entrambi appropriati al registro amministrativo."
+  },
+  {
+    "id": "aus-039",
+    "nodo": "ausiliari",
+    "tipo": "registro",
+    "difficolta": 5,
+    "registro": "professionale",
+    "consegna": "Seleziona la formulazione conforme all'italiano standard che mantiene il pronome riflessivo unito all'infinito e utilizza il condizionale passato.",
+    "testo": "Durante un colloquio di lavoro, il candidato descrive come avrebbe affrontato un eventuale cambiamento delle procedure aziendali.",
+    "opzioni": [
+      "In caso di necessità, sarei dovuto adattarmi a procedure operative differenti.",
+      "In caso di necessità, mi sarei dovuto adattare a procedure operative differenti.",
+      "In caso di necessità, avrei dovuto adattare a procedure operative differenti.",
+      "In caso di necessità, avrei dovuto adattarmi a procedure operative differenti."
+    ],
+    "corretta": ["In caso di necessità, avrei dovuto adattarmi a procedure operative differenti."],
+    "accettate": [],
+    "spiegazione": "Nell'italiano standard, con il pronome riflessivo unito all'infinito retto da un verbo servile si utilizza avere. La costruzione mi sarei dovuto adattare è altrettanto corretta, ma presenta il pronome in una posizione diversa da quella richiesta.",
+    "errore_tipo": "ausiliare_servile_posizione_pronome",
+    "nota_registro": "Le due costruzioni grammaticalmente corrette sono equivalenti sul piano del registro e possono essere utilizzate in un colloquio formale."
+  },
+  {
+    "id": "aus-040",
+    "nodo": "ausiliari",
+    "tipo": "registro",
+    "difficolta": 5,
+    "registro": "formale",
+    "consegna": "Seleziona la formulazione conforme all'italiano standard scritto che utilizza il si impersonale al condizionale passato.",
+    "testo": "Una relazione tecnica descrive l'attività di monitoraggio che sarebbe stata necessaria in assenza del sistema automatico.",
+    "opzioni": [
+      "In assenza del sistema automatico, si avrebbe lavorato anche durante la notte.",
+      "In assenza del sistema automatico, si sarebbe lavorati anche durante la notte.",
+      "In assenza del sistema automatico, si sarebbe lavorato anche durante la notte.",
+      "In assenza del sistema automatico, avremmo lavorato anche durante la notte."
+    ],
+    "corretta": ["In assenza del sistema automatico, si sarebbe lavorato anche durante la notte."],
+    "accettate": [],
+    "spiegazione": "Il si impersonale richiede essere nei tempi composti anche con verbi che normalmente selezionano avere, come lavorare, il cui participio rimane al maschile singolare. La forma avremmo lavorato è corretta, ma contiene un soggetto personale sottinteso.",
+    "errore_tipo": "ausiliare_si_impersonale_condizionale",
+    "nota_registro": "La costruzione impersonale è adatta a una relazione tecnica incentrata sulle attività anziché sulle persone incaricate di svolgerle."
+  }
 ]
