@@ -5,7 +5,7 @@
     "tipo": "scelta",
     "difficolta": 1,
     "registro": "neutro",
-    "consegna": "Seleziona il pronome che sostituisce correttamente il complemento oggetto.",
+    "consegna": "Seleziona il pronome che sostituisce il preventivo.",
     "testo": "Quando riceverai il preventivo? ___ riceverò domani.",
     "opzioni": ["Lo", "Gli", "La", "Ne"],
     "corretta": ["Lo"],
@@ -20,14 +20,14 @@
     "tipo": "scelta",
     "difficolta": 1,
     "registro": "professionale",
-    "consegna": "Seleziona il pronome indiretto femminile singolare previsto dall'italiano standard.",
+    "consegna": "Seleziona il pronome indiretto riferito alla responsabile secondo l'italiano standard.",
     "testo": "La responsabile aspetta una risposta. ___ scriverò nel pomeriggio.",
     "opzioni": ["La", "Le", "Gli", "Ne"],
     "corretta": ["Le"],
     "accettate": [],
     "spiegazione": "Scrivere a qualcuno richiede un complemento indiretto. Il pronome indiretto femminile singolare è le.",
     "errore_tipo": "diretto_indiretto",
-    "nota_registro": "Nello standard scritto si distingue le da gli."
+    "nota_registro": "Gli riferito a una donna è attestato nel parlato informale, ma nello standard si utilizza le."
   },
   {
     "id": "pronomi_003",
@@ -35,14 +35,14 @@
     "tipo": "completamento",
     "difficolta": 1,
     "registro": "quotidiano",
-    "consegna": "Completa con un pronome personale atono che sostituisca le chiavi.",
+    "consegna": "Completa con il pronome personale atono che sostituisce le chiavi.",
     "testo": "Non trovo più le chiavi. ___ hai viste?",
     "opzioni": [],
     "corretta": ["Le"],
-    "accettate": [],
-    "spiegazione": "Le sostituisce un complemento oggetto femminile plurale. Il participio viste concorda con il pronome.",
+    "accettate": ["le"],
+    "spiegazione": "Le sostituisce un complemento oggetto femminile plurale. Il participio passato viste concorda con il pronome diretto.",
     "errore_tipo": "pronome_diretto_numero",
-    "nota_registro": "Nessuna variazione significativa di registro."
+    "nota_registro": "La concordanza è richiesta dall'italiano standard in tutti i registri."
   },
   {
     "id": "pronomi_004",
@@ -50,12 +50,12 @@
     "tipo": "scelta",
     "difficolta": 1,
     "registro": "quotidiano",
-    "consegna": "Seleziona il pronome che sostituisce il luogo indicato.",
+    "consegna": "Seleziona il pronome che sostituisce il complemento di luogo in palestra.",
     "testo": "Vai spesso in palestra? Sì, ___ vado tre volte alla settimana.",
     "opzioni": ["ne", "la", "ci", "gli"],
     "corretta": ["ci"],
     "accettate": [],
-    "spiegazione": "Il pronome avverbiale ci può sostituire un complemento di luogo introdotto da in.",
+    "spiegazione": "La particella pronominale ci può sostituire un complemento di luogo che indica la destinazione o il luogo in cui si svolge un'azione.",
     "errore_tipo": "ci_locativo",
     "nota_registro": "Uso naturale in tutti i registri."
   },
@@ -65,14 +65,14 @@
     "tipo": "caccia-errore",
     "difficolta": 1,
     "registro": "professionale",
-    "consegna": "Correggi esclusivamente il pronome che sostituisce i documenti e riscrivi la frase.",
-    "testo": "I documenti sono pronti: le invierò entro sera.",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta",
+    "testo": "Ho controllato i documenti e le ho archiviati.",
     "opzioni": [],
-    "corretta": ["I documenti sono pronti: li invierò entro sera."],
+    "corretta": ["li"],
     "accettate": [],
-    "spiegazione": "Il pronome diretto li sostituisce un nome maschile plurale come documenti.",
+    "spiegazione": "Il pronome diretto li sostituisce il nome maschile plurale documenti. Il participio archiviati presenta già la concordanza corretta.",
     "errore_tipo": "pronome_diretto_genere",
-    "nota_registro": "L'errore riguarda la grammatica, non il registro."
+    "nota_registro": "L'errore riguarda la concordanza grammaticale, non il registro."
   },
   {
     "id": "pronomi_006",
@@ -80,14 +80,14 @@
     "tipo": "scelta",
     "difficolta": 2,
     "registro": "professionale",
-    "consegna": "Seleziona il pronome che sostituisce il complemento introdotto da di.",
+    "consegna": "Seleziona il pronome che sostituisce il complemento del nuovo contratto.",
     "testo": "Avete discusso del nuovo contratto? Sì, ___ abbiamo discusso stamattina.",
     "opzioni": ["ci", "lo", "ne", "gli"],
     "corretta": ["ne"],
     "accettate": [],
-    "spiegazione": "Ne sostituisce del nuovo contratto nella costruzione discutere di qualcosa.",
+    "spiegazione": "Ne sostituisce del nuovo contratto nella costruzione discutere di qualcosa. Il pronome lo richiederebbe invece la costruzione transitiva discutere qualcosa.",
     "errore_tipo": "ne_argomentale",
-    "nota_registro": "Uso appropriato anche nella comunicazione professionale."
+    "nota_registro": "Entrambe le costruzioni verbali sono grammaticali, ma la consegna richiede di mantenere quella introdotta da di."
   },
   {
     "id": "pronomi_007",
@@ -100,7 +100,7 @@
     "opzioni": [],
     "corretta": ["ci"],
     "accettate": [],
-    "spiegazione": "Ci può sostituire un complemento introdotto da a con il verbo pensare.",
+    "spiegazione": "Con il verbo pensare, ci può sostituire un complemento introdotto dalla preposizione a.",
     "errore_tipo": "ci_argomentale",
     "nota_registro": "Costruzione comune nel parlato e nello scritto."
   },
@@ -125,14 +125,14 @@
     "tipo": "completamento",
     "difficolta": 2,
     "registro": "quotidiano",
-    "consegna": "Completa con il pronome atono che sostituisce il nome di cui viene indicata la quantità.",
+    "consegna": "Completa con il pronome atono che riprende il nome biglietti.",
     "testo": "Quanti biglietti hai comprato? ___ ho comprati due.",
     "opzioni": [],
     "corretta": ["Ne"],
-    "accettate": [],
-    "spiegazione": "Ne sostituisce il nome di cui viene indicata una quantità, mentre il numerale due rimane espresso.",
+    "accettate": ["ne"],
+    "spiegazione": "Il pronome ne ha valore partitivo e riprende il nome di cui viene indicata una quantità. Il numerale due rimane espresso.",
     "errore_tipo": "ne_partitivo",
-    "nota_registro": "Costruzione standard."
+    "nota_registro": "Costruzione standard, naturale anche nelle conversazioni quotidiane."
   },
   {
     "id": "pronomi_010",
@@ -140,14 +140,14 @@
     "tipo": "caccia-errore",
     "difficolta": 2,
     "registro": "quotidiano",
-    "consegna": "Adegua il pronome riferito a mia sorella all'italiano standard e riscrivi la frase, senza modificare altre parole.",
-    "testo": "Mia sorella vive all'estero e gli telefono ogni domenica.",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta",
+    "testo": "Mia sorella vive all'estero e la telefono ogni domenica.",
     "opzioni": [],
-    "corretta": ["Mia sorella vive all'estero e le telefono ogni domenica."],
+    "corretta": ["le"],
     "accettate": [],
-    "spiegazione": "Telefonare richiede un complemento indiretto. Nello standard il pronome femminile singolare è le.",
-    "errore_tipo": "pronome_indiretto_genere",
-    "nota_registro": "Gli riferito a una donna è attestato nel parlato informale, ma non corrisponde alla forma standard richiesta."
+    "spiegazione": "Nell'italiano standard telefonare a qualcuno richiede un complemento indiretto. Il pronome indiretto femminile singolare è le.",
+    "errore_tipo": "diretto_indiretto",
+    "nota_registro": "L'uso transitivo di telefonare riferito a una persona è attestato in alcune varietà regionali, ma non corrisponde alla costruzione standard richiesta."
   },
   {
     "id": "pronomi_011",
@@ -155,14 +155,16 @@
     "tipo": "ricostruzione",
     "difficolta": 2,
     "registro": "professionale",
-    "consegna": "Ricostruisci la frase utilizzando tutti i blocchi una sola volta.",
-    "testo": "Comunica che invierai il documento alla persona con cui stai parlando.",
+    "consegna": "Ricostruisci la frase utilizzando tutti i blocchi una sola volta, senza unirli o modificarli.",
+    "testo": "Comunica a un collega che gli invierai domani il documento di cui avete parlato, rivolgendoti a lui con il tu.",
     "opzioni": ["invierò", "lo", "domani", "te"],
     "corretta": ["te", "lo", "invierò", "domani"],
-    "accettate": [["domani", "te", "lo", "invierò"]],
-    "spiegazione": "Ti diventa te davanti a un altro pronome atono come lo. La sequenza te lo precede il verbo di modo finito.",
+    "accettate": [
+      ["domani", "te", "lo", "invierò"]
+    ],
+    "spiegazione": "Il pronome ti assume la forma te davanti al pronome diretto lo. La sequenza te lo precede il verbo di modo finito.",
     "errore_tipo": "ordine_pronomi_combinati",
-    "nota_registro": "Adatto a uno scambio professionale tra interlocutori che si danno del tu."
+    "nota_registro": "Entrambe le posizioni dell'avverbio domani sono standard."
   },
   {
     "id": "pronomi_012",
@@ -170,7 +172,7 @@
     "tipo": "scelta",
     "difficolta": 2,
     "registro": "neutro",
-    "consegna": "Seleziona il pronome riflessivo corretto.",
+    "consegna": "Seleziona il pronome riflessivo riferito al soggetto noi.",
     "testo": "Prima del colloquio, dobbiamo preparar___ adeguatamente.",
     "opzioni": ["si", "ci", "vi", "gli"],
     "corretta": ["ci"],
@@ -185,12 +187,12 @@
     "tipo": "completamento",
     "difficolta": 2,
     "registro": "professionale",
-    "consegna": "Completa con un pronome relativo invariabile.",
+    "consegna": "Completa con un pronome relativo invariabile che svolga la funzione di complemento oggetto.",
     "testo": "Il software ___ utilizziamo per gestire gli ordini verrà aggiornato.",
     "opzioni": [],
     "corretta": ["che"],
     "accettate": [],
-    "spiegazione": "Che può svolgere la funzione di complemento oggetto nella proposizione relativa.",
+    "spiegazione": "Il pronome relativo che svolge la funzione di complemento oggetto di utilizziamo e riprende il nome software.",
     "errore_tipo": "relativo_oggetto",
     "nota_registro": "Forma neutra, comune anche nella scrittura tecnica."
   },
@@ -200,14 +202,14 @@
     "tipo": "caccia-errore",
     "difficolta": 2,
     "registro": "neutro",
-    "consegna": "Correggi esclusivamente il pronome relativo e riscrivi la frase.",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta",
     "testo": "Il collega cui lavora da remoto parteciperà alla riunione.",
     "opzioni": [],
-    "corretta": ["Il collega che lavora da remoto parteciperà alla riunione."],
-    "accettate": ["Il collega il quale lavora da remoto parteciperà alla riunione."],
-    "spiegazione": "Il relativo con funzione di soggetto può essere che oppure il quale. Cui non svolge questa funzione.",
+    "corretta": ["che"],
+    "accettate": [],
+    "spiegazione": "Il pronome relativo che può svolgere la funzione di soggetto della relativa. Cui non può svolgere questa funzione.",
     "errore_tipo": "relativo_soggetto",
-    "nota_registro": "Il quale è grammaticalmente valido, ma più formale e meno frequente in questa costruzione."
+    "nota_registro": "Il relativo il quale è grammaticalmente possibile, ma non costituisce una sostituzione con una sola parola."
   },
   {
     "id": "pronomi_015",
@@ -215,14 +217,19 @@
     "tipo": "registro",
     "difficolta": 2,
     "registro": "formale",
-    "consegna": "Seleziona la formulazione che utilizza il pronome di cortesia Lei.",
-    "testo": "Devi chiedere a una selezionatrice che non conosci se puoi contattarla telefonicamente.",
-    "opzioni": ["Posso chiamarti domani?", "Posso chiamarla domani?", "Posso chiamarvi domani?", "Posso chiamarci domani?"],
+    "consegna": "Seleziona la formulazione che utilizza il pronome diretto corrispondente al Lei di cortesia.",
+    "testo": "Durante un colloquio chiedi a una selezionatrice se puoi contattarla telefonicamente il giorno successivo.",
+    "opzioni": [
+      "Posso chiamarti domani?",
+      "Posso chiamarla domani?",
+      "Posso chiamarvi domani?",
+      "Posso chiamarci domani?"
+    ],
     "corretta": ["Posso chiamarla domani?"],
-    "accettate": ["Posso chiamarLa domani?"],
-    "spiegazione": "Il pronome diretto corrispondente al Lei di cortesia è la.",
+    "accettate": [],
+    "spiegazione": "Il pronome diretto corrispondente al Lei di cortesia è la, indipendentemente dal genere dell'interlocutore.",
     "errore_tipo": "pronome_cortesia_diretto",
-    "nota_registro": "Chiamarti è grammaticalmente corretto, ma presuppone il tu; la maiuscola di cortesia è facoltativa."
+    "nota_registro": "Chiamarti presuppone il tu; chiamarvi può corrispondere al Voi di cortesia. La maiuscola in chiamarLa è facoltativa."
   },
   {
     "id": "pronomi_016",
@@ -235,7 +242,7 @@
     "opzioni": ["ci lo", "ce ne", "ne ci", "ci gli"],
     "corretta": ["ce ne"],
     "accettate": [],
-    "spiegazione": "Ci diventa ce quando precede ne. La combinazione ce ne sostituisce a noi e del progetto.",
+    "spiegazione": "Ci diventa ce quando precede ne. La combinazione ce ne sostituisce rispettivamente a noi e del progetto.",
     "errore_tipo": "combinazione_ci_ne",
     "nota_registro": "Costruzione naturale anche nella comunicazione aziendale."
   },
@@ -249,10 +256,10 @@
     "testo": "Il nuovo dipendente non ha ancora le credenziali. ___ invieremo oggi.",
     "opzioni": [],
     "corretta": ["Gliele"],
-    "accettate": [],
-    "spiegazione": "Gli si combina con il pronome diretto femminile plurale le nella forma gliele.",
+    "accettate": ["gliele"],
+    "spiegazione": "Il pronome indiretto gli si combina con il pronome diretto femminile plurale le nella forma gliele.",
     "errore_tipo": "pronomi_combinati_genere_numero",
-    "nota_registro": "Forma standard."
+    "nota_registro": "Forma standard in tutti i registri."
   },
   {
     "id": "pronomi_018",
@@ -261,7 +268,7 @@
     "difficolta": 3,
     "registro": "quotidiano",
     "consegna": "Ricostruisci la frase utilizzando tutti i blocchi una sola volta, senza unirli o modificarli.",
-    "testo": "Esprimi la volontà di parlare di un problema al tuo interlocutore.",
+    "testo": "Esprimi la volontà di parlare al tuo interlocutore di un problema già menzionato.",
     "opzioni": ["ne", "voglio", "parlare", "te"],
     "corretta": ["te", "ne", "voglio", "parlare"],
     "accettate": [],
@@ -275,14 +282,14 @@
     "tipo": "caccia-errore",
     "difficolta": 3,
     "registro": "professionale",
-    "consegna": "Correggi esclusivamente la combinazione pronominale e riscrivi la frase.",
-    "testo": "Il cliente aspetta una copia del contratto: gli la manderò oggi.",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta",
+    "testo": "Il cliente aspetta una copia del contratto: glielo manderò oggi.",
     "opzioni": [],
-    "corretta": ["Il cliente aspetta una copia del contratto: gliela manderò oggi."],
+    "corretta": ["gliela"],
     "accettate": [],
-    "spiegazione": "Gli e la non rimangono separati quando sono combinati. La forma corretta è gliela.",
-    "errore_tipo": "fusione_pronomi_combinati",
-    "nota_registro": "La fusione è una regola grammaticale, non una preferenza stilistica."
+    "spiegazione": "La combinazione gliela contiene il pronome indiretto gli e il pronome diretto femminile singolare la, riferito a una copia.",
+    "errore_tipo": "pronomi_combinati_genere",
+    "nota_registro": "La scelta del pronome diretto dipende dal genere grammaticale del referente, non dal registro."
   },
   {
     "id": "pronomi_020",
@@ -290,12 +297,12 @@
     "tipo": "scelta",
     "difficolta": 3,
     "registro": "neutro",
-    "consegna": "Seleziona il pronome che riprende la necessità di aggiornare il sistema.",
+    "consegna": "Seleziona il pronome diretto che riprende l'intero contenuto della proposizione precedente.",
     "testo": "È necessario aggiornare il sistema e tutti ___ sanno.",
     "opzioni": ["ne", "ci", "lo", "gli"],
     "corretta": ["lo"],
     "accettate": [],
-    "spiegazione": "Il pronome lo può riprendere il contenuto di un'intera proposizione, non soltanto un nome maschile.",
+    "spiegazione": "Il pronome lo può riprendere il contenuto di un'intera proposizione con valore neutro. In questo caso riprende il fatto che sia necessario aggiornare il sistema.",
     "errore_tipo": "lo_proposizionale",
     "nota_registro": "Uso comune in tutti i registri."
   },
@@ -305,14 +312,14 @@
     "tipo": "completamento",
     "difficolta": 3,
     "registro": "professionale",
-    "consegna": "Completa con un pronome relativo invariabile preceduto dalla preposizione necessaria.",
+    "consegna": "Completa con il pronome relativo invariabile cui e la preposizione richiesta per indicare un rapporto di collaborazione reciproca.",
     "testo": "La società ___ collaboriamo ha sede a Berlino.",
     "opzioni": [],
     "corretta": ["con cui"],
     "accettate": [],
-    "spiegazione": "Collaborare con qualcuno richiede la preposizione con, che viene mantenuta davanti al relativo cui.",
+    "spiegazione": "Collaborare con qualcuno indica un rapporto di collaborazione reciproca. La preposizione con viene mantenuta davanti al relativo cui.",
     "errore_tipo": "relativo_preposizionale",
-    "nota_registro": "Con la quale è un'alternativa standard più formale, esclusa dalla richiesta di usare un relativo invariabile."
+    "nota_registro": "Con la quale è un'alternativa standard più formale, esclusa dalla richiesta di utilizzare cui."
   },
   {
     "id": "pronomi_022",
@@ -320,18 +327,14 @@
     "tipo": "caccia-errore",
     "difficolta": 3,
     "registro": "professionale",
-    "consegna": "Correggi esclusivamente il pronome relativo, aggiungendo la preposizione necessaria, e riscrivi la frase.",
-    "testo": "La posizione che mi sono candidato richiede esperienza internazionale.",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta",
+    "testo": "La posizione per che mi sono candidato richiede esperienza internazionale.",
     "opzioni": [],
-    "corretta": ["La posizione per cui mi sono candidato richiede esperienza internazionale."],
-    "accettate": [
-      "La posizione per la quale mi sono candidato richiede esperienza internazionale.",
-      "La posizione a cui mi sono candidato richiede esperienza internazionale.",
-      "La posizione alla quale mi sono candidato richiede esperienza internazionale."
-    ],
-    "spiegazione": "Candidarsi a o per una posizione richiede che la preposizione sia mantenuta davanti al pronome relativo.",
-    "errore_tipo": "relativo_omissione_preposizione",
-    "nota_registro": "Le costruzioni accettate sono tutte compatibili con lo standard."
+    "corretta": ["cui"],
+    "accettate": [],
+    "spiegazione": "Nell'italiano standard il pronome relativo invariabile preceduto da per è cui. La sequenza per cui mantiene la reggenza del verbo candidarsi.",
+    "errore_tipo": "relativo_dopo_preposizione",
+    "nota_registro": "Per la quale è un'alternativa grammaticale, ma richiederebbe una sostituzione con due parole."
   },
   {
     "id": "pronomi_023",
@@ -340,11 +343,11 @@
     "difficolta": 3,
     "registro": "quotidiano",
     "consegna": "Ricostruisci la frase utilizzando tutti i blocchi una sola volta, senza unirli o modificarli.",
-    "testo": "Ricorda a un amico di portare con sé il passaporto prima di partire.",
+    "testo": "Ricorda a un amico che non deve dimenticarsi dell'appuntamento fissato per domani.",
     "opzioni": ["dimenticartene", "di", "cerca", "non"],
     "corretta": ["cerca", "di", "non", "dimenticartene"],
     "accettate": [],
-    "spiegazione": "Nella forma dimenticartene, ti diventa te davanti a ne e i due pronomi si uniscono all'infinito. Ne riprende il complemento del passaporto.",
+    "spiegazione": "Nella forma dimenticartene, ti diventa te davanti a ne e i due pronomi si uniscono all'infinito. Ne sostituisce dell'appuntamento nella costruzione dimenticarsi di qualcosa.",
     "errore_tipo": "enclisi_infinito_pronomi_combinati",
     "nota_registro": "Costruzione naturale nel parlato quotidiano e grammaticalmente standard."
   },
@@ -354,12 +357,12 @@
     "tipo": "scelta",
     "difficolta": 3,
     "registro": "quotidiano",
-    "consegna": "Seleziona la combinazione pronominale corretta.",
+    "consegna": "Seleziona la combinazione pronominale riferita al soggetto io.",
     "testo": "Non sopporto più questa situazione: voglio andar___ il prima possibile.",
     "opzioni": ["mene", "mi ne", "nemi", "cene"],
     "corretta": ["mene"],
     "accettate": [],
-    "spiegazione": "Il verbo pronominale andarsene, alla prima persona singolare, assume la forma andarmene quando i pronomi sono uniti all'infinito.",
+    "spiegazione": "Il verbo pronominale andarsene, riferito alla prima persona singolare, assume la forma andarmene quando i pronomi si uniscono all'infinito.",
     "errore_tipo": "verbo_pronominale_andarsene",
     "nota_registro": "Espressione naturale nel parlato e nello scritto non specialistico."
   },
@@ -369,14 +372,14 @@
     "tipo": "completamento",
     "difficolta": 3,
     "registro": "neutro",
-    "consegna": "Completa con un pronome personale tonico riflessivo.",
+    "consegna": "Completa con il pronome personale tonico riflessivo di terza persona.",
     "testo": "Durante la riunione, ciascun partecipante ha parlato di ___ stesso.",
     "opzioni": [],
     "corretta": ["sé"],
-    "accettate": [["se"]],
-    "spiegazione": "Sé è il pronome tonico riflessivo di terza persona. Davanti a stesso è ammessa anche la grafia senza accento.",
+    "accettate": ["se"],
+    "spiegazione": "Sé è il pronome tonico riflessivo di terza persona. Davanti a stesso è ammessa anche la grafia tradizionale senza accento.",
     "errore_tipo": "pronome_tonico_riflessivo",
-    "nota_registro": "La grafia sé stesso è generalmente preferibile per coerenza ortografica."
+    "nota_registro": "La grafia sé stesso è preferibile per coerenza ortografica; entrambe le grafie sono ammesse."
   },
   {
     "id": "pronomi_026",
@@ -385,13 +388,18 @@
     "difficolta": 3,
     "registro": "formale",
     "consegna": "Seleziona la formulazione che utilizza il pronome indiretto corrispondente al Lei di cortesia.",
-    "testo": "In una email indirizzata a un responsabile delle risorse umane, annunci l'invio del curriculum.",
-    "opzioni": ["Ti invio il mio curriculum.", "Le invio il mio curriculum.", "Vi invio il mio curriculum.", "Gli invio il mio curriculum."],
+    "testo": "In un'email indirizzata personalmente a un responsabile delle risorse umane, annunci l'invio del curriculum.",
+    "opzioni": [
+      "Ti invio il mio curriculum.",
+      "Le invio il mio curriculum.",
+      "Vi invio il mio curriculum.",
+      "Gli invio il mio curriculum."
+    ],
     "corretta": ["Le invio il mio curriculum."],
     "accettate": [],
     "spiegazione": "Le è il pronome indiretto associato al Lei di cortesia, indipendentemente dal genere del destinatario.",
     "errore_tipo": "pronome_cortesia_indiretto",
-    "nota_registro": "Ti è corretto in un rapporto informale; vi può riferirsi a più destinatari oppure corrispondere al Voi di cortesia, oggi meno diffuso."
+    "nota_registro": "Ti presuppone il tu; vi può riferirsi a più destinatari oppure corrispondere al Voi di cortesia. La consegna richiede specificamente il Lei."
   },
   {
     "id": "pronomi_027",
@@ -419,7 +427,7 @@
     "opzioni": ["se ne", "gliene", "ce lo", "se la"],
     "corretta": ["se ne"],
     "accettate": [],
-    "spiegazione": "Se è la forma assunta dal pronome riflessivo si davanti a ne. Ne sostituisce della decisione, complemento riferito alle conseguenze.",
+    "spiegazione": "Se è la forma assunta dal pronome riflessivo si davanti a ne. Ne riprende della decisione, complemento riferito al nome conseguenze.",
     "errore_tipo": "combinazione_riflessivo_ne",
     "nota_registro": "Costruzione standard, appropriata anche nella comunicazione professionale."
   },
@@ -429,12 +437,12 @@
     "tipo": "completamento",
     "difficolta": 4,
     "registro": "professionale",
-    "consegna": "Completa con il relativo cui e l'articolo appropriato.",
+    "consegna": "Completa con il relativo cui preceduto dall'articolo determinativo appropriato.",
     "testo": "Abbiamo incontrato un fornitore ___ condizioni commerciali risultano particolarmente vantaggiose.",
     "opzioni": [],
     "corretta": ["le cui"],
     "accettate": [],
-    "spiegazione": "Nella costruzione possessiva articolo più cui, l'articolo concorda con il nome che segue. Le concorda con condizioni.",
+    "spiegazione": "Nella costruzione possessiva formata da articolo e cui, l'articolo concorda con il nome posseduto. Il femminile plurale condizioni richiede le.",
     "errore_tipo": "relativo_possessivo",
     "nota_registro": "Costruzione frequente nella scrittura professionale e formale."
   },
@@ -444,14 +452,14 @@
     "tipo": "caccia-errore",
     "difficolta": 4,
     "registro": "professionale",
-    "consegna": "Correggi esclusivamente la combinazione pronominale e riscrivi la frase.",
-    "testo": "La responsabile vuole conoscere i risultati: le li comunicheremo appena possibile.",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta",
+    "testo": "La responsabile non ha ancora ricevuto i risultati: leli comunicheremo appena possibile.",
     "opzioni": [],
-    "corretta": ["La responsabile vuole conoscere i risultati: glieli comunicheremo appena possibile."],
+    "corretta": ["glieli"],
     "accettate": [],
-    "spiegazione": "Anche il pronome indiretto femminile le assume la forma glie- quando si combina con li.",
+    "spiegazione": "Il pronome indiretto femminile le assume la forma glie- quando si combina con il pronome diretto li. La combinazione risultante è glieli.",
     "errore_tipo": "combinazione_indiretto_femminile",
-    "nota_registro": "Glieli è standard anche quando il destinatario è una donna."
+    "nota_registro": "Glieli è la forma standard anche quando il destinatario è una donna."
   },
   {
     "id": "pronomi_031",
@@ -460,7 +468,7 @@
     "difficolta": 4,
     "registro": "neutro",
     "consegna": "Ricostruisci la frase utilizzando tutti i blocchi una sola volta, senza unirli o modificarli.",
-    "testo": "Esprimi il fatto che il tuo interlocutore avrebbe potuto comunicarti un'informazione.",
+    "testo": "Fai presente al tuo interlocutore che avrebbe potuto comunicarti un fatto di cui sei venuto a conoscenza soltanto adesso.",
     "opzioni": ["avresti", "dire", "potuto", "lo", "me"],
     "corretta": ["me", "lo", "avresti", "potuto", "dire"],
     "accettate": [],
@@ -474,14 +482,19 @@
     "tipo": "registro",
     "difficolta": 4,
     "registro": "formale",
-    "consegna": "Seleziona la formulazione che utilizza il pronome indiretto loro posposto al verbo.",
+    "consegna": "Seleziona la formulazione che utilizza il pronome indiretto plurale loro dopo il verbo, secondo una convenzione della scrittura formale.",
     "testo": "In una relazione devi comunicare che hai trasmesso i risultati ai revisori.",
-    "opzioni": ["Gli ho trasmesso i risultati.", "Ho trasmesso loro i risultati.", "Li ho trasmesso i risultati.", "Ho trasmesso gli i risultati."],
+    "opzioni": [
+      "Gli ho trasmesso i risultati.",
+      "Ho trasmesso loro i risultati.",
+      "Li ho trasmesso i risultati.",
+      "Ho trasmesso gli i risultati."
+    ],
     "corretta": ["Ho trasmesso loro i risultati."],
     "accettate": [],
-    "spiegazione": "Loro può svolgere la funzione di complemento indiretto plurale e collocarsi dopo il verbo.",
+    "spiegazione": "Loro può svolgere la funzione di complemento indiretto plurale e collocarsi dopo il verbo. In questa frase sostituisce ai revisori.",
     "errore_tipo": "pronome_indiretto_plurale_registro",
-    "nota_registro": "Gli con valore plurale è ampiamente diffuso nell'italiano contemporaneo e non costituisce di per sé un errore grammaticale; loro è particolarmente adatto alla scrittura sorvegliata."
+    "nota_registro": "Gli con valore plurale è ampiamente diffuso e accettato nell'italiano contemporaneo. La preferenza per loro in questo esercizio riguarda una convenzione stilistica, non un obbligo grammaticale generale."
   },
   {
     "id": "pronomi_033",
@@ -489,12 +502,12 @@
     "tipo": "completamento",
     "difficolta": 4,
     "registro": "quotidiano",
-    "consegna": "Completa con i due pronomi atoni del verbo pronominale farcela, utilizzando l'elisione.",
-    "testo": "Pensavo che configurare il nuovo dispositivo fosse impossibile, invece ___ho fatta.",
+    "consegna": "Completa con i due pronomi atoni richiesti dal verbo pronominale farcela.",
+    "testo": "Configurare il nuovo dispositivo è complicato, ma sono sicuro che ___ farò.",
     "opzioni": [],
-    "corretta": ["ce l'"],
-    "accettate": [["ce l’"]],
-    "spiegazione": "Farcela contiene i pronomi ce e la e si coniuga con l'ausiliare avere. Nel passato prossimo la forma usuale è ce l'ho fatta.",
+    "corretta": ["ce la"],
+    "accettate": [],
+    "spiegazione": "Il verbo pronominale farcela contiene le particelle ce e la. Davanti al futuro farò, entrambe precedono il verbo e rimangono separate.",
     "errore_tipo": "verbo_pronominale_farcela",
     "nota_registro": "Espressione comune nell'italiano contemporaneo, utilizzabile anche in contesti professionali non formali."
   },
@@ -504,14 +517,14 @@
     "tipo": "caccia-errore",
     "difficolta": 4,
     "registro": "professionale",
-    "consegna": "Correggi esclusivamente il gruppo del pronome relativo e riscrivi la frase.",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta",
     "testo": "Il candidato la cui competenze abbiamo valutato sarà convocato.",
     "opzioni": [],
-    "corretta": ["Il candidato le cui competenze abbiamo valutato sarà convocato."],
+    "corretta": ["le"],
     "accettate": [],
-    "spiegazione": "L'articolo che precede cui concorda con il nome posseduto, non con il possessore. Competenze richiede le.",
+    "spiegazione": "L'articolo che precede il relativo possessivo cui concorda con il nome posseduto, non con il possessore. Il femminile plurale competenze richiede le.",
     "errore_tipo": "accordo_relativo_possessivo",
-    "nota_registro": "L'errore è grammaticale anche nei registri informali."
+    "nota_registro": "L'errore riguarda la concordanza grammaticale, non il registro."
   },
   {
     "id": "pronomi_035",
@@ -519,12 +532,12 @@
     "tipo": "scelta",
     "difficolta": 4,
     "registro": "neutro",
-    "consegna": "Seleziona il pronome relativo che introduce una relativa senza antecedente espresso.",
+    "consegna": "Seleziona il pronome relativo che introduce una proposizione relativa senza antecedente espresso e si riferisce genericamente a persone.",
     "testo": "___ desidera partecipare deve compilare il modulo online.",
     "opzioni": ["Che", "Cui", "Chi", "Quale"],
     "corretta": ["Chi"],
     "accettate": [],
-    "spiegazione": "Chi è un pronome relativo doppio, equivalente a colui che o a chiunque, secondo il contesto.",
+    "spiegazione": "Chi è un pronome relativo doppio che incorpora il proprio antecedente. In questa frase equivale a chiunque desideri partecipare.",
     "errore_tipo": "relativo_senza_antecedente",
     "nota_registro": "Formula frequente negli avvisi e nelle comunicazioni organizzative."
   },
@@ -539,9 +552,9 @@
     "opzioni": [],
     "corretta": ["da cui"],
     "accettate": [],
-    "spiegazione": "Prescindere regge la preposizione da, che deve essere mantenuta davanti al pronome relativo cui.",
+    "spiegazione": "Il verbo prescindere regge la preposizione da, che deve essere mantenuta davanti al pronome relativo cui.",
     "errore_tipo": "relativo_reggenza_complessa",
-    "nota_registro": "Dalle quali è un'alternativa grammaticalmente valida, esclusa dalla consegna che richiede cui."
+    "nota_registro": "Dalle quali è un'alternativa grammaticalmente valida, esclusa dalla consegna che richiede espressamente cui."
   },
   {
     "id": "pronomi_037",
@@ -549,14 +562,14 @@
     "tipo": "caccia-errore",
     "difficolta": 5,
     "registro": "formale",
-    "consegna": "Elimina il pronome atono che riprende inutilmente un complemento già espresso nella relativa e riscrivi la frase secondo lo standard formale.",
-    "testo": "Il progetto, della cui fattibilità ne abbiamo discusso a lungo, verrà presentato lunedì.",
+    "consegna": "Seleziona la parola errata e scrivi la forma corretta",
+    "testo": "Il progetto, della che fattibilità abbiamo discusso a lungo, verrà presentato lunedì.",
     "opzioni": [],
-    "corretta": ["Il progetto, della cui fattibilità abbiamo discusso a lungo, verrà presentato lunedì."],
+    "corretta": ["cui"],
     "accettate": [],
-    "spiegazione": "Il complemento della cui fattibilità è già espresso nella relativa. Il pronome ne costituisce una ripresa ridondante dello stesso complemento.",
-    "errore_tipo": "duplicazione_clitica_relativa",
-    "nota_registro": "La ripresa ridondante è attestata nel parlato spontaneo e nelle varietà substandard, ma non è conforme allo standard formale richiesto."
+    "spiegazione": "Il relativo cui, preceduto dall'articolo determinativo, può esprimere un rapporto di appartenenza. Nella sequenza della cui fattibilità, la preposizione di dipende da discutere e l'articolo la concorda con fattibilità.",
+    "errore_tipo": "relativo_possessivo_preposizionale",
+    "nota_registro": "La costruzione è tipica della scrittura formale; l'impiego di che al posto di cui non è grammaticalmente corretto."
   },
   {
     "id": "pronomi_038",
@@ -568,10 +581,12 @@
     "testo": "Esprimi la necessità di fornire al cliente due copie di un documento già menzionato.",
     "opzioni": ["due copie", "dovremmo", "fornire", "gliene"],
     "corretta": ["gliene", "dovremmo", "fornire", "due copie"],
-    "accettate": [],
+    "accettate": [
+      ["gliene", "dovremmo", "due copie", "fornire"]
+    ],
     "spiegazione": "Gliene combina il pronome indiretto gli con ne, che riprende del documento. Con un verbo servile la combinazione può precedere il verbo di modo finito.",
     "errore_tipo": "clitici_combinati_partitivo_servile",
-    "nota_registro": "Dovremmo fornirgliene due copie è un'alternativa standard non costruibile con i blocchi disponibili; l'anticipazione di due copie è possibile in un ordine marcato, escluso dalla consegna."
+    "nota_registro": "La collocazione di due copie dopo fornire è la più naturale; quella tra il verbo servile e l'infinito è grammaticalmente possibile ma meno comune. Dovremmo fornirgliene due copie è un'altra variante standard non costruibile con i blocchi disponibili."
   },
   {
     "id": "pronomi_039",
@@ -579,14 +594,14 @@
     "tipo": "scelta",
     "difficolta": 5,
     "registro": "formale",
-    "consegna": "Seleziona il relativo che riprende l'intera proposizione precedente.",
+    "consegna": "Seleziona il pronome relativo che ha come antecedente l'intera proposizione precedente, anziché un singolo nome.",
     "testo": "Il sistema ha cancellato automaticamente i dati, ___ ha reso impossibile recuperare lo storico.",
     "opzioni": ["i quali", "il quale", "il che", "cui"],
     "corretta": ["il che"],
     "accettate": [],
-    "spiegazione": "Il che può avere come antecedente il contenuto di un'intera proposizione, anziché un singolo nome.",
+    "spiegazione": "Il relativo il che riprende il contenuto di un'intera proposizione. In questa frase si riferisce al fatto che il sistema abbia cancellato automaticamente i dati.",
     "errore_tipo": "relativo_antecedente_proposizionale",
-    "nota_registro": "Costruzione tipica dello scritto argomentativo e professionale."
+    "nota_registro": "Costruzione frequente nello scritto argomentativo e professionale."
   },
   {
     "id": "pronomi_040",
@@ -594,22 +609,18 @@
     "tipo": "registro",
     "difficolta": 5,
     "registro": "formale",
-    "consegna": "Seleziona la formulazione adatta a una relazione scritta, utilizzando una relativa introdotta da una preposizione.",
-    "testo": "Devi descrivere un problema del quale il gruppo di lavoro si sta occupando.",
+    "consegna": "Seleziona la formulazione conforme all'italiano standard scritto, mantenendo la reggenza del verbo occuparsi ed evitando riprese pronominali ridondanti.",
+    "testo": "In una relazione aziendale devi descrivere un problema del quale il tuo gruppo di lavoro si sta occupando.",
     "opzioni": [
       "È un problema che ce ne stiamo occupando.",
       "È un problema di cui ci stiamo occupando.",
       "È un problema che ci stiamo occupando.",
-      "È un problema cui ce ne stiamo occupando."
+      "È un problema di cui ce ne stiamo occupando."
     ],
     "corretta": ["È un problema di cui ci stiamo occupando."],
-    "accettate": [
-      "È un problema del quale ci stiamo occupando.",
-      "È un problema di cui stiamo occupandoci.",
-      "È un problema del quale stiamo occupandoci."
-    ],
-    "spiegazione": "Occuparsi di qualcosa richiede la preposizione di davanti al relativo. Il complemento espresso da di cui non richiede un'ulteriore ripresa con ne.",
+    "accettate": [],
+    "spiegazione": "Occuparsi di qualcosa richiede la preposizione di davanti al relativo cui. Quando il complemento è già espresso da di cui, la sua ripresa mediante ne è ridondante.",
     "errore_tipo": "relativo_preposizionale_ripresa_clitica",
-    "nota_registro": "La relativa con che e ripresa pronominale è attestata nel parlato spontaneo e nelle varietà substandard, ma non è conforme allo standard formale richiesto."
+    "nota_registro": "Le relative con che e ripresa pronominale sono attestate nel parlato spontaneo, ma non corrispondono allo standard formale richiesto."
   }
 ]
